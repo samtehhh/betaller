@@ -138,8 +138,6 @@ Future<void> walkOnboarding(
   await tapText(l.letsStart);
   await page('painHook');
   await tapText(l.continueBtn);
-  await page('budget');
-  await tapText(l.continueBtn);
   await page('gender');
   await tapText(l.continueBtn);
   await page('name');
@@ -598,8 +596,8 @@ void main() {
       }
 
       await tapText(l.letsStart);
-      // Pain hook, budget, gender, name, birth date.
-      for (var i = 0; i < 5; i++) {
+      // Pain hook, gender, name, birth date.
+      for (var i = 0; i < 4; i++) {
         await tapText(l.continueBtn);
       }
       await tapText(l.obWhyConfidence);

@@ -91,6 +91,12 @@ enum _Page {
   analyzing,
 }
 
+/// The budget page (the weekly price, third page in) is hidden since
+/// 2026-11-28: PostHog showed it was the onboarding's biggest exit, 9 of 20
+/// US drop-offs and 27 of 54 elsewhere, before anyone had seen the result.
+/// The price stays on the paywall. Set true to bring the page back.
+const _kShowBudgetPage = false;
+
 /// First page with the back arrow and the progress bar.
 const _kFirstQuestion = _Page.gender;
 
@@ -353,6 +359,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
       return;
     }
     var next = page.index + 1;
+    if (_Page.values[next] == _Page.budget && !_kShowBudgetPage) next++;
     if (_Page.values[next] == _Page.ethnicity && !_showsEthnicity) next++;
     if (_Page.values[next] == _Page.pastHeights) {
       _initObPastHeights();
