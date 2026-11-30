@@ -6,7 +6,10 @@ workflows:
     integrations:
       app_store_connect: BeTaller
     environment:
-      flutter: stable
+      # Pinned: a newer stable (Nov 30) pulled RevenueCat in through Swift
+      # Package Manager next to CocoaPods and the archive failed with
+      # "Invalid redeclaration" in purchases-ios. 3.50.1 built 1.7.7 (141).
+      flutter: 3.50.1
       xcode: latest
       # Signing comes from the team's code signing identities: the
       # distribution certificate uploaded there plus an App Store profile
