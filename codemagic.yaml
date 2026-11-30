@@ -6,11 +6,12 @@ workflows:
     integrations:
       app_store_connect: BeTaller
     environment:
-      # Pinned: a newer stable (Nov 30) pulled RevenueCat in through Swift
-      # Package Manager next to CocoaPods and the archive failed with
-      # "Invalid redeclaration" in purchases-ios. 3.50.1 built 1.7.7 (141).
+      # Pinned (Nov 30): Codemagic's default moved to Xcode 27.2 and its
+      # Swift compiler rejects purchases-ios (SPM) with "Invalid
+      # redeclaration of synthesized memberwise init". 27.1 / Flutter 3.50.1
+      # built 1.7.7 (141) on Nov 28.
       flutter: 3.50.1
-      xcode: latest
+      xcode: 27.1
       # Signing comes from the team's code signing identities: the
       # distribution certificate uploaded there plus an App Store profile
       # for this bundle id. The old step created a certificate from
