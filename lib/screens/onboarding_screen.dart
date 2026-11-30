@@ -124,6 +124,13 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   final _pageController = PageController();
   int _currentPage = 0;
 
+  /// True while the PageView slides to [_currentPage]. Taps on Continue or
+  /// Back are ignored meanwhile: a second tap mid-slide used to move
+  /// [_currentPage] on while the view settled on the earlier page, so the
+  /// screen showed one question and the button checked another. App Review
+  /// (1.7.7, iPad) was stuck on the birth date page that way.
+  bool _sliding = false;
+
   _Page get _page => _Page.values[_currentPage];
 
   // ── Why, and what is in the way (ids from OnboardingIds) ─────────────────────
@@ -327,11 +334,23 @@ class _OnboardingScreenState extends State<OnboardingScreen>
     if (MediaQuery.of(context).disableAnimations) {
       _pageController.jumpToPage(page);
     } else {
-      _pageController.animateToPage(
-        page,
-        duration: const Duration(milliseconds: 380),
-        curve: Curves.easeInOut,
-      );
+      _sliding = true;
+      _pageController
+          .animateToPage(
+            page,
+            duration: const Duration(milliseconds: 380),
+            curve: Curves.easeInOut,
+          )
+          .whenComplete(() {
+            _sliding = false;
+            // Whatever interrupted the slide, the page on screen is the one
+            // the button and the progress bar are talking about.
+            if (mounted &&
+                _pageController.hasClients &&
+                _pageController.page?.round() != _currentPage) {
+              _pageController.jumpToPage(_currentPage);
+            }
+          });
     }
   }
 
@@ -346,6 +365,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   }
 
   void _nextPage() {
+    if (_sliding) return;
     FocusScope.of(context).unfocus();
     final page = _page;
     // The reminders page asks for permission itself, once the user has seen
@@ -487,6 +507,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   }
 
   void _prevPage() {
+    if (_sliding) return;
     FocusScope.of(context).unfocus();
     if (_currentPage < _kFirstQuestion.index ||
         _currentPage > _kLastQuestion.index) {
