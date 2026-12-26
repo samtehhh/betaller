@@ -98,7 +98,10 @@ class Yurut {
   /// Her soruya varınca (`sonra: false`) ve oradan ayrılmadan hemen önce
   /// (`sonra: true`) çağrılır; kare almak için.
   final Future<void> Function(Soru s, bool sonra)? kare;
-  Yurut(this.c, this.k, this.yeni, {this.kare});
+
+  /// Sayfa kayarken ikinci dokunuşun gecikmesi; null: tek dokunuş.
+  final int? ciftMs;
+  Yurut(this.c, this.k, this.yeni, {this.kare, this.ciftMs});
 
   WidgetTester get t => c.t;
   AppLocalizations get l => lookupAppLocalizations(k.dil);
@@ -118,8 +121,13 @@ class Yurut {
     }
   }
 
-  Future<void> bas(Finder f) async {
+  Future<void> bas(Finder f, {bool cift = false}) async {
+    final yer = t.getCenter(f);
     await t.tap(f);
+    if (cift && ciftMs != null) {
+      await t.pump(Duration(milliseconds: ciftMs!));
+      await t.tapAt(yer);
+    }
     await _dur();
   }
 
@@ -155,7 +163,7 @@ class Yurut {
   Future<void> devam() async {
     await kare?.call(soru, true);
     yeni
-        ? await bas(find.byKey(const ValueKey('baslangic-devam')))
+        ? await bas(find.byKey(const ValueKey('baslangic-devam')), cift: true)
         : await yazi(l.continueBtn);
   }
 
