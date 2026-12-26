@@ -89,10 +89,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get disciplineTierSolid => 'Kokoh';
 
   @override
-  String get disciplineTierRelentless => 'Pantang Mundur';
+  String get disciplineTierRelentless => 'Pantang mundur';
 
   @override
-  String get disciplineTierUnbroken => 'Tak Terputus';
+  String get disciplineTierUnbroken => 'Tak terputus';
 
   @override
   String get disciplineTierLegend => 'Legenda';
@@ -124,7 +124,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get navProgress => 'Progres';
 
   @override
-  String get trackingSection => 'Alat pantau kamu';
+  String get trackingSection => 'Alat pantaumu';
 
   @override
   String get photosBenefit =>
@@ -136,7 +136,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get reportBenefit =>
-      'Nilai minggumu per hari dan lihat di mana yang kendor.';
+      'Nilai minggumu hari demi hari dan lihat di mana yang kendur.';
 
   @override
   String get photosCta => 'Tambah foto';
@@ -181,7 +181,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get currentHeight => 'Tinggi Saat Ini';
+  String get currentHeight => 'Tinggi saat ini';
 
   @override
   String get target => 'Target';
@@ -197,13 +197,13 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get updateAnalysis => 'Perbarui Analisis';
+  String get updateAnalysis => 'Perbarui analisis';
 
   @override
   String get analysisSubtitle => 'Prediksi dari tinggi sebelumnya + kebiasaan';
 
   @override
-  String get dailyRoutines => 'Rutinitas Harian';
+  String get dailyRoutines => 'Rutinitas harian';
 
   @override
   String get allRoutinesDone => 'Semua rutinitas selesai!';
@@ -215,7 +215,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get sleep => 'Tidur';
 
   @override
-  String get growthSummary => 'Ringkasan Pertumbuhan';
+  String get growthSummary => 'Ringkasan pertumbuhan';
 
   @override
   String get total => 'TOTAL';
@@ -227,10 +227,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get measurement => 'UKUR';
 
   @override
-  String get dailyTip => 'Tips Hari Ini';
+  String get dailyTip => 'Tips hari ini';
 
   @override
-  String get waterTracking => 'Pantau Minum';
+  String get waterTracking => 'Pantau minum';
 
   @override
   String get waterGoalReached => 'Target harian tercapai';
@@ -249,7 +249,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get sleepTracking => 'Pantau Tidur';
+  String get sleepTracking => 'Pantau tidur';
 
   @override
   String sleepTarget(String hours) {
@@ -287,7 +287,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get discipline => 'Disiplin';
 
   @override
-  String get improveScore => 'Naikkan Skormu';
+  String get improveScore => 'Naikkan skormu';
 
   @override
   String gradeProgress(String current, String next) {
@@ -295,50 +295,50 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get nutritionCritical => 'Nutrisi Kritis!';
+  String get nutritionCritical => 'Nutrisi kritis!';
 
   @override
-  String get nutritionStrengthen => 'Perkuat Nutrisi';
+  String get nutritionStrengthen => 'Perkuat nutrisi';
 
   @override
-  String get sleepRecordAdd => 'Catat Tidur';
+  String get sleepRecordAdd => 'Catat tidur';
 
   @override
-  String get sleepPoor => 'Jadwal Tidur Buruk';
+  String get sleepPoor => 'Jadwal tidur berantakan';
 
   @override
-  String get sleepImprove => 'Perbaiki Tidur';
+  String get sleepImprove => 'Perbaiki tidur';
 
   @override
-  String get startToday => 'Mulai Hari Ini!';
+  String get startToday => 'Mulai hari ini!';
 
   @override
   String routinesRemaining(int count) {
-    return '$count Rutinitas Lagi';
+    return '$count rutinitas lagi';
   }
 
   @override
-  String get keepStreak => 'Jaga Streak-mu';
+  String get keepStreak => 'Jaga streak-mu';
 
   @override
-  String get addFirstMeasurement => 'Tambah Ukuran Pertama';
+  String get addFirstMeasurement => 'Tambah ukuran pertama';
 
   @override
-  String get addMeasurement => 'Tambah Ukuran';
+  String get addMeasurement => 'Tambah ukuran';
 
   @override
   String waterHalfNotReached(String amount) {
-    return 'Kamu belum minum setengah dari target hari ini. Minum ${amount}L lagi.';
+    return 'Kamu belum minum setengah dari target hari ini. Minum $amount L lagi.';
   }
 
   @override
   String waterAlmostDone(String amount) {
-    return '${amount}L lagi untuk capai target minum. Hampir sampai!';
+    return '$amount L lagi untuk capai target minum. Hampir sampai!';
   }
 
   @override
   String bmiLow(String bmi) {
-    return 'BMI kamu $bmi, agak rendah. Tambah asupan protein dan kalori.';
+    return 'BMI-mu $bmi, agak rendah. Tambah asupan protein dan kalori.';
   }
 
   @override
@@ -349,7 +349,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String bmiHigh(String bmi) {
-    return 'BMI kamu $bmi, agak tinggi. Fokus ke pola makan sehat.';
+    return 'BMI-mu $bmi, agak tinggi. Fokus ke pola makan sehat.';
   }
 
   @override
@@ -376,7 +376,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String noRoutinesDone(int total) {
-    return 'Belum ada rutinitas selesai hari ini. Mulai dari salah satu dari $total!';
+    return 'Belum ada rutinitas selesai hari ini. Mulai salah satu dari $total!';
   }
 
   @override
@@ -413,7 +413,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Terus tambah ukuran. Setiap data baru bikin prediksi makin tepat.';
 
   @override
-  String get heightPrediction => 'Prediksi Tinggi';
+  String get heightPrediction => 'Prediksi tinggi';
 
   @override
   String get predictedHeightAt21 => 'Prediksi tinggi di usia 21';
@@ -423,7 +423,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Dihitung dari gabungan data genetik (orang tua), kecepatan tumbuh, BMI, dan usia.';
 
   @override
-  String get growthStatus => 'Status Pertumbuhan';
+  String get growthStatus => 'Status pertumbuhan';
 
   @override
   String get growthRemaining => 'Masih menantimu';
@@ -432,13 +432,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get growthBreakdown => 'Dari mana sentimeter itu datang';
 
   @override
-  String get geneticGainLabel => 'Tambahan Genetik';
+  String get geneticGainLabel => 'Tambahan genetik';
 
   @override
-  String get lifestyleLabel => 'Gaya Hidup';
+  String get lifestyleLabel => 'Gaya hidup';
 
   @override
-  String get geneticCeilingLabel => 'Batas Atas';
+  String get geneticCeilingLabel => 'Batas atas';
 
   @override
   String get reachableTargetHeight => 'Target tinggi yang bisa kamu capai';
@@ -457,7 +457,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String growthRate(String rating) {
-    return 'Laju tumbuh: $rating';
+    return 'Kecepatan tumbuh: $rating';
   }
 
   @override
@@ -496,19 +496,19 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get progressTitle => 'Pantau Progres';
+  String get progressTitle => 'Pantau progres';
 
   @override
   String get totalGrowth => 'Total';
 
   @override
-  String get lastDiff => 'Selisih Akhir';
+  String get lastDiff => 'Selisih terakhir';
 
   @override
-  String get measurementCount => 'Ukur';
+  String get measurementCount => 'Ukuran';
 
   @override
-  String get heightChart => 'Grafik Tinggi';
+  String get heightChart => 'Grafik tinggi';
 
   @override
   String get chartMinData => 'Butuh minimal 2 ukuran untuk grafik';
@@ -524,7 +524,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get measurementHistory => 'RIWAYAT UKURAN';
 
   @override
-  String get deleteTitle => 'Hapus Ukuran';
+  String get deleteTitle => 'Hapus ukuran';
 
   @override
   String get deleteMessage => 'Yakin mau menghapus ukuran ini?';
@@ -536,18 +536,18 @@ class AppLocalizationsId extends AppLocalizations {
   String get delete => 'Hapus';
 
   @override
-  String get newMeasurement => 'Ukuran Tinggi Baru';
+  String get newMeasurement => 'Ukuran tinggi baru';
 
   @override
   String get routines => 'Rutinitas';
 
   @override
   String streakDays(int days) {
-    return '$days Hari';
+    return '$days hari';
   }
 
   @override
-  String get progressStatus => 'Status Progres';
+  String get progressStatus => 'Status progres';
 
   @override
   String get completedLabel => 'Selesai!';
@@ -556,7 +556,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get all => 'Semua';
 
   @override
-  String get exercise => 'Olahraga';
+  String get exercise => 'Latihan';
 
   @override
   String get posture => 'Postur';
@@ -569,11 +569,11 @@ class AppLocalizationsId extends AppLocalizations {
       other: '$days hari',
       one: '$days hari',
     );
-    return 'Terbaik: $_temp0';
+    return 'Rekor: $_temp0';
   }
 
   @override
-  String get editProfile => 'Edit Profil';
+  String get editProfile => 'Edit profil';
 
   @override
   String get editProfileSubtitle => 'Perbarui tinggi, berat, usia';
@@ -593,10 +593,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get weightKg => 'Berat (kg)';
 
   @override
-  String get fatherHeight => 'Tinggi Ayah (cm)';
+  String get fatherHeight => 'Tinggi ayah (cm)';
 
   @override
-  String get motherHeight => 'Tinggi Ibu (cm)';
+  String get motherHeight => 'Tinggi ibu (cm)';
 
   @override
   String get notifications => 'Notifikasi';
@@ -653,7 +653,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get reminderCustomBody => 'Waktu yang kamu atur sudah tiba.';
 
   @override
-  String get reminderExercise => 'Olahraga';
+  String get reminderExercise => 'Latihan';
 
   @override
   String get reminderNutrition => 'Nutrisi';
@@ -686,13 +686,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get premiumSubtitle => 'Buka semua fitur';
 
   @override
-  String get rateUs => 'Beri Rating';
+  String get rateUs => 'Beri nilai';
 
   @override
   String get rateSubtitle => 'Suka aplikasinya? Kasih kami 5 bintang!';
 
   @override
-  String get share => 'Bagikan Aplikasi';
+  String get share => 'Bagikan aplikasi';
 
   @override
   String get shareSubtitle => 'Ceritakan BeTaller ke temanmu';
@@ -702,19 +702,19 @@ class AppLocalizationsId extends AppLocalizations {
       'Aku menemukan potensi tinggi badanku dengan BeTaller! Coba juga: https://apps.apple.com/app/id6761445065';
 
   @override
-  String get feedback => 'Kirim Masukan';
+  String get feedback => 'Kirim masukan';
 
   @override
   String get feedbackSubtitle => 'Hubungi kami';
 
   @override
-  String get resetData => 'Reset Semua Data';
+  String get resetData => 'Reset semua data';
 
   @override
   String get resetSubtitle => 'Semua data akan dihapus';
 
   @override
-  String get resetTitle => 'Reset Data';
+  String get resetTitle => 'Reset data';
 
   @override
   String get resetMessage =>
@@ -756,10 +756,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get profileTotalGrowth => 'Total';
 
   @override
-  String get currentStreak => 'Streak Saat Ini';
+  String get currentStreak => 'Streak saat ini';
 
   @override
-  String get bestStreakLabel => 'Streak Terbaik';
+  String get bestStreakLabel => 'Streak terbaik';
 
   @override
   String get achievementLabel => 'Pencapaian';
@@ -795,7 +795,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get onboardingSubtitle => 'Temukan potensi tinggi badanmu';
 
   @override
-  String get onboardingMeetYou => 'Kenalan Dulu, Yuk';
+  String get onboardingMeetYou => 'Kenalan dulu, yuk';
 
   @override
   String get onboardingInfoNeeded => 'Info dasar untuk analisis.';
@@ -807,20 +807,20 @@ class AppLocalizationsId extends AppLocalizations {
   String get birthDateLabel => 'TANGGAL LAHIR';
 
   @override
-  String get bodyMeasurements => 'Ukuran Tubuh';
+  String get bodyMeasurements => 'Ukuran tubuh';
 
   @override
   String get bodyInfo =>
       'Tinggi dan berat badanmu sekarang dibutuhkan untuk analisis.';
 
   @override
-  String get geneticData => 'Data Genetik';
+  String get geneticData => 'Data genetik';
 
   @override
   String get geneticInfo => 'Tinggi orang tua menentukan potensi genetikmu.';
 
   @override
-  String get pastHeights => 'Tinggi Sebelumnya';
+  String get pastHeights => 'Tinggi sebelumnya';
 
   @override
   String get pastHeightsInfo =>
@@ -839,10 +839,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get habitsInfo => 'Gaya hidupmu langsung memengaruhi prediksi.';
 
   @override
-  String get weeklyExercise => 'Olahraga Mingguan';
+  String get weeklyExercise => 'Latihan mingguan';
 
   @override
-  String get dailySleep => 'Tidur Harian';
+  String get dailySleep => 'Tidur harian';
 
   @override
   String get nutritionQuality => 'KUALITAS NUTRISI';
@@ -863,10 +863,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get nutritionGood => 'Baik';
 
   @override
-  String get nutritionGreat => 'Sangat Baik';
+  String get nutritionGreat => 'Sangat baik';
 
   @override
-  String get startAnalysis => 'Mulai Analisis';
+  String get startAnalysis => 'Mulai analisis';
 
   @override
   String get continueBtn => 'Lanjut';
@@ -881,16 +881,16 @@ class AppLocalizationsId extends AppLocalizations {
   String get analysisComplete => 'Selesai!';
 
   @override
-  String get analysisDataReceivedTitle => 'Data Diterima';
+  String get analysisDataReceivedTitle => 'Data diterima';
 
   @override
   String get analysisDataReceivedSubtitle => 'Memulai analisismu...';
 
   @override
-  String get yourScore => 'Skor BeTaller Kamu';
+  String get yourScore => 'Skor BeTaller kamu';
 
   @override
-  String get letsStart => 'Ayo Mulai';
+  String get letsStart => 'Ayo mulai';
 
   @override
   String get splashJourneySubtitle => 'Perjalananmu dimulai. 🚀';
@@ -942,7 +942,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get predictedLabel => 'PREDIKSI';
 
   @override
-  String get yearlyPredictions => 'Prediksi Tahunan';
+  String get yearlyPredictions => 'Prediksi tahunan';
 
   @override
   String get tipMorningMeasure =>
@@ -954,7 +954,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tipGrowthHormone =>
-      'Hormon pertumbuhan memuncak saat tidur. Usahakan sudah tidur antara jam 22.00-02.00!';
+      'Hormon pertumbuhan memuncak saat tidur. Usahakan sudah tidur antara pukul 22.00-02.00!';
 
   @override
   String get tipVitaminD =>
@@ -973,53 +973,53 @@ class AppLocalizationsId extends AppLocalizations {
       'Stres menekan hormon pertumbuhan. Kurangi stres dengan meditasi dan yoga.';
 
   @override
-  String get routineMorningStretch => 'Peregangan Pagi';
+  String get routineMorningStretch => 'Peregangan pagi';
 
   @override
   String get routineMorningStretchDesc =>
       'Lakukan peregangan 10 menit begitu bangun tidur. Regangkan tulang belakang dan otot kaki.';
 
   @override
-  String get routineBarHanging => 'Bergantung di Palang';
+  String get routineBarHanging => 'Bergantung di palang';
 
   @override
   String get routineBarHangingDesc =>
       'Bergantunglah di palang untuk meregangkan bahu dan punggung. 3 set x 30 detik.';
 
   @override
-  String get routineCobraStretch => 'Peregangan Kobra';
+  String get routineCobraStretch => 'Peregangan kobra';
 
   @override
   String get routineCobraStretchDesc =>
       'Tengkurap lalu angkat badan atas. Regangkan tulang belakang. 3 set x 15 detik.';
 
   @override
-  String get routineJumping => 'Latihan Lompat';
+  String get routineJumping => 'Latihan lompat';
 
   @override
   String get routineJumpingDesc =>
-      'Lompat tali atau squat jump. Membantu menguatkan tulang. 3 set x 20 repetisi.';
+      'Lompat tali atau squat jump. Membantu menguatkan tulang. 3 set x 20 kali.';
 
   @override
-  String get routineSwimming => 'Renang atau Basket';
+  String get routineSwimming => 'Renang atau basket';
 
   @override
   String get routineSwimmingDesc =>
       'Lakukan olahraga yang kamu sukai untuk kebugaran dan kekuatan. Minimal 30 menit.';
 
   @override
-  String get routineYoga => 'Yoga & Peregangan Malam';
+  String get routineYoga => 'Yoga & peregangan malam';
 
   @override
   String get routineYogaDesc =>
       'Rutinitas yoga dan peregangan sebelum tidur. Lepaskan stres, rilekskan otot.';
 
   @override
-  String get routineProtein => 'Asupan Protein';
+  String get routineProtein => 'Asupan protein';
 
   @override
   String get routineProteinDesc =>
-      'Telur, ayam, ikan, susu. Minimal 1.5g/kg protein per hari.';
+      'Telur, ayam, ikan, susu. Minimal 1,5 g/kg protein per hari.';
 
   @override
   String get routineCalcium => 'Kalsium & Vitamin D';
@@ -1029,49 +1029,49 @@ class AppLocalizationsId extends AppLocalizations {
       'Konsumsi susu, keju, yogurt. Berjemur 15 menit. Penting untuk perkembangan tulang.';
 
   @override
-  String get routineWater => 'Target Minum Air';
+  String get routineWater => 'Target minum air';
 
   @override
   String get routineWaterDesc =>
       'Minum minimal 2-3 liter air sehari. Penting untuk metabolisme dan pertumbuhan.';
 
   @override
-  String get routineAvoidJunk => 'Hindari Junk Food';
+  String get routineAvoidJunk => 'Hindari junk food';
 
   @override
   String get routineAvoidJunkDesc =>
       'Jauhi makanan cepat saji, minuman manis, dan makanan olahan.';
 
   @override
-  String get routineSleep => 'Tidur Berkualitas (8-10 jam)';
+  String get routineSleep => 'Tidur berkualitas (8-10 jam)';
 
   @override
   String get routineSleepDesc =>
-      'Hormon pertumbuhan dilepaskan saat tidur. Jam 22.00-06.00 adalah jam emas.';
+      'Hormon pertumbuhan dilepaskan saat tidur. Pukul 22.00-06.00 adalah jam emas.';
 
   @override
-  String get routineNoScreen => 'Lepas Layar Sebelum Tidur';
+  String get routineNoScreen => 'Lepas layar sebelum tidur';
 
   @override
   String get routineNoScreenDesc =>
       'Jauhkan HP dan komputer 1 jam sebelum tidur. Jangan hambat produksi melatonin.';
 
   @override
-  String get routinePosture => 'Cek Postur';
+  String get routinePosture => 'Cek postur';
 
   @override
   String get routinePostureDesc =>
       'Punggung tegak, bahu ke belakang. Cek tiap jam. Postur bagus = beda 2-3 cm.';
 
   @override
-  String get routineWallStand => 'Latihan Berdiri di Dinding';
+  String get routineWallStand => 'Latihan berdiri di dinding';
 
   @override
   String get routineWallStandDesc =>
       'Bersandar ke dinding: tumit, pinggul, bahu, kepala menempel. Tahan 5 menit.';
 
   @override
-  String get routineSprintIntervals => 'Latihan Interval Sprint';
+  String get routineSprintIntervals => 'Latihan interval sprint';
 
   @override
   String get routineSprintIntervalsDesc =>
@@ -1085,102 +1085,102 @@ class AppLocalizationsId extends AppLocalizations {
       'Latihan interval intensitas tinggi meningkatkan kebugaran dan kekuatan.';
 
   @override
-  String get routineSquats => 'Squat Tanpa Beban';
+  String get routineSquats => 'Squat tanpa beban';
 
   @override
   String get routineSquatsDesc =>
       'Squat dengan berat badan menguatkan kaki dan otot penopang postur.';
 
   @override
-  String get routineDeadliftStretch => 'Peregangan Deadlift';
+  String get routineDeadliftStretch => 'Peregangan deadlift';
 
   @override
   String get routineDeadliftStretchDesc =>
       'Peregangan deadlift untuk hamstring yang lentur dan punggung yang lebih kuat.';
 
   @override
-  String get routineOverheadPress => 'Overhead Press';
+  String get routineOverheadPress => 'Overhead press';
 
   @override
   String get routineOverheadPressDesc =>
       'Overhead press menguatkan bahu dan otot postur.';
 
   @override
-  String get routineSkippingRope => 'Lompat Tali';
+  String get routineSkippingRope => 'Lompat tali';
 
   @override
   String get routineSkippingRopeDesc =>
       'Lompat tali berulang memberi beban pada tulang kaki dan membantu menguatkannya.';
 
   @override
-  String get routinePilatesCore => 'Pilates Inti';
+  String get routinePilatesCore => 'Pilates inti';
 
   @override
   String get routinePilatesCoreDesc =>
       'Latihan inti pilates mendukung kelurusan tulang belakang dan postur.';
 
   @override
-  String get routineInversionHang => 'Bergantung Terbalik';
+  String get routineInversionHang => 'Bergantung terbalik';
 
   @override
   String get routineInversionHangDesc =>
       'Inversi dapat merilekskan otot punggung. Perubahan tinggi apa pun hanya sementara.';
 
   @override
-  String get routineZincIntake => 'Makanan Kaya Zinc';
+  String get routineZincIntake => 'Makanan kaya zinc';
 
   @override
   String get routineZincIntakeDesc =>
       'Konsumsi makanan kaya zinc sepanjang hari untuk produksi hormon pertumbuhan.';
 
   @override
-  String get routineVitaminDSunlight => 'Vitamin D & Sinar Matahari';
+  String get routineVitaminDSunlight => 'Vitamin D & sinar matahari';
 
   @override
   String get routineVitaminDSunlightDesc =>
       'Kena sinar matahari langsung minimal 15 menit untuk pembentukan vitamin D dan pertumbuhan tulang.';
 
   @override
-  String get routineArginineFoods => 'Makanan Kaya Arginin';
+  String get routineArginineFoods => 'Makanan kaya arginin';
 
   @override
   String get routineArginineFoodsDesc =>
       'Makan makanan kaya arginin untuk merangsang sekresi hormon pertumbuhan.';
 
   @override
-  String get routineDailyCalories => 'Target Kalori Harian';
+  String get routineDailyCalories => 'Target kalori harian';
 
   @override
   String get routineDailyCaloriesDesc =>
       'Capai target kalori harianmu. Makan terlalu sedikit memperlambat pertumbuhan.';
 
   @override
-  String get routineSleepEnvironment => 'Atur Suasana Tidur';
+  String get routineSleepEnvironment => 'Atur suasana tidur';
 
   @override
   String get routineSleepEnvironmentDesc =>
       'Buat kamar tidur gelap dan sejuk untuk memaksimalkan melatonin dan hormon pertumbuhan.';
 
   @override
-  String get routinePreSleepRoutine => 'Bersantai Sebelum Tidur';
+  String get routinePreSleepRoutine => 'Bersantai sebelum tidur';
 
   @override
   String get routinePreSleepRoutineDesc =>
       'Rutinitas sebelum tidur yang konsisten meningkatkan kualitas tidur nyenyak sebesar 23%.';
 
   @override
-  String get routineNeckStretches => 'Peregangan Leher';
+  String get routineNeckStretches => 'Peregangan leher';
 
   @override
   String get routineNeckStretchesDesc =>
       'Peregangan leher mengurangi tekanan dan memperbaiki kelurusan leher.';
 
   @override
-  String get routineShoulderRolls => 'Putar & Buka Bahu';
+  String get routineShoulderRolls => 'Putar & buka bahu';
 
   @override
   String get routineShoulderRollsDesc =>
-      'Membuka bahu memperbaiki postur membungkuk, bisa terlihat 1-2cm lebih tinggi.';
+      'Membuka bahu memperbaiki postur membungkuk, bisa terlihat 1-2 cm lebih tinggi.';
 
   @override
   String get achieveCommitment => 'Komitmen';
@@ -1190,51 +1190,51 @@ class AppLocalizationsId extends AppLocalizations {
       'Isi semua datamu, jelajahi aplikasi, dan mulai pakai';
 
   @override
-  String get achieveFirstDay => 'Langkah Pertama';
+  String get achieveFirstDay => 'Langkah pertama';
 
   @override
   String get achieveFirstDayDesc => 'Selesaikan hari pertamamu';
 
   @override
-  String get achieveThreeStreak => 'Streak 3 Hari';
+  String get achieveThreeStreak => 'Streak 3 hari';
 
   @override
   String get achieveThreeStreakDesc =>
       'Selesaikan rutinitas 3 hari berturut-turut';
 
   @override
-  String get achieveWeekStreak => 'Streak 7 Hari';
+  String get achieveWeekStreak => 'Streak 7 hari';
 
   @override
   String get achieveWeekStreakDesc =>
       'Selesaikan rutinitas 7 hari berturut-turut';
 
   @override
-  String get achieveTwoWeekStreak => 'Streak 14 Hari';
+  String get achieveTwoWeekStreak => 'Streak 14 hari';
 
   @override
   String get achieveTwoWeekStreakDesc => 'Lanjut terus 14 hari tanpa putus';
 
   @override
-  String get achieveMonthStreak => 'Streak 30 Hari';
+  String get achieveMonthStreak => 'Streak 30 hari';
 
   @override
   String get achieveMonthStreakDesc => 'Selesaikan 30 hari berturut-turut';
 
   @override
-  String get achieveTwoMonthStreak => 'Streak 60 Hari';
+  String get achieveTwoMonthStreak => 'Streak 60 hari';
 
   @override
   String get achieveTwoMonthStreakDesc => 'Selesaikan 60 hari berturut-turut';
 
   @override
-  String get achieveHundredStreak => 'Streak 100 Hari';
+  String get achieveHundredStreak => 'Streak 100 hari';
 
   @override
   String get achieveHundredStreakDesc => 'Selesaikan 100 hari berturut-turut';
 
   @override
-  String get achieveFirstMeasure => 'Ukuran Pertama';
+  String get achieveFirstMeasure => 'Ukuran pertama';
 
   @override
   String get achieveFirstMeasureDesc => 'Catat ukuran tinggi pertamamu';
@@ -1246,19 +1246,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get achieveThreeMeasuresDesc => 'Catat 3 ukuran tinggi';
 
   @override
-  String get achieveFiveMeasures => 'Rajin Memantau';
+  String get achieveFiveMeasures => 'Rajin memantau';
 
   @override
   String get achieveFiveMeasuresDesc => 'Catat 5 ukuran tinggi';
 
   @override
-  String get achieveTenMeasures => 'Pemburu Data';
+  String get achieveTenMeasures => 'Pemburu data';
 
   @override
   String get achieveTenMeasuresDesc => 'Catat 10 ukuran tinggi';
 
   @override
-  String get achieveFirstCm => 'Sentimeter Pertama';
+  String get achieveFirstCm => 'Sentimeter pertama';
 
   @override
   String get achieveFirstCmDesc => 'Catat total tumbuh 1 cm';
@@ -1311,10 +1311,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get quote9 => 'Investasi terbaik adalah pada dirimu sendiri.';
 
   @override
-  String get quote10 => 'Setiap hari kamu makin dekat ke tujuanmu.';
+  String get quote10 => 'Setiap hari kamu makin dekat ke targetmu.';
 
   @override
-  String get quote11 => 'Berubah itu sulit, tapi menyesal lebih sulit.';
+  String get quote11 => 'Berubah itu berat, tapi menyesal lebih berat.';
 
   @override
   String get quote12 => 'Tubuhmu berharga, rawat baik-baik.';
@@ -1323,7 +1323,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get quote13 => 'Sainganmu adalah dirimu kemarin. Kalahkan hari ini!';
 
   @override
-  String get quote14 => 'BeTaller = Sabar + Disiplin + Yakin';
+  String get quote14 => 'BeTaller = sabar + disiplin + yakin';
 
   @override
   String get quote15 => 'Percaya pada dirimu, prosesnya akan membentukmu.';
@@ -1345,13 +1345,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get bmiUnderweight => 'Kurus';
 
   @override
-  String get bmiOverweight => 'Berat Berlebih';
+  String get bmiOverweight => 'Berat berlebih';
 
   @override
   String get bmiObese => 'Obesitas';
 
   @override
-  String get velocityExcellent => 'Sangat Baik';
+  String get velocityExcellent => 'Sangat baik';
 
   @override
   String get velocityNormal => 'Normal';
@@ -1360,7 +1360,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get velocitySlow => 'Lambat';
 
   @override
-  String get velocityVeryLow => 'Sangat Rendah';
+  String get velocityVeryLow => 'Sangat rendah';
 
   @override
   String durationMinutes(String min) {
@@ -1391,13 +1391,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get onboardingStep4 => 'Lihat prediksi dan skormu';
 
   @override
-  String get hoursShort => 'j';
+  String get hoursShort => 'jam';
 
   @override
-  String get selectLanguage => 'Pilih Bahasa';
+  String get selectLanguage => 'Pilih bahasa';
 
   @override
-  String get systemLanguage => 'Bahasa Sistem';
+  String get systemLanguage => 'Bahasa sistem';
 
   @override
   String get emailSubject => 'Masukan BeTaller';
@@ -1407,11 +1407,11 @@ class AppLocalizationsId extends AppLocalizations {
       'Usia yang tidak kamu tahu boleh dikosongkan. Isi 1-2 tinggi sebelumnya sudah cukup.';
 
   @override
-  String get obPastHeightsTitle => 'Tinggi Sebelumnya';
+  String get obPastHeightsTitle => 'Tinggi sebelumnya';
 
   @override
   String get obPastHeightsSubPart1 =>
-      'Tinggi badanmu dulu bikin prediksi lebih akurat.';
+      'Tinggimu dulu bikin prediksi lebih akurat.';
 
   @override
   String get obPastHeightsSubPart2 => ' ';
@@ -1425,27 +1425,27 @@ class AppLocalizationsId extends AppLocalizations {
   String get obSkip => 'Lewati';
 
   @override
-  String get obNext => 'Berikutnya';
+  String get obNext => 'Lanjut';
 
   @override
-  String get obSkipAll => 'Lewati Semua';
+  String get obSkipAll => 'Lewati semua';
 
   @override
   String get currentSuffix => '(sekarang)';
 
   @override
   String personalizedProtein(String amount) {
-    return 'Telur, ayam, ikan, susu. Makan minimal ${amount}g protein per hari.';
+    return 'Telur, ayam, ikan, susu. Makan minimal $amount g protein per hari.';
   }
 
   @override
   String personalizedWater(String amount) {
-    return 'Minum minimal ${amount}L air per hari. Penting untuk metabolisme dan pertumbuhan.';
+    return 'Minum minimal $amount L air per hari. Penting untuk metabolisme dan pertumbuhan.';
   }
 
   @override
   String personalizedSleep(String hours) {
-    return 'Hormon pertumbuhan dilepaskan saat tidur. Tidur minimal $hours jam. Jam 22.00-06.00 jam emas.';
+    return 'Hormon pertumbuhan dilepaskan saat tidur. Tidur minimal $hours jam. Pukul 22.00-06.00 jam emas.';
   }
 
   @override
@@ -1478,13 +1478,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get cmPerYear => 'cm/tahun';
 
   @override
-  String get howToDoIt => 'Cara Melakukan';
+  String get howToDoIt => 'Cara melakukan';
 
   @override
-  String get musclesTargeted => 'Otot & Tulang yang Dilatih';
+  String get musclesTargeted => 'Otot & tulang yang dilatih';
 
   @override
-  String get scientificBasis => 'Dasar Ilmiah';
+  String get scientificBasis => 'Dasar ilmiah';
 
   @override
   String setXofY(String current, String total) {
@@ -1493,26 +1493,26 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String restBeforeSet(String set) {
-    return 'Istirahat sebelum Set $set';
+    return 'Istirahat sebelum set $set';
   }
 
   @override
-  String get allSetsComplete => 'Semua Set Selesai!';
+  String get allSetsComplete => 'Semua set selesai!';
 
   @override
-  String get setTimer => 'Timer Set';
+  String get setTimer => 'Timer set';
 
   @override
-  String get setTracker => 'Pencatat Set';
+  String get setTracker => 'Pencatat set';
 
   @override
-  String get builtInTimer => 'Timer Bawaan';
+  String get builtInTimer => 'Timer bawaan';
 
   @override
-  String get markComplete => 'Tandai Selesai';
+  String get markComplete => 'Tandai selesai';
 
   @override
-  String get markIncomplete => 'Tandai Belum Selesai';
+  String get markIncomplete => 'Tandai belum selesai';
 
   @override
   String get done => 'Selesai';
@@ -1530,7 +1530,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get resetTimer => 'Reset';
 
   @override
-  String get skipRest => 'Lewati Istirahat';
+  String get skipRest => 'Lewati istirahat';
 
   @override
   String get restart => 'Ulangi';
@@ -1578,19 +1578,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get categoryMyths => 'Mitos';
 
   @override
-  String get scientificReferences => 'Referensi Ilmiah';
+  String get scientificReferences => 'Referensi ilmiah';
 
   @override
-  String get relatedRoutines => 'Rutinitas Terkait';
+  String get relatedRoutines => 'Rutinitas terkait';
 
   @override
   String get nutritionTitle => 'Nutrisi';
 
   @override
-  String get sectionMealPlan => 'Menu Makan';
+  String get sectionMealPlan => 'Menu makan';
 
   @override
-  String get sectionNutrients => 'Zat Gizi';
+  String get sectionNutrients => 'Zat gizi';
 
   @override
   String get sectionFoods => 'Makanan';
@@ -1600,17 +1600,17 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return 'Rencana Hari Ini — $day';
+    return 'Rencana hari ini, $day';
   }
 
   @override
   String get breakfast => 'Sarapan';
 
   @override
-  String get lunch => 'Makan Siang';
+  String get lunch => 'Makan siang';
 
   @override
-  String get dinner => 'Makan Malam';
+  String get dinner => 'Makan malam';
 
   @override
   String get snacks => 'Camilan';
@@ -1640,10 +1640,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get topFoodSources => 'SUMBER MAKANAN TERBAIK';
 
   @override
-  String get categoryDairy => 'Susu & Olahan';
+  String get categoryDairy => 'Susu & olahan';
 
   @override
-  String get categoryMeatFish => 'Daging & Ikan';
+  String get categoryMeatFish => 'Daging & ikan';
 
   @override
   String get categoryVegetables => 'Sayuran';
@@ -1652,13 +1652,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get categoryFruits => 'Buah';
 
   @override
-  String get categoryGrains => 'Biji-bijian & Kacang';
+  String get categoryGrains => 'Biji-bijian & kacang';
 
   @override
-  String get categoryNutsSeeds => 'Kacang & Biji';
+  String get categoryNutsSeeds => 'Kacang & biji';
 
   @override
-  String get weeklyReportTitle => 'Laporan Mingguan';
+  String get weeklyReportTitle => 'Laporan mingguan';
 
   @override
   String get weeklyScoreLabel => 'Skor minggu ini';
@@ -1697,19 +1697,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get imperialShort => 'Imperial';
 
   @override
-  String get dailyScores => 'Skor Harian';
+  String get dailyScores => 'Skor harian';
 
   @override
-  String get waterToday2 => 'Minum Hari Ini';
+  String get waterToday2 => 'Minum hari ini';
 
   @override
-  String get sleepToday => 'Tidur Hari Ini';
+  String get sleepToday => 'Tidur hari ini';
 
   @override
-  String get routineCompletion => 'Penyelesaian Rutinitas';
+  String get routineCompletion => 'Penyelesaian rutinitas';
 
   @override
-  String get xpAndLevel => 'XP & Level';
+  String get xpAndLevel => 'XP & level';
 
   @override
   String xpToNextLevel(String xp) {
@@ -1717,7 +1717,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get activeChallenges => 'Tantangan Aktif';
+  String get activeChallenges => 'Tantangan aktif';
 
   @override
   String nOfMCompleted(String n, String m) {
@@ -1725,13 +1725,13 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get shareYourProgress => 'Bagikan Progresmu';
+  String get shareYourProgress => 'Bagikan progresmu';
 
   @override
   String get shareComingSoon => 'Fitur berbagi segera hadir!';
 
   @override
-  String get premiumTest => 'Premium (Tes)';
+  String get premiumTest => 'Premium (tes)';
 
   @override
   String get premiumActive => 'Aktif';
@@ -1740,7 +1740,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get premiumFree => 'Gratis';
 
   @override
-  String get weeklyReportMenu => 'Laporan Mingguan';
+  String get weeklyReportMenu => 'Laporan mingguan';
 
   @override
   String get weeklyReportMenuSubtitle => 'Ringkasan progresmu';
@@ -1844,66 +1844,66 @@ class AppLocalizationsId extends AppLocalizations {
   String get levelUltimate => 'Tertinggi';
 
   @override
-  String get challengeCompleteAllRoutines => 'Selesaikan Semua Rutinitas';
+  String get challengeCompleteAllRoutines => 'Selesaikan semua rutinitas';
 
   @override
   String get challengeCompleteAllRoutinesDesc =>
       'Selesaikan semua rutinitas hari ini';
 
   @override
-  String get challengeHydrationHero => 'Pahlawan Hidrasi';
+  String get challengeHydrationHero => 'Pahlawan hidrasi';
 
   @override
   String get challengeHydrationHeroDesc => 'Capai target minum harianmu';
 
   @override
-  String get challengeEarlySleeper => 'Tidur Awal';
+  String get challengeEarlySleeper => 'Tidur awal';
 
   @override
   String get challengeEarlySleeperDesc => 'Catat tidur 8+ jam';
 
   @override
-  String get challengeExerciseTrio => 'Trio Latihan';
+  String get challengeExerciseTrio => 'Trio latihan';
 
   @override
-  String get challengeExerciseTrioDesc => 'Selesaikan 3 rutinitas olahraga';
+  String get challengeExerciseTrioDesc => 'Selesaikan 3 rutinitas latihan';
 
   @override
-  String get challengeMorningStretch => 'Peregangan Pagi';
+  String get challengeMorningStretch => 'Peregangan pagi';
 
   @override
   String get challengeMorningStretchDesc =>
-      'Lakukan peregangan pagi sebelum jam 09.00';
+      'Lakukan peregangan pagi sebelum pukul 09.00';
 
   @override
-  String get challenge7DayWarrior => 'Pejuang 7 Hari';
+  String get challenge7DayWarrior => 'Pejuang 7 hari';
 
   @override
   String get challenge7DayWarriorDesc =>
       'Selesaikan semua rutinitas 7 hari berturut-turut';
 
   @override
-  String get challengeGrowthTracker => 'Pemantau Tumbuh';
+  String get challengeGrowthTracker => 'Pemantau tumbuh';
 
   @override
   String get challengeGrowthTrackerDesc => 'Catat ukuran tinggi minggu ini';
 
   @override
-  String get challengeHydrationWeek => 'Minggu Hidrasi';
+  String get challengeHydrationWeek => 'Minggu hidrasi';
 
   @override
   String get challengeHydrationWeekDesc =>
       'Capai target minum 5 hari minggu ini';
 
   @override
-  String get challengeFitnessChampion => 'Juara Kebugaran';
+  String get challengeFitnessChampion => 'Juara kebugaran';
 
   @override
   String get challengeFitnessChampionDesc =>
-      'Selesaikan 15 rutinitas olahraga minggu ini';
+      'Selesaikan 15 rutinitas latihan minggu ini';
 
   @override
-  String get challengeSleepMaster => 'Master Tidur';
+  String get challengeSleepMaster => 'Master tidur';
 
   @override
   String get challengeSleepMasterDesc => 'Catat tidur 8+ jam selama 5 hari';
@@ -1912,33 +1912,33 @@ class AppLocalizationsId extends AppLocalizations {
   String get performanceDashboard => 'DASBOR PERFORMA';
 
   @override
-  String get tierA => 'TIER A';
+  String get tierA => 'LEVEL A';
 
   @override
-  String get tierB => 'TIER B';
+  String get tierB => 'LEVEL B';
 
   @override
-  String get tierC => 'TIER C';
+  String get tierC => 'LEVEL C';
 
   @override
-  String get tierD => 'TIER D';
+  String get tierD => 'LEVEL D';
 
   @override
-  String get tierE => 'TIER E';
+  String get tierE => 'LEVEL E';
 
   @override
-  String get maxTierReached => 'TIER TERTINGGI TERCAPAI';
+  String get maxTierReached => 'LEVEL TERTINGGI TERCAPAI';
 
   @override
   String nextTierHint(String tier, String pts) {
-    return 'Tier berikutnya: $tier · butuh +$pts poin';
+    return 'Level berikutnya: $tier · butuh +$pts poin';
   }
 
   @override
   String get premiumBadge => 'Premium';
 
   @override
-  String get manageRoutines => 'Atur Rutinitas';
+  String get manageRoutines => 'Atur rutinitas';
 
   @override
   String get manageRoutinesSubtitle =>
@@ -1956,25 +1956,25 @@ class AppLocalizationsId extends AppLocalizations {
   String get hideAll => 'Sembunyikan semua';
 
   @override
-  String get heightAnalysis => 'Analisis Tinggi';
+  String get heightAnalysis => 'Analisis tinggi';
 
   @override
-  String get heightVsPopulation => 'Posisimu di Grafik Pertumbuhan CDC';
+  String get heightVsPopulation => 'Posisimu di grafik pertumbuhan CDC';
 
   @override
-  String get globalAveragesTable => 'Rata-rata Tinggi per Usia (CDC)';
+  String get globalAveragesTable => 'Rata-rata tinggi per usia (CDC)';
 
   @override
   String get standingTall => 'Tinggi';
 
   @override
-  String get standingAboveAverage => 'Di Atas Rata-rata';
+  String get standingAboveAverage => 'Di atas rata-rata';
 
   @override
-  String get standingBelowAverage => 'Di Bawah Rata-rata';
+  String get standingBelowAverage => 'Di bawah rata-rata';
 
   @override
-  String get standingShort => 'Di Bawah Teman Sebaya';
+  String get standingShort => 'Di bawah teman sebaya';
 
   @override
   String get yourHeightStanding => 'POSISI TINGGIMU';
@@ -2000,7 +2000,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get belowAvg => 'Di bawah rata-rata';
 
   @override
-  String get whoDataSource => 'Grafik Pertumbuhan CDC AS';
+  String get whoDataSource => 'Grafik pertumbuhan CDC AS';
 
   @override
   String get percentileShort5 => 'ke-5';
@@ -2015,7 +2015,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get youLabel => 'Kamu';
 
   @override
-  String get avgHeightLabel => 'RATA2';
+  String get avgHeightLabel => 'RERATA';
 
   @override
   String get percentileLabel => 'PERSENTIL';
@@ -2040,7 +2040,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get quickRecipes => 'Resep';
 
   @override
-  String get wellnessTitle => 'Pantau Kesehatan';
+  String get wellnessTitle => 'Pantau kesehatan';
 
   @override
   String get wellnessHeader => 'KESEHATAN';
@@ -2050,7 +2050,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Pantau hal-hal yang memengaruhi pertumbuhanmu';
 
   @override
-  String get caffeineToday => 'Kafein Hari Ini';
+  String get caffeineToday => 'Kafein hari ini';
 
   @override
   String get withinLimits => 'Masih dalam batas sehat';
@@ -2065,7 +2065,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get resetToday => 'Reset hari ini';
 
   @override
-  String get stressToday => 'Stres Hari Ini';
+  String get stressToday => 'Stres hari ini';
 
   @override
   String get stressVeryCalmLabel => 'Sangat tenang, ideal untuk tumbuh';
@@ -2086,7 +2086,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get stressTapToLog => 'Ketuk untuk catat perasaanmu hari ini';
 
   @override
-  String get todaysJournal => 'Jurnal Hari Ini';
+  String get todaysJournal => 'Jurnal hari ini';
 
   @override
   String get journalNoNote => '(tanpa catatan)';
@@ -2095,7 +2095,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get journalEdit => 'Edit';
 
   @override
-  String get journalHowWasToday => 'Gimana hari ini?';
+  String get journalHowWasToday => 'Bagaimana hari ini?';
 
   @override
   String get journalSaved => 'Jurnal tersimpan · +5 XP';
@@ -2104,7 +2104,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get journalSaveEntry => 'Simpan catatan';
 
   @override
-  String get weeklyInsight => 'Wawasan Mingguan';
+  String get weeklyInsight => 'Ulasan mingguan';
 
   @override
   String get weeklyInsightCaffeine => 'KAFEIN';
@@ -2113,7 +2113,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get weeklyInsightStress => 'STRES';
 
   @override
-  String get weeklyInsightMood => 'SUASANA HATI';
+  String get weeklyInsightMood => 'MOOD';
 
   @override
   String get wellnessInfoTitle => 'Kenapa kesehatan itu penting';
@@ -2135,7 +2135,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get insightMoodLow =>
-      'Suasana hatimu lagi turun. Sinar matahari, tidur, dan olahraga ringan semuanya membantu.';
+      'Mood-mu lagi turun. Sinar matahari, tidur, dan olahraga ringan semuanya membantu.';
 
   @override
   String get insightGreat =>
@@ -2143,35 +2143,35 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get insightDefault =>
-      'Kesehatanmu sesuai jalur. Terus catat untuk wawasan yang lebih dalam.';
+      'Kesehatanmu sudah di jalur yang benar. Terus catat untuk ulasan yang lebih dalam.';
 
   @override
   String get insightNeedMoreData =>
-      'Catat beberapa hari lagi untuk melihat wawasan.';
+      'Catat beberapa hari lagi untuk melihat ulasan.';
 
   @override
-  String get progressPhotosTitle => 'Foto Progres';
+  String get progressPhotosTitle => 'Foto progres';
 
   @override
   String get progressPhotosHeader => 'FOTO PROGRES';
 
   @override
-  String get progressPhotosSubtitle => 'Pantau perjalanan visualmu';
+  String get progressPhotosSubtitle => 'Pantau perubahanmu lewat foto';
 
   @override
-  String get addProgressPhoto => 'Tambah Foto Progres';
+  String get addProgressPhoto => 'Tambah foto progres';
 
   @override
-  String get captureJourney => 'Abadikan perjalanan visualmu';
+  String get captureJourney => 'Abadikan perubahanmu lewat foto';
 
   @override
-  String get takePhoto => 'Ambil Foto';
+  String get takePhoto => 'Ambil foto';
 
   @override
-  String get chooseFromLibrary => 'Pilih dari Galeri';
+  String get chooseFromLibrary => 'Pilih dari galeri';
 
   @override
-  String get deletePhotoTitle => 'Hapus Foto?';
+  String get deletePhotoTitle => 'Hapus foto?';
 
   @override
   String get deletePhotoBody =>
@@ -2214,10 +2214,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get firstPhotoMessage =>
-      'Ambil foto pertamamu untuk mulai memantau progres visual.';
+      'Ambil foto pertamamu untuk mulai memantau perubahanmu.';
 
   @override
-  String get takeFirstPhoto => 'Ambil Foto Pertama';
+  String get takeFirstPhoto => 'Ambil foto pertama';
 
   @override
   String get beforeAfter => 'SEBELUM / SESUDAH';
@@ -2235,7 +2235,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get heightDialogMessage => 'Isi tinggimu saat ini untuk foto ini';
 
   @override
-  String get postureAnalysisTitle => 'Analisis Postur';
+  String get postureAnalysisTitle => 'Analisis postur';
 
   @override
   String get postureCoachHeader => 'PELATIH POSTUR';
@@ -2250,13 +2250,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get latestAnalysis => 'ANALISIS TERAKHIR';
 
   @override
-  String get headPosition => 'Posisi Kepala';
+  String get headPosition => 'Posisi kepala';
 
   @override
   String get progressLabel => 'PROGRES';
 
   @override
-  String get choosePhotoSource => 'Pilih Sumber Foto';
+  String get choosePhotoSource => 'Pilih sumber foto';
 
   @override
   String get sideProfileHint => 'Dari samping, seluruh badan masuk bingkai';
@@ -2265,10 +2265,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get howToTakePhoto => 'CARA MENGAMBIL FOTO';
 
   @override
-  String get takePosturePhoto => 'Ambil Foto Postur';
+  String get takePosturePhoto => 'Ambil foto postur';
 
   @override
-  String get postureExcellent => 'Sangat Baik';
+  String get postureExcellent => 'Sangat baik';
 
   @override
   String get postureGood => 'Baik';
@@ -2283,24 +2283,24 @@ class AppLocalizationsId extends AppLocalizations {
   String get recommendedExercises => 'LATIHAN YANG DISARANKAN';
 
   @override
-  String get postureWallStand => 'Berdiri di Dinding';
+  String get postureWallStand => 'Berdiri di dinding';
 
   @override
   String get postureWallStandDesc =>
       'Berdiri dengan punggung menempel dinding 2 menit setiap hari.';
 
   @override
-  String get postureChestOpener => 'Pembuka Dada';
+  String get postureChestOpener => 'Pembuka dada';
 
   @override
   String get postureChestOpenerDesc =>
       'Melemaskan otot dada kaku yang menarik bahu ke depan.';
 
   @override
-  String get postureChinTucks => 'Tarik Dagu';
+  String get postureChinTucks => 'Tarik dagu';
 
   @override
-  String get postureChinTucksDesc => 'Perbaiki posisi kepala maju — 3×10 kali.';
+  String get postureChinTucksDesc => 'Perbaiki posisi kepala maju, 3×10 kali.';
 
   @override
   String get postureDeadbug => 'Deadbug';
@@ -2325,10 +2325,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get recipesCategoryBreakfast => 'Sarapan';
 
   @override
-  String get recipesCategoryLunch => 'Makan Siang';
+  String get recipesCategoryLunch => 'Makan siang';
 
   @override
-  String get recipesCategoryDinner => 'Makan Malam';
+  String get recipesCategoryDinner => 'Makan malam';
 
   @override
   String get recipesCategorySnack => 'Camilan';
@@ -2369,10 +2369,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get recipeIngredients => 'Bahan';
 
   @override
-  String get recipeSteps => 'Cara Membuat';
+  String get recipeSteps => 'Cara membuat';
 
   @override
-  String get recipesGoalProtein => 'Tinggi Protein';
+  String get recipesGoalProtein => 'Tinggi protein';
 
   @override
   String get recipesGoalCalcium => 'Kalsium';
@@ -2381,7 +2381,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get recipesGoalOmega3 => 'Omega-3';
 
   @override
-  String get recipesGoalIron => 'Zat Besi';
+  String get recipesGoalIron => 'Zat besi';
 
   @override
   String get recipesNoMatch => 'Tidak ada resep yang cocok dengan filter ini';
@@ -2396,7 +2396,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get recipesClose => 'TUTUP';
 
   @override
-  String get recipesAboutTitle => 'Tentang Resep';
+  String get recipesAboutTitle => 'Tentang resep';
 
   @override
   String get recipesAboutBody =>
@@ -2415,7 +2415,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get animHintHighImpact => 'Beban tulang intensitas tinggi';
 
   @override
-  String get animHintMetabolicBurst => 'Latihan ledakan metabolik';
+  String get animHintMetabolicBurst => 'Latihan pembakar energi';
 
   @override
   String get animHintFullBodyStretch => 'Peregangan seluruh tubuh';
@@ -2445,7 +2445,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get animHintSpinalDisc => 'Hidrasi bantalan tulang belakang';
 
   @override
-  String get animHintCleanNutrition => 'Makan bersih';
+  String get animHintCleanNutrition => 'Makan sehat';
 
   @override
   String get animHintIgf1 => 'Optimasi IGF-1';
@@ -2490,7 +2490,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get animHintSleepOpt => 'Optimasi tidur';
 
   @override
-  String get animHintExercise => 'Olahraga';
+  String get animHintExercise => 'Latihan';
 
   @override
   String get formMorningStretch =>
@@ -2562,11 +2562,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get formAvoidJunk =>
-      'Ganti makanan cepat saji dengan makanan utuh. Ganti minuman manis dengan air. Baca label dan hindari bahan olahan.';
+      'Ganti makanan cepat saji dengan makanan segar. Ganti minuman manis dengan air. Baca label dan hindari bahan olahan.';
 
   @override
   String get formZincIntake =>
-      'Masukkan daging merah, biji labu, kacang arab, kacang mete, dan tiram ke menumu. Targetkan 8-11mg per hari.';
+      'Masukkan daging merah, biji labu, kacang arab, kacang mete, dan tiram ke menumu. Targetkan 8-11 mg per hari.';
 
   @override
   String get formVitaminDSunlight =>
@@ -2578,11 +2578,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get formDailyCalories =>
-      'Bagi kalorimu ke 3-5 kali makan dan jangan lewatkan sarapan. Utamakan makanan utuh daripada kalori kosong.';
+      'Bagi kalorimu ke 3-5 kali makan dan jangan lewatkan sarapan. Utamakan makanan segar daripada kalori kosong.';
 
   @override
   String get formQualitySleep =>
-      'Tidur paling lambat jam 22.00. Jaga kamar tetap gelap dan sejuk. Hindari kafein setelah jam 14.00.';
+      'Tidur paling lambat pukul 22.00. Jaga kamar tetap gelap dan sejuk. Hindari kafein setelah pukul 14.00.';
 
   @override
   String get formNoScreen =>
@@ -2626,7 +2626,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get sciJumping =>
-      'Lompatan berdampak tinggi memberi beban pada tulang dan membantu menguatkannya di masa remaja';
+      'Lompatan dengan benturan tinggi memberi beban pada tulang dan membantu menguatkannya di masa remaja';
 
   @override
   String get sciSwimmingBasketball =>
@@ -2701,7 +2701,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get sciQualitySleep =>
-      '70-80% hormon pertumbuhan harian dilepaskan saat tidur nyenyak, terutama antara jam 22.00 dan 02.00';
+      '70-80% hormon pertumbuhan harian dilepaskan saat tidur nyenyak, terutama antara pukul 22.00 dan 02.00';
 
   @override
   String get sciNoScreen =>
@@ -2729,10 +2729,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get sciShoulderRolls =>
-      'Membuka bahu memperbaiki postur membungkuk, bisa terlihat 1-2cm lebih tinggi';
+      'Membuka bahu memperbaiki postur membungkuk, bisa terlihat 1-2 cm lebih tinggi';
 
   @override
-  String get muscleSpine => 'Tulang Belakang';
+  String get muscleSpine => 'Tulang belakang';
 
   @override
   String get muscleLegs => 'Kaki';
@@ -2747,7 +2747,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get muscleArms => 'Lengan';
 
   @override
-  String get muscleCore => 'Otot Inti';
+  String get muscleCore => 'Otot inti';
 
   @override
   String get muscleChest => 'Dada';
@@ -2756,7 +2756,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get muscleCalves => 'Betis';
 
   @override
-  String get muscleFullBody => 'Seluruh Tubuh';
+  String get muscleFullBody => 'Seluruh tubuh';
 
   @override
   String get muscleHips => 'Pinggul';
@@ -2771,16 +2771,16 @@ class AppLocalizationsId extends AppLocalizations {
   String get muscleNeck => 'Leher';
 
   @override
-  String get muscleUpperSpine => 'Tulang Belakang Atas';
+  String get muscleUpperSpine => 'Tulang belakang atas';
 
   @override
-  String get muscleUpperBack => 'Punggung Atas';
+  String get muscleUpperBack => 'Punggung atas';
 
   @override
-  String get createRoutine => 'Buat Rutinitas';
+  String get createRoutine => 'Buat rutinitas';
 
   @override
-  String get createRoutineTitle => 'Buat Rutinitas Sendiri';
+  String get createRoutineTitle => 'Buat rutinitas sendiri';
 
   @override
   String get createRoutineSubtitle => 'Susun rutinitas harianmu sendiri';
@@ -2801,16 +2801,16 @@ class AppLocalizationsId extends AppLocalizations {
   String get routineCategoryField => 'Kategori';
 
   @override
-  String get routineDifficultyField => 'Tingkat Kesulitan';
+  String get routineDifficultyField => 'Tingkat kesulitan';
 
   @override
   String get routineDurationField => 'Durasi';
 
   @override
-  String get routineSetsRepsField => 'Set x Repetisi';
+  String get routineSetsRepsField => 'Set x kali';
 
   @override
-  String get routineFormField => 'Gerakan & Petunjuk';
+  String get routineFormField => 'Gerakan & petunjuk';
 
   @override
   String get routineFormHint => 'Opsional: cara melakukan rutinitas ini';
@@ -2825,7 +2825,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get diffAdvanced => 'Mahir';
 
   @override
-  String get catExercise => 'Olahraga';
+  String get catExercise => 'Latihan';
 
   @override
   String get catNutrition => 'Nutrisi';
@@ -2861,10 +2861,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get analyzingPosture => 'MENGANALISIS POSTUR';
 
   @override
-  String get privacyPolicy => 'Kebijakan Privasi';
+  String get privacyPolicy => 'Kebijakan privasi';
 
   @override
-  String get termsOfService => 'Ketentuan Layanan';
+  String get termsOfService => 'Ketentuan layanan';
 
   @override
   String version(String ver) {
@@ -2872,13 +2872,13 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get rateApp => 'Beri Rating BeTaller';
+  String get rateApp => 'Beri nilai BeTaller';
 
   @override
   String get rateAppSubtitle => 'Ulasanmu membantu kami berkembang!';
 
   @override
-  String get unitSystem => 'Sistem Satuan';
+  String get unitSystem => 'Sistem satuan';
 
   @override
   String get unitMetric => 'Metrik (cm, kg)';
@@ -2887,7 +2887,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get unitImperial => 'Imperial (ft-in, lbs)';
 
   @override
-  String get healthDisclaimer => 'Penafian Kesehatan';
+  String get healthDisclaimer => 'Penafian kesehatan';
 
   @override
   String get healthDisclaimerBody =>
@@ -2895,12 +2895,12 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Penuhi minimal ${grams}g protein hari ini — dihitung dari berat badanmu.';
+    return 'Penuhi minimal $grams g protein hari ini, dihitung dari berat badanmu.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Minum minimal ${liters}L air hari ini — dihitung dari berat badanmu.';
+    return 'Minum minimal $liters L air hari ini, dihitung dari berat badanmu.';
   }
 
   @override
@@ -2910,12 +2910,12 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Penuhi $iu IU vitamin D hari ini — dari sinar matahari, makanan, atau suplemen.';
+    return 'Penuhi $iu IU vitamin D hari ini, dari sinar matahari, makanan, atau suplemen.';
   }
 
   @override
   String routineZincAmountDesc(int mg) {
-    return 'Penuhi ${mg}mg zinc hari ini untuk mendukung produksi hormon pertumbuhan.';
+    return 'Penuhi $mg mg zinc hari ini untuk mendukung produksi hormon pertumbuhan.';
   }
 
   @override
@@ -2939,7 +2939,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get supplementZincName => 'Zinc';
 
   @override
-  String get supplementZincDose => '8-11mg';
+  String get supplementZincDose => '8-11 mg';
 
   @override
   String get supplementZincBenefit =>
@@ -2949,7 +2949,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get supplementMagnesiumName => 'Magnesium';
 
   @override
-  String get supplementMagnesiumDose => '300-400mg';
+  String get supplementMagnesiumDose => '300-400 mg';
 
   @override
   String get supplementMagnesiumBenefit =>
@@ -2959,7 +2959,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get supplementCalciumName => 'Kalsium';
 
   @override
-  String get supplementCalciumDose => '1.000-1.300mg';
+  String get supplementCalciumDose => '1.000-1.300 mg';
 
   @override
   String get supplementCalciumBenefit =>
@@ -2969,7 +2969,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get supplementOmega3Name => 'Omega-3';
 
   @override
-  String get supplementOmega3Dose => '1.000mg';
+  String get supplementOmega3Dose => '1.000 mg';
 
   @override
   String get supplementOmega3Benefit =>
@@ -2979,7 +2979,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get supplementCollagenName => 'Kolagen + Vitamin C';
 
   @override
-  String get supplementCollagenDose => '10g + 500mg';
+  String get supplementCollagenDose => '10 g + 500 mg';
 
   @override
   String get supplementCollagenBenefit =>
@@ -3146,13 +3146,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get exploreLabel => 'JELAJAHI';
 
   @override
-  String get explorePosture => 'Analisis Postur';
+  String get explorePosture => 'Analisis postur';
 
   @override
   String get explorePostureSub => 'Analisis postur dan tips perbaikan';
 
   @override
-  String get explorePhotos => 'Foto Progres';
+  String get explorePhotos => 'Foto progres';
 
   @override
   String get explorePhotosSub => 'Pantau perubahanmu lewat foto';
@@ -3164,13 +3164,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get exploreNutritionSub => 'Panduan protein, kalsium, dan vitamin';
 
   @override
-  String get exploreHealth => 'Pantau Kesehatan';
+  String get exploreHealth => 'Pantau kesehatan';
 
   @override
   String get exploreHealthSub => 'Pantau stres, kafein, dan kesehatan';
 
   @override
-  String get exploreRecipes => 'Resep Tumbuh';
+  String get exploreRecipes => 'Resep tumbuh';
 
   @override
   String get exploreRecipesSub => 'Resep yang mendukung pertumbuhan';
@@ -3196,49 +3196,49 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get notifWaterTitle => '💧 Jangan Lupa Minum Air!';
+  String get notifWaterTitle => '💧 Jangan lupa minum air!';
 
   @override
   String get notifWaterBody =>
       'Sudah capai target minum hari ini? Minum segelas lagi!';
 
   @override
-  String get notifMorningTitle => '🌅 Selamat Pagi! Waktunya Olahraga';
+  String get notifMorningTitle => '🌅 Selamat pagi! Waktunya latihan';
 
   @override
   String get notifMorningBody =>
       'Lakukan peregangan pagimu! 10 menit peregangan tulang belakang dan kaki.';
 
   @override
-  String get notifRoutineTitle => '🔥 Selesaikan Rutinitasmu!';
+  String get notifRoutineTitle => '🔥 Selesaikan rutinitasmu!';
 
   @override
   String get notifRoutineBody =>
       'Cek rutinitasmu sebelum hari berakhir. Streak = disiplin!';
 
   @override
-  String get notifProteinTitle => '🥚 Hari Protein!';
+  String get notifProteinTitle => '🥚 Hari protein!';
 
   @override
   String get notifProteinBody =>
       'Mulai minggu dengan kuat! Makan protein tiap kali makan.';
 
   @override
-  String get notifNewWeekTitle => '✨ Minggu Baru, Target Baru!';
+  String get notifNewWeekTitle => '✨ Minggu baru, target baru!';
 
   @override
   String get notifNewWeekBody =>
       'Jangan lewatkan rutinitas minggu ini. Langkah kecil, perbedaan besar!';
 
   @override
-  String get notifSleepTitle => '😴 Waktunya Tidur!';
+  String get notifSleepTitle => '😴 Waktunya tidur!';
 
   @override
   String get notifSleepBody =>
-      'Hormon pertumbuhan memuncak antara jam 22.00-02.00. Taruh HP-mu!';
+      'Hormon pertumbuhan memuncak antara pukul 22.00-02.00. Taruh HP-mu!';
 
   @override
-  String get notifPostureTitle => '🧍 Cek Postur!';
+  String get notifPostureTitle => '🧍 Cek postur!';
 
   @override
   String get notifPostureBody =>
@@ -3252,96 +3252,96 @@ class AppLocalizationsId extends AppLocalizations {
       'Berjemur 15 menit! Vitamin D meningkatkan penyerapan kalsium.';
 
   @override
-  String get notifMidweekTitle => '✨ Sudah Setengah Jalan!';
+  String get notifMidweekTitle => '✨ Sudah setengah jalan!';
 
   @override
   String get notifMidweekBody =>
       'Cek tengah minggu. Tumbuh butuh sabar, tapi yang konsisten yang menang!';
 
   @override
-  String get notifScreenTitle => '📵 Matikan Layar!';
+  String get notifScreenTitle => '📵 Matikan layar!';
 
   @override
   String get notifScreenBody =>
       'Tanpa layar 1 jam sebelum tidur. Cahaya biru menghambat melatonin!';
 
   @override
-  String get notifJumpTitle => '🦘 Waktunya Lompat!';
+  String get notifJumpTitle => '🦘 Waktunya lompat!';
 
   @override
   String get notifJumpBody =>
-      'Melompat membantu menguatkan tulang. Coba 3 x 20 repetisi!';
+      'Melompat membantu menguatkan tulang. Coba 3 x 20 kali!';
 
   @override
-  String get notifCalciumTitle => '🥛 Waktunya Kalsium!';
+  String get notifCalciumTitle => '🥛 Waktunya kalsium!';
 
   @override
   String get notifCalciumBody =>
       'Segelas susu atau yogurt. Kalsium penting banget untuk tulang!';
 
   @override
-  String get notifPostureCheckTitle => '🧍 Cek Postur!';
+  String get notifPostureCheckTitle => '🧍 Cek postur!';
 
   @override
   String get notifPostureCheckBody =>
       'Jangan menunduk ke HP! Duduk dan jalan dengan tegak.';
 
   @override
-  String get notifWeekendTitle => '✨ Motivasi Akhir Pekan';
+  String get notifWeekendTitle => '✨ Motivasi akhir pekan';
 
   @override
   String get notifWeekendBody =>
       'Jangan bolos rutinitas di akhir pekan! Disiplin berlaku tiap hari.';
 
   @override
-  String get notifWeeklyProgressTitle => '📊 Progres Mingguan';
+  String get notifWeeklyProgressTitle => '📊 Progres mingguan';
 
   @override
   String get notifWeeklyProgressBody =>
-      'Gimana minggumu? Cek grafik pertumbuhanmu!';
+      'Bagaimana minggumu? Cek grafik pertumbuhanmu!';
 
   @override
-  String get notifMeasureTitle => '📏 Ukur Mingguan!';
+  String get notifMeasureTitle => '📏 Ukur mingguan!';
 
   @override
   String get notifMeasureBody =>
       'Ukur dan catat tinggimu! Ukuran pagi paling akurat.';
 
   @override
-  String get notifEarlySleepTitle => '😴 Tidur Lebih Awal!';
+  String get notifEarlySleepTitle => '😴 Tidur lebih awal!';
 
   @override
   String get notifEarlySleepBody =>
       'Besok Senin! Mulai minggu dengan kuat lewat tidur yang cukup.';
 
   @override
-  String get notifStreak3Title => '🔥 Streak 3 Hari!';
+  String get notifStreak3Title => '🔥 Streak 3 hari!';
 
   @override
   String get notifStreak3Body =>
       'Awal yang keren! 3 hari berturut-turut. Lanjut sampai 7!';
 
   @override
-  String get notifStreak7Title => '🏆 Streak 1 Minggu!';
+  String get notifStreak7Title => '🏆 Streak 1 minggu!';
 
   @override
   String get notifStreak7Body =>
       'Luar biasa! 7 hari berturut-turut rutinitas selesai!';
 
   @override
-  String get notifStreak14Title => '⭐ Streak 2 Minggu!';
+  String get notifStreak14Title => '⭐ Streak 2 minggu!';
 
   @override
   String get notifStreak14Body => '14 hari disiplin! Tubuhmu mulai berubah.';
 
   @override
-  String get notifStreak30Title => '👑 Streak 1 Bulan!';
+  String get notifStreak30Title => '👑 Streak 1 bulan!';
 
   @override
   String get notifStreak30Body => '30 hari! Kamu juara!';
 
   @override
-  String get notifStreak60Title => '🌟 Streak 60 Hari!';
+  String get notifStreak60Title => '🌟 Streak 60 hari!';
 
   @override
   String get notifStreak60Body => '60 hari! Pencapaian yang luar biasa.';
@@ -3354,7 +3354,7 @@ class AppLocalizationsId extends AppLocalizations {
       '100 hari berturut-turut! Kamu sudah jadi legenda.';
 
   @override
-  String get notifStreakRiskTitle => '⚠️ Jangan Sampai Streak Putus!';
+  String get notifStreakRiskTitle => '⚠️ Jangan sampai streak putus!';
 
   @override
   String notifStreakRiskBody(int streak) {
@@ -3362,10 +3362,10 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'cm — potensimu masih terkunci';
+  String get paywallStat1 => 'cm, potensimu masih terkunci';
 
   @override
-  String get paywallTitle1 => 'Berapa cm Lagi\nKamu Bisa Tumbuh?';
+  String get paywallTitle1 => 'Berapa cm lagi\nkamu bisa tumbuh?';
 
   @override
   String get paywallBullet1a => 'Batas genetikmu sudah dihitung, mau lihat?';
@@ -3375,20 +3375,20 @@ class AppLocalizationsId extends AppLocalizations {
       'Bagaimana gaya hidupmu memengaruhi pertumbuhan?';
 
   @override
-  String get paywallBullet1c => 'Peta jalan pribadimu sudah menunggu';
+  String get paywallBullet1c => 'Rencana pribadimu sudah menunggu';
 
   @override
   String get paywallStat2 => 'rutinitas khususmu sudah siap';
 
   @override
-  String get paywallTitle2 => 'Rencanamu\nSudah Siap';
+  String get paywallTitle2 => 'Rencanamu\nsudah siap';
 
   @override
   String get paywallBullet2a =>
-      '8 menit tiap pagi — dirancang untuk tulang belakangmu';
+      '8 menit tiap pagi, dirancang untuk tulang belakangmu';
 
   @override
-  String get paywallBullet2b => 'Tidur, nutrisi, air — semua terpantau';
+  String get paywallBullet2b => 'Tidur, nutrisi, air: semua terpantau';
 
   @override
   String get paywallBullet2c =>
@@ -3398,35 +3398,35 @@ class AppLocalizationsId extends AppLocalizations {
   String get paywallStat3 => 'grafik progres real-time';
 
   @override
-  String get paywallTitle3 => 'Pantau\nPertumbuhanmu';
+  String get paywallTitle3 => 'Pantau\npertumbuhanmu';
 
   @override
   String get paywallBullet3a =>
-      'Ukur tiap bulan — lihat pertumbuhanmu dengan mata sendiri';
+      'Ukur tiap bulan, lihat pertumbuhanmu dengan mata sendiri';
 
   @override
   String get paywallBullet3b =>
       'Tampak 2 cm lebih tinggi sekarang juga dengan analisis postur';
 
   @override
-  String get paywallBullet3c => 'Foto progres — kamu akan lihat bedanya';
+  String get paywallBullet3c => 'Foto progres: kamu akan lihat bedanya';
 
   @override
-  String get paywallStat4 => 'program harian — terus naik level';
+  String get paywallStat4 => 'program harian, terus naik level';
 
   @override
-  String get paywallTitle4 => 'Makin Kuat\nSetiap Hari';
+  String get paywallTitle4 => 'Makin kuat\nsetiap hari';
 
   @override
   String get paywallBullet4a =>
-      'Kumpulkan XP, buka level — kebiasaan jadi permainan';
+      'Kumpulkan XP, buka level: kebiasaan jadi permainan';
 
   @override
   String get paywallBullet4b =>
       'Yang sudah capai targetnya juga lewat jalan ini';
 
   @override
-  String get paywallBullet4c => 'Mulai sekarang — minggu pertama gratis';
+  String get paywallBullet4c => 'Mulai sekarang, minggu pertama gratis';
 
   @override
   String get paywallRestore => 'Tidak ada pembelian sebelumnya';
@@ -3562,77 +3562,77 @@ class AppLocalizationsId extends AppLocalizations {
       'Naik seiring XP yang kamu kumpulkan dengan disiplin. Jangan keluar jalur!';
 
   @override
-  String get tourHomeGoalsTitle => 'Target Hari Ini';
+  String get tourHomeGoalsTitle => 'Target hari ini';
 
   @override
   String get tourHomeGoalsDesc =>
       'Menampilkan rutinitas, tugas, dan target minummu sekilas, jadi tidak ada yang terlewat.';
 
   @override
-  String get tourHomeTrackTitle => 'Pantau Minum & Tidur';
+  String get tourHomeTrackTitle => 'Pantau minum & tidur';
 
   @override
   String get tourHomeTrackDesc =>
       'Catat minum dan tidur harianmu di sini, dalam hitungan detik.';
 
   @override
-  String get tourPlanTabsTitle => 'Tiga Tab: Hari Ini, Disiplin, Nutrisi';
+  String get tourPlanTabsTitle => 'Tiga tab: Hari ini, Disiplin, Nutrisi';
 
   @override
   String get tourPlanTabsDesc =>
       'Rutinitas harian, program mingguan, dan rencana nutrisimu semua ada di sini.';
 
   @override
-  String get tourPlanLevelTitle => 'Level Disiplinmu';
+  String get tourPlanLevelTitle => 'Level disiplinmu';
 
   @override
   String get tourPlanLevelDesc =>
       'Menunjukkan seberapa konsisten kamu menyelesaikan rutinitas. Naik level untuk hasil lebih baik.';
 
   @override
-  String get tourPlanTodayTitle => 'Rencana Hari Ini';
+  String get tourPlanTodayTitle => 'Rencana hari ini';
 
   @override
   String get tourPlanTodayDesc =>
       'Centang rutinitas harianmu di sini untuk menambah streak.';
 
   @override
-  String get tourPlanTodayListTitle => 'Rutinitasmu Hari Ini';
+  String get tourPlanTodayListTitle => 'Rutinitasmu hari ini';
 
   @override
   String get tourPlanTodayListDesc =>
       'Centang satu per satu setelah kamu lakukan. Ketuk rutinitas untuk melihat detailnya.';
 
   @override
-  String get tourPlanWeekGoalsTitle => 'Minggu Ini';
+  String get tourPlanWeekGoalsTitle => 'Minggu ini';
 
   @override
   String get tourPlanWeekGoalsDesc =>
-      'Hari sempurna, latihan, dan ukuran yang diminta minggu ini, termasuk yang wajib.';
+      'Hari penuh, latihan, dan ukuran yang diminta minggu ini, termasuk yang wajib.';
 
   @override
-  String get tourPlanMonthGoalsTitle => 'Bulan Ini';
+  String get tourPlanMonthGoalsTitle => 'Bulan ini';
 
   @override
   String get tourPlanMonthGoalsDesc =>
       'Foto progres, cek postur, dan ukuran bulan ini: yang tidak boleh kamu lewatkan.';
 
   @override
-  String get tourProgressHeightTitle => 'Tinggimu Saat Ini';
+  String get tourProgressHeightTitle => 'Tinggimu saat ini';
 
   @override
   String get tourProgressHeightDesc =>
       'Menampilkan tinggimu sekarang dan total pertambahannya. Tambah ukuran baru dari sini.';
 
   @override
-  String get tourProgressPhotosTitle => 'Foto Progres';
+  String get tourProgressPhotosTitle => 'Foto progres';
 
   @override
   String get tourProgressPhotosDesc =>
       'Pantau perubahanmu secara visual lewat foto yang kamu ambil rutin.';
 
   @override
-  String get tourProgressPostureTitle => 'Analisis Postur';
+  String get tourProgressPostureTitle => 'Analisis postur';
 
   @override
   String get tourProgressPostureDesc =>
@@ -3646,14 +3646,14 @@ class AppLocalizationsId extends AppLocalizations {
       'Skor performa keseluruhanmu, dihitung dari genetik, kecepatan tumbuh, nutrisi, dan tidur.';
 
   @override
-  String get tourAnalysisPredictionTitle => 'Prediksi Tinggimu';
+  String get tourAnalysisPredictionTitle => 'Prediksi tinggimu';
 
   @override
   String get tourAnalysisPredictionDesc =>
-      'Menampilkan prediksi tinggi akhirmu dan lintasannya per tahun.';
+      'Menampilkan prediksi tinggi akhirmu dan jalurnya dari tahun ke tahun.';
 
   @override
-  String get tourAnalysisPeerTitle => 'Bandingkan dengan Teman Sebaya';
+  String get tourAnalysisPeerTitle => 'Bandingkan dengan teman sebaya';
 
   @override
   String get tourAnalysisPeerDesc =>
@@ -3664,7 +3664,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tourHomeGoalsRoutinesDesc =>
-      'Lihat berapa rutinitas olahraga yang masih harus kamu selesaikan hari ini.';
+      'Lihat berapa rutinitas latihan yang masih harus kamu selesaikan hari ini.';
 
   @override
   String get tourHomeGoalsChallengesTitle => 'Tugasmu';
@@ -3674,14 +3674,14 @@ class AppLocalizationsId extends AppLocalizations {
       'Pantau progres tantangan aktifmu di sini.';
 
   @override
-  String get tourHomeGoalsWaterTitle => 'Target Minummu';
+  String get tourHomeGoalsWaterTitle => 'Target minummu';
 
   @override
   String get tourHomeGoalsWaterDesc =>
       'Lihat seberapa dekat kamu ke target minum harian.';
 
   @override
-  String get tourHomeReminderTitle => 'Pengingat Berikutnya';
+  String get tourHomeReminderTitle => 'Pengingat berikutnya';
 
   @override
   String get tourHomeReminderDesc =>
@@ -3695,7 +3695,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Selesaikan tantangan aktif untuk dapat XP tambahan.';
 
   @override
-  String get tourHomeGrowthTitle => 'Status Pertumbuhanmu';
+  String get tourHomeGrowthTitle => 'Status pertumbuhanmu';
 
   @override
   String get tourHomeGrowthDesc =>
@@ -3709,7 +3709,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Panduan nutrisi, resep tumbuh, dan lainnya menunggumu di sini.';
 
   @override
-  String get tourPlanProgramHeaderTitle => 'Program 70 Harimu';
+  String get tourPlanProgramHeaderTitle => 'Program 70 harimu';
 
   @override
   String get tourPlanProgramHeaderDesc =>
@@ -3723,49 +3723,49 @@ class AppLocalizationsId extends AppLocalizations {
       'Lihat kamu di level mana dari 10 level, dan mana yang masih terkunci.';
 
   @override
-  String get tourPlanNutritionHeaderTitle => 'Progres Nutrisimu';
+  String get tourPlanNutritionHeaderTitle => 'Progres nutrisimu';
 
   @override
   String get tourPlanNutritionHeaderDesc =>
       'Pantau berapa rutinitas nutrisi harian yang sudah kamu selesaikan.';
 
   @override
-  String get tourPlanNutritionFirstTitle => 'Rutinitas Nutrisi';
+  String get tourPlanNutritionFirstTitle => 'Rutinitas nutrisi';
 
   @override
   String get tourPlanNutritionFirstDesc =>
       'Centang kebiasaan makan yang mendukung pertumbuhanmu.';
 
   @override
-  String get tourProgressChartTitle => 'Kurva Pertumbuhan';
+  String get tourProgressChartTitle => 'Kurva pertumbuhan';
 
   @override
   String get tourProgressChartDesc =>
       'Lihat ukuran-ukuranmu sebelumnya di grafik dan pahami arahnya.';
 
   @override
-  String get tourProgressReportTitle => 'Laporan Mingguan';
+  String get tourProgressReportTitle => 'Laporan mingguan';
 
   @override
   String get tourProgressReportDesc =>
       'Lihat laporan yang merangkum progres minggumu.';
 
   @override
-  String get tourProgressHistoryTitle => 'Riwayat Ukuranmu';
+  String get tourProgressHistoryTitle => 'Riwayat ukuranmu';
 
   @override
   String get tourProgressHistoryDesc =>
       'Lihat semua ukuran tinggi yang sudah kamu catat dalam linimasa.';
 
   @override
-  String get tourAnalysisRadarTitle => 'Grafik Keseimbanganmu';
+  String get tourAnalysisRadarTitle => 'Grafik keseimbanganmu';
 
   @override
   String get tourAnalysisRadarDesc =>
       'Lihat keseimbangan genetik, kecepatan tumbuh, nutrisi, tidur, dan disiplinmu di grafik radar, dan ketahui titik terlemahmu.';
 
   @override
-  String get tourAnalysisDailyNeedsTitle => 'Kebutuhan Harianmu';
+  String get tourAnalysisDailyNeedsTitle => 'Kebutuhan harianmu';
 
   @override
   String get tourAnalysisDailyNeedsDesc =>
@@ -3785,7 +3785,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get journeyEnterApp => 'Masuk aplikasi';
 
   @override
-  String get journeyProgressLabel => 'Persiapan';
+  String get journeyProgressLabel => 'Langkah awal';
 
   @override
   String get journeyTourDoneTitle => 'Selamat datang di BeTaller!';
@@ -3798,7 +3798,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get journeyViewPlansButton => 'Lihat paket untuk mulai';
 
   @override
-  String get paywallRestoreLabel => 'Pulihkan Pembelian';
+  String get paywallRestoreLabel => 'Pulihkan pembelian';
 
   @override
   String get paywallYearly => 'Tahunan';
@@ -3877,7 +3877,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String resultRange(String min, String max) {
-    return 'Kemungkinan rentang: $min sampai $max';
+    return 'Rentang kemungkinan: $min sampai $max';
   }
 
   @override
@@ -3976,7 +3976,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get introSubtitle2 =>
-      'Maksimalkan potensimu dengan rencana\nolahraga dan nutrisi pribadi.';
+      'Maksimalkan potensimu dengan rencana\nlatihan dan nutrisi pribadi.';
 
   @override
   String get introTitle3 => 'Pantau setiap\nsentimeter';
@@ -4006,7 +4006,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get heightPotentialFading => 'Fakta tentang';
 
   @override
-  String get fadingAway => 'potensi tinggimu..';
+  String get fadingAway => 'potensi tinggimu';
 
   @override
   String get painHookDesc =>
@@ -4037,13 +4037,13 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get painPostureDesc =>
-      'Postur yang benar bisa langsung menambah 1.5-3 cm. Rutinitas postur harian BeTaller membentuknya dalam beberapa minggu.';
+      'Postur yang benar bisa langsung menambah 1,5-3 cm. Rutinitas postur harian BeTaller membentuknya dalam beberapa minggu.';
 
   @override
   String get painPostureTag => 'Postur';
 
   @override
-  String get painExerciseTitle => 'Rencana olahraga khususmu sudah siap';
+  String get painExerciseTitle => 'Rencana latihan khususmu sudah siap';
 
   @override
   String get painExerciseDesc =>
@@ -4092,7 +4092,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get parentsHeight => 'Tinggi orang tua';
 
   @override
-  String get weeklyWorkout => 'Olahraga mingguan';
+  String get weeklyWorkout => 'Latihan mingguan';
 
   @override
   String get workoutsPerWeek => 'Latihan per minggu';
@@ -4138,7 +4138,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get sleepQuestion => 'Berapa jam kamu\ntidur tiap malam?';
 
   @override
-  String get thousandsSucceeded => 'Ribuan Orang\nBerhasil';
+  String get thousandsSucceeded => 'Ribuan orang\nberhasil';
 
   @override
   String get youCanToo => 'Kamu juga bisa';
@@ -4194,13 +4194,13 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get didYouKnowFact2 =>
-      'Tekanan tulang belakang mencuri 1.5-3 cm tinggi';
+      'Tekanan tulang belakang mencuri 1,5-3 cm tinggi';
 
   @override
   String get didYouKnowFact3 => 'Kurang tidur menurunkan HGH hingga 70%';
 
   @override
-  String get transformJourneyBegins => 'Perjalanan Perubahanmu\nDimulai';
+  String get transformJourneyBegins => 'Perjalanan perubahanmu\ndimulai';
 
   @override
   String get transformJourneySubtitle =>
@@ -4233,7 +4233,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get month3Title => 'Bulan 3';
 
   @override
-  String get month3Desc => 'Rata-rata bertambah +1.5–2.5 cm, otot berkembang';
+  String get month3Desc => 'Rata-rata bertambah +1,5–2,5 cm, otot berkembang';
 
   @override
   String get month6Label => '6B';
@@ -4246,7 +4246,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Capai potensi maksimal, jalani hidup dengan tinggi barumu';
 
   @override
-  String get reachYourGoal => 'Capai Targetmu';
+  String get reachYourGoal => 'Capai targetmu';
 
   @override
   String get journeyBullet1 => 'Buka potensi maksimalmu';
@@ -4258,7 +4258,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get journeyBullet3 => 'Tulis kisah suksesmu';
 
   @override
-  String get unlockButton => 'Buka Semua';
+  String get unlockButton => 'Buka semua';
 
   @override
   String get dreamHeightOdds => 'Peluang\ntinggi impian';
@@ -4267,7 +4267,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get growthCompleteLabel => 'Pertumbuhan\ntercapai';
 
   @override
-  String get tallerThanPct => 'Lebih tinggi dari 76.7% teman seusiamu';
+  String get tallerThanPct => 'Lebih tinggi dari 76,7% teman seusiamu';
 
   @override
   String get levelNovice => 'Pemula';
@@ -4276,13 +4276,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get levelBuilder => 'Pembangun';
 
   @override
-  String get levelGrinder => 'Pekerja Keras';
+  String get levelGrinder => 'Pekerja keras';
 
   @override
   String get levelWarrior => 'Pejuang';
 
   @override
-  String get levelGodTier => 'Level Dewa';
+  String get levelGodTier => 'Level dewa';
 
   @override
   String get levelDesc0 => 'Bangun fondasimu';
@@ -4294,7 +4294,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get levelDesc2 => 'Tingkatkan latihan';
 
   @override
-  String get levelDesc3 => 'Lewati batasmu';
+  String get levelDesc3 => 'Lampaui batasmu';
 
   @override
   String get levelDesc4 => 'Tanpa usaha, tanpa hasil';
@@ -4335,7 +4335,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String kcalPer100g(int calories) {
-    return '$calories kcal / 100g';
+    return '$calories kcal / 100 g';
   }
 
   @override
@@ -4345,7 +4345,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get legendShort => 'Pendek';
 
   @override
-  String get legendBelowAvg => 'Di bawah rata2';
+  String get legendBelowAvg => 'Di bawah rata-rata';
 
   @override
   String get legendAverage => 'Rata-rata';
@@ -4389,7 +4389,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get purchaseUnavailable => 'Pembelian gagal. Coba lagi ya.';
 
   @override
-  String get viewPlan => 'Lihat Paket';
+  String get viewPlan => 'Lihat paket';
 
   @override
   String get viewPlanSubtitle => 'Lihat detail langgananmu';
@@ -4471,7 +4471,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Pengingat tidurmu akan diatur sekitar jam ini.';
 
   @override
-  String get obWorkoutTimeTitle => 'Kamu olahraga jam berapa?';
+  String get obWorkoutTimeTitle => 'Kamu latihan jam berapa?';
 
   @override
   String get obWorkoutTimeSubtitle =>
@@ -4491,7 +4491,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obMealLabel(String n) {
-    return 'Makan $n';
+    return 'Makan ke-$n';
   }
 
   @override
@@ -4560,7 +4560,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get unitHours => 'j';
+  String get unitHours => 'jam';
 
   @override
   String get unitMinutes => 'mnt';
@@ -4635,7 +4635,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get nWaterBody =>
-      'Segelas sekarang bikin kamu tetap on track hari ini.';
+      'Segelas sekarang bikin targetmu hari ini tetap terkejar.';
 
   @override
   String get nSleepTitle => 'Waktunya bersantai';
@@ -4659,7 +4659,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get nTrialEndTitle => 'Uji coba gratismu berakhir besok';
+  String get nTrialEndTitle => 'Masa coba gratismu berakhir besok';
 
   @override
   String nTrialEndBody(String price) {
@@ -4688,7 +4688,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get anSubtitle =>
-      'Skormu, apa yang menggerakkannya, dan ke mana arahmu';
+      'Skormu, apa yang memengaruhinya, dan ke mana arahmu';
 
   @override
   String get anScoreLabel => 'Skor BeTaller';
@@ -4730,7 +4730,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get anTopTier => 'Tier tertinggi. Pertahankan';
+  String get anTopTier => 'Level tertinggi. Pertahankan';
 
   @override
   String anCoverage(int n, int total) {
@@ -4784,7 +4784,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get anFPosture => 'Postur';
 
   @override
-  String get anFMeasuring => 'Pengukuran';
+  String get anFMeasuring => 'Ukuran';
 
   @override
   String get anFGrowth => 'Kecepatan tumbuh';
@@ -4824,7 +4824,7 @@ class AppLocalizationsId extends AppLocalizations {
       other: '$days malam',
       one: '$days malam',
     );
-    return 'Rata-rata $hours j per malam, target $target j, $_temp0 tercatat';
+    return 'Rata-rata $hours jam per malam, target $target jam, $_temp0 tercatat';
   }
 
   @override
@@ -4862,12 +4862,12 @@ class AppLocalizationsId extends AppLocalizations {
       other: '$days hari',
       one: '$days hari',
     );
-    return 'Cek mandiri di dinding $raw/90, $_temp0 lalu';
+    return 'Cek mandiri di dinding $raw/100, $_temp0 lalu';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Cek mandiri di dinding $raw/90, hari ini';
+    return 'Cek mandiri di dinding $raw/100, hari ini';
   }
 
   @override
@@ -4896,7 +4896,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'Butuh dua ukuran dengan jarak minimal 30 hari.';
+  String get anBGrowthNone =>
+      'Butuh dua ukuran dengan jarak sekitar enam bulan.';
 
   @override
   String get anBGrowthAdult =>
@@ -4918,7 +4919,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String anASleep(String target) {
-    return 'Tidur $target j malam ini';
+    return 'Tidur $target jam malam ini';
   }
 
   @override
@@ -5033,13 +5034,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get anUnitMin => 'mnt';
 
   @override
-  String get anUnitHours => 'j';
+  String get anUnitHours => 'jam';
 
   @override
   String get anPerDay => 'sehari';
 
   @override
-  String get anPerNight => 'semalam';
+  String get anPerNight => 'per malam';
 
   @override
   String get anUnlockScoreTitle => 'Skor BeTaller lengkapmu';
@@ -5117,7 +5118,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get pgModeSlider => 'Slider';
+  String get pgModeSlider => 'Geser';
 
   @override
   String get pgModeSideBySide => 'Berdampingan';
@@ -5126,7 +5127,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get pgDragToReveal => 'Geser untuk membandingkan';
 
   @override
-  String get pgOnePhotoTitle => 'Foto sebelummu sudah tersimpan';
+  String get pgOnePhotoTitle => 'Foto awalmu sudah tersimpan';
 
   @override
   String pgOnePhotoBody(String date) {
@@ -5215,7 +5216,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get pgHeadMeaning0 =>
-      'Kepalamu pas di atas bahu. Pertahankan dengan reset singkat tiap hari.';
+      'Kepalamu pas di atas bahu. Pertahankan dengan latihan singkat tiap hari.';
 
   @override
   String get pgHeadMeaning1 =>
@@ -5520,7 +5521,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String plHabitSleep(String hours) {
-    return '$hours j malam ini';
+    return '$hours jam malam ini';
   }
 
   @override
@@ -5684,7 +5685,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get plEnergy => 'Energi';
 
   @override
-  String get plChecklist => 'Daftar cek hari ini';
+  String get plChecklist => 'Daftar hari ini';
 
   @override
   String plCheckProtein(int grams) {
@@ -5724,7 +5725,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get plMealPlan => 'Menu makanmu';
 
   @override
-  String get plMealPlanSub => 'Makanan nyata, gram nyata, sesuai targetmu';
+  String get plMealPlanSub =>
+      'Makanan sehari-hari, takaran jelas, sesuai targetmu';
 
   @override
   String get plSnack => 'Camilan';
@@ -5750,14 +5752,14 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String plFillEnergy(String planKcal, String kcal) {
-    return 'Makanan ini memberi sekitar $planKcal dari $kcal kcal-mu. Penuhi sisanya dengan buah, sayur, roti, atau nasi.';
+    return 'Makanan ini memberi sekitar $planKcal dari kebutuhanmu $kcal kcal. Penuhi sisanya dengan buah, sayur, roti, atau nasi.';
   }
 
   @override
   String get plWeeklyMenu => 'Menu mingguan';
 
   @override
-  String get plWeeklyMenuSub => 'Piring berbeda tiap hari, target tetap sama';
+  String get plWeeklyMenuSub => 'Hidangan berbeda tiap hari, target tetap sama';
 
   @override
   String get plUnlockMenu => 'Buka menu mingguan lengkap';
@@ -5888,13 +5890,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get crCustomBadge => 'Buatan sendiri';
 
   @override
-  String get crNameHint => 'mis. Peregangan Pagi Bertenaga';
+  String get crNameHint => 'mis. Peregangan pagi bertenaga';
 
   @override
   String get crDoseHint => 'mis. 3x10 kali atau 3x30 detik';
 
   @override
-  String get paywallLifetime => 'Seumur Hidup';
+  String get paywallLifetime => 'Seumur hidup';
 
   @override
   String paywallOnce(String price) {
@@ -5996,11 +5998,11 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get tv3ProgramTitle => '70 Hari Disiplin';
+  String get tv3ProgramTitle => '70 hari Disiplin';
 
   @override
   String get tv3ProgramDesc =>
-      'Satu langkah sehari melewati 10 level. Setiap hari dibangun di atas hari sebelumnya.';
+      'Satu langkah sehari melewati 10 level. Tiap hari melanjutkan hari sebelumnya.';
 
   @override
   String get tv3NutritionTitle => 'Target harianmu';
@@ -6021,10 +6023,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tv3ScoreDesc =>
-      'Satu angka untuk seberapa baik kamu. Naikkan area terlemahmu dulu.';
+      'Satu angka yang menunjukkan perkembanganmu. Naikkan area terlemahmu dulu.';
 
   @override
-  String get tv3Next => 'Berikutnya';
+  String get tv3Next => 'Lanjut';
 
   @override
   String get tv3ShowMe => 'Tunjukkan';
@@ -6142,7 +6144,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get obFirstWardrobe => 'Ganti isi lemari';
 
   @override
-  String get obFirstMuscle => 'Bangun otot';
+  String get obFirstMuscle => 'Bentuk otot';
 
   @override
   String get obFirstPhotos => 'Lebih sering posting foto';
@@ -6166,7 +6168,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get obBuiltGoal => 'Target';
 
   @override
-  String get obBuiltWhen => 'Saat kamu sampai';
+  String get obBuiltWhen => 'Saat targetmu tercapai';
 
   @override
   String get obBuiltBlockers => 'Penghalangmu, sudah diatasi';
@@ -6202,7 +6204,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obNotifWorkoutDetail(String time) {
-    return '30 mnt sebelum sesi jam $time';
+    return '30 mnt sebelum sesi pukul $time';
   }
 
   @override
@@ -6210,7 +6212,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obNotifMealDetail(String time) {
-    return 'Saat makan jam $time';
+    return 'Saat makan pukul $time';
   }
 
   @override
@@ -6224,7 +6226,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obNotifSleepDetail(String time) {
-    return 'Satu jam sebelum tidur jam $time';
+    return 'Satu jam sebelum tidur pukul $time';
   }
 
   @override
@@ -6410,7 +6412,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obBedtimeUnknownHint(String time) {
-    return 'Kami sarankan jam $time, sesuai kebutuhan tidur di usiamu. Bisa kamu ubah kapan saja.';
+    return 'Kami sarankan pukul $time, sesuai kebutuhan tidur di usiamu. Bisa kamu ubah kapan saja.';
   }
 
   @override
@@ -6418,17 +6420,17 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String obWorkoutTimeUnknownHint(String time) {
-    return 'Untuk sekarang kami pakai jam $time. Bisa kamu ubah kapan saja.';
+    return 'Untuk sekarang kami pakai pukul $time. Bisa kamu ubah kapan saja.';
   }
 
   @override
   String obNotifSleepDetailSuggested(String time) {
-    return 'Saran: tidur sekitar jam $time. Ubah kapan saja.';
+    return 'Saran: tidur sekitar pukul $time. Ubah kapan saja.';
   }
 
   @override
   String obNotifWorkoutDetailSuggested(String time) {
-    return 'Saran: latihan sekitar jam $time. Ubah kapan saja.';
+    return 'Saran: latihan sekitar pukul $time. Ubah kapan saja.';
   }
 
   @override
@@ -6500,7 +6502,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get routineProteinDescLb =>
-      'Telur, ayam, ikan, susu. Minimal 0.7 g protein per lb berat badan setiap hari.';
+      'Telur, ayam, ikan, susu. Minimal 0,7 g protein per lb berat badan setiap hari.';
 
   @override
   String pwPersonalTitle(String height) {
@@ -6518,7 +6520,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String pwPersonalBedtime(String time) {
-    return 'Pengingat bersantai sebelum tidur jam $time';
+    return 'Pengingat bersantai sebelum tidur pukul $time';
   }
 
   @override
@@ -6589,7 +6591,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Kalau kamu suka perhatian pribadi dan kejujuran kami, kami bakal senang banget kalau kamu kasih rating.';
 
   @override
-  String get obRateCta => 'Beri Rating BeTaller';
+  String get obRateCta => 'Beri nilai BeTaller';
 
   @override
   String get obRateLater => 'Nanti saja';
@@ -6618,7 +6620,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String nWb1Body(String height) {
-    return 'Rencana $height-mu masih nunggu. 10 menit beres.';
+    return 'Rencana $height-mu masih menunggu. 10 menit beres.';
   }
 
   @override
@@ -6629,7 +6631,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String nWb3Title(String gain) {
-    return 'Gimana dengan $gain-mu?';
+    return 'Bagaimana dengan $gain-mu?';
   }
 
   @override
@@ -6644,15 +6646,14 @@ class AppLocalizationsId extends AppLocalizations {
   String get nWb5TitleNoName => 'Grafikmu datar';
 
   @override
-  String get nWb5Body =>
-      'Sudah 5 hari nggak ada pengukuran baru. Sekarang berapa?';
+  String get nWb5Body => 'Sudah 5 hari belum ada ukuran baru. Sekarang berapa?';
 
   @override
   String get nWb7Title => 'Seminggu lewat';
 
   @override
   String get nWb7Body =>
-      'Teman-temanmu nggak berhenti tumbuh minggu ini. Kamu?';
+      'Teman-temanmu tidak berhenti tumbuh minggu ini. Kamu?';
 
   @override
   String get nWb10Title => 'Prediksimu mungkin berubah';
@@ -6667,7 +6668,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get nWb14Body =>
-      'Dua minggu sejak pengukuran terakhir. Ukur dan cari tahu.';
+      'Dua minggu sejak ukuran terakhir. Ukur dan cari tahu.';
 
   @override
   String get nWb21Title => 'Masih mau rencanamu?';
@@ -6720,7 +6721,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String nStreakHookTitle(int streak) {
-    return 'Streak $streak harimu mati malam ini';
+    return 'Streak $streak harimu putus malam ini';
   }
 
   @override
@@ -6780,7 +6781,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get rsLineGrowth => 'Sisa pertumbuhanmu';
 
   @override
-  String get rsLineRank => 'Peringkatmu di antara seusiamu';
+  String get rsLineRank => 'Peringkatmu di antara teman seusiamu';
 
   @override
   String get rsProgressTitle => 'Set dan progresmu';
@@ -7021,8 +7022,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get obReplyWeCalc => 'Tenang, ini sudah kami hitungkan untukmu.';
 
   @override
-  String get obGoalDaysTitle =>
-      'Kapan kamu benar-benar ingin sudah bertambah tinggi?';
+  String get obGoalDaysTitle => 'Kapan kamu ingin sudah bertambah tinggi?';
 
   @override
   String get obGoalDaysSub => 'Yuk, beri tenggat untuk targetmu.';
@@ -7044,7 +7044,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get obReplyGoal120 =>
-      'Dalam 120 hari kebiasaan sudah terbentuk. Kita pantau pengukuranmu bersama sepanjang jalan.';
+      'Dalam 120 hari kebiasaan sudah terbentuk. Kita pantau ukuranmu bersama sepanjang jalan.';
 
   @override
   String get obReplyGoal180 =>
@@ -7091,7 +7091,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tv4BreakdownDesc =>
-      'Menunjukkan porsi tiap faktor dan langkahmu berikutnya.';
+      'Menunjukkan bobot tiap faktor dan langkahmu berikutnya.';
 
   @override
   String get reminderProTitle => 'Pengingat tersedia di Pro';
@@ -7198,7 +7198,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get nPmHabitTitle =>
-      'Di sela hari kamu bisa lompat tali dan peregangan sebentar';
+      'Di sela-sela hari kamu bisa lompat tali dan peregangan sebentar';
 
   @override
   String nPmHabitBody(String name) {
@@ -7284,7 +7284,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String mgBody(int days) {
-    return 'Sudah $days hari sejak pengukuran terakhirmu. Ukur tinggimu sebelum lanjut.';
+    return 'Sudah $days hari sejak ukuran terakhirmu. Ukur tinggimu sebelum lanjut.';
   }
 
   @override
@@ -7330,7 +7330,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get planPlaceTitle => 'Tempat kamu berlatih';
 
   @override
-  String get planPlaceHome => 'Di rumah, hanya berat badan';
+  String get planPlaceHome => 'Di rumah, hanya dengan berat badan';
 
   @override
   String get planPlaceGym => 'Di gym atau dengan dumbel';

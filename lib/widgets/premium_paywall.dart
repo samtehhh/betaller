@@ -12,6 +12,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'height_silhouette.dart' show CensoredText;
+import '../gokyuzu/baglanti.dart';
 import '../l10n/app_localizations.dart';
 import '../services/notification_service.dart';
 import '../utils/haptics.dart';
@@ -50,6 +51,15 @@ Future<bool?> showPremiumPaywall(
   String source = 'other',
 }) async {
   if (!context.mounted) return false;
+  final yeni = YeniArayuz.pro;
+  if (yeni != null) {
+    return yeni(
+      context,
+      neden: reason,
+      kapatGecikme: closeDelay,
+      kaynak: source,
+    );
+  }
   if (isPaywallOpen) return null;
   Analytics.track('paywall_view', {'source': source});
   // Keeps the rating prompt out of the minutes after a sales screen.
@@ -422,6 +432,7 @@ class _PremiumPaywallScreenState extends State<PremiumPaywallScreen> {
           );
         }
         if (widget.dismissible) Navigator.pop(context, true);
+      case PurchaseOutcome.pending:
       case PurchaseOutcome.cancelled:
         // The user closed the store sheet on purpose. Telling them the
         // purchase could not be completed reads as an error they caused.
@@ -460,7 +471,7 @@ class _PremiumPaywallScreenState extends State<PremiumPaywallScreen> {
 
   Future<void> _restore() async {
     setState(() => _purchasing = true);
-    final ok = await PurchaseService().restore();
+    final ok = await PurchaseService().restore() == RestoreOutcome.found;
     if (!mounted) return;
     setState(() => _purchasing = false);
     if (ok) {

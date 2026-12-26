@@ -110,7 +110,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get goalPhoto => 'Foto de progreso';
 
   @override
-  String get goalPostureCheck => 'Chequeo de postura';
+  String get goalPostureCheck => 'Revisión de postura';
 
   @override
   String get disciplineAllDone => 'Hoy completado';
@@ -132,7 +132,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get postureBenefit =>
-      'Cabeza, hombros y zona lumbar. Estar erguido muestra hasta 2-3 cm más de tu altura real.';
+      'Cabeza, hombros y zona lumbar. Estar erguido muestra hasta 2-3 cm más de tu altura real.';
 
   @override
   String get reportBenefit =>
@@ -181,7 +181,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get currentHeight => 'Altura Actual';
+  String get currentHeight => 'Altura actual';
 
   @override
   String get target => 'Objetivo';
@@ -193,18 +193,18 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String remaining(String cm, String unit) {
-    return '+$cm $unit restantes';
+    return '+$cm $unit restantes';
   }
 
   @override
-  String get updateAnalysis => 'Actualizar Análisis';
+  String get updateAnalysis => 'Actualizar análisis';
 
   @override
   String get analysisSubtitle =>
-      'Obtén predicciones a partir de alturas pasadas + hábitos';
+      'Obtén estimaciones a partir de alturas pasadas + hábitos';
 
   @override
-  String get dailyRoutines => 'Rutinas Diarias';
+  String get dailyRoutines => 'Rutinas diarias';
 
   @override
   String get allRoutinesDone => '¡Todas las rutinas completadas!';
@@ -216,7 +216,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get sleep => 'Sueño';
 
   @override
-  String get growthSummary => 'Resumen de Crecimiento';
+  String get growthSummary => 'Resumen de crecimiento';
 
   @override
   String get total => 'TOTAL';
@@ -228,10 +228,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get measurement => 'MED.';
 
   @override
-  String get dailyTip => 'Consejo del Día';
+  String get dailyTip => 'Consejo del día';
 
   @override
-  String get waterTracking => 'Seguimiento de Agua';
+  String get waterTracking => 'Seguimiento de agua';
 
   @override
   String get waterGoalReached => 'Objetivo diario alcanzado';
@@ -246,11 +246,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String waterToday(String amount) {
-    return 'Hoy: $amount L';
+    return 'Hoy: $amount L';
   }
 
   @override
-  String get sleepTracking => 'Seguimiento de Sueño';
+  String get sleepTracking => 'Seguimiento de sueño';
 
   @override
   String sleepTarget(String hours) {
@@ -288,7 +288,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get discipline => 'Disciplina';
 
   @override
-  String get improveScore => 'Mejora Tu Puntuación';
+  String get improveScore => 'Mejora tu puntuación';
 
   @override
   String gradeProgress(String current, String next) {
@@ -296,50 +296,50 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get nutritionCritical => '¡Nutrición Crítica!';
+  String get nutritionCritical => '¡Nutrición crítica!';
 
   @override
-  String get nutritionStrengthen => 'Reforzar Nutrición';
+  String get nutritionStrengthen => 'Reforzar nutrición';
 
   @override
-  String get sleepRecordAdd => 'Agregar Registro de Sueño';
+  String get sleepRecordAdd => 'Añadir registro de sueño';
 
   @override
-  String get sleepPoor => 'Horario de Sueño Deficiente';
+  String get sleepPoor => 'Horario de sueño deficiente';
 
   @override
-  String get sleepImprove => 'Mejorar Sueño';
+  String get sleepImprove => 'Mejorar sueño';
 
   @override
-  String get startToday => '¡Empieza Hoy!';
+  String get startToday => '¡Empieza hoy!';
 
   @override
   String routinesRemaining(int count) {
-    return '$count Rutinas Pendientes';
+    return '$count rutinas pendientes';
   }
 
   @override
-  String get keepStreak => 'Mantén la Racha';
+  String get keepStreak => 'Mantén la racha';
 
   @override
-  String get addFirstMeasurement => 'Agregar Primera Medición';
+  String get addFirstMeasurement => 'Añadir primera medición';
 
   @override
-  String get addMeasurement => 'Agregar Medición';
+  String get addMeasurement => 'Añadir medición';
 
   @override
   String waterHalfNotReached(String amount) {
-    return 'No has alcanzado la mitad de tu meta de agua hoy. Bebe ${amount}L más.';
+    return 'No has alcanzado la mitad de tu objetivo de agua hoy. Bebe $amount L más.';
   }
 
   @override
   String waterAlmostDone(String amount) {
-    return 'Faltan ${amount}L para alcanzar tu meta de agua. ¡Ya casi!';
+    return 'Faltan $amount L para alcanzar tu objetivo de agua. ¡Ya casi!';
   }
 
   @override
   String bmiLow(String bmi) {
-    return 'Tu IMC es $bmi — un poco bajo. Aumenta la ingesta de proteínas y calorías.';
+    return 'Tu IMC es $bmi, un poco bajo. Aumenta las proteínas y las calorías.';
   }
 
   @override
@@ -350,12 +350,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String bmiHigh(String bmi) {
-    return 'Tu IMC es $bmi — un poco alto. Enfócate en una alimentación saludable.';
+    return 'Tu IMC es $bmi, un poco alto. Apuesta por una alimentación sana.';
   }
 
   @override
   String get nutritionDefault =>
-      'Completa tu meta de agua y mantén una nutrición equilibrada.';
+      'Completa tu objetivo de agua y mantén una nutrición equilibrada.';
 
   @override
   String sleepNoRecord(String hours) {
@@ -364,12 +364,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String sleepInsufficient(String current, String missing) {
-    return 'Dormiste $current horas hoy — te faltan $missing horas. ¡Acuéstate más temprano!';
+    return 'Hoy dormiste $current horas, te faltan $missing horas. ¡Acuéstate más temprano!';
   }
 
   @override
   String sleepAlmost(String hours) {
-    return 'Casi lo logras. Alcanzar $hours horas maximizará la hormona de crecimiento.';
+    return 'Casi lo logras. Alcanzar $hours horas maximizará la hormona del crecimiento.';
   }
 
   @override
@@ -397,11 +397,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get noMeasurements =>
-      'Aún no hay mediciones de altura. Agrega la primera para predicciones precisas.';
+      'Aún no hay mediciones de altura. Añade la primera para estimaciones precisas.';
 
   @override
   String fewMeasurements(int count) {
-    return 'Agrega $count mediciones más para calcular la velocidad de crecimiento.';
+    return 'Añade $count mediciones más para calcular el ritmo de crecimiento.';
   }
 
   @override
@@ -411,20 +411,20 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get keepMeasuring =>
-      'Sigue agregando mediciones. Cada nuevo dato mejora las predicciones.';
+      'Sigue añadiendo mediciones. Cada nuevo dato mejora las estimaciones.';
 
   @override
-  String get heightPrediction => 'Predicción de Altura';
+  String get heightPrediction => 'Estimación de altura';
 
   @override
-  String get predictedHeightAt21 => 'Altura predicha a los 21';
+  String get predictedHeightAt21 => 'Altura estimada a los 21';
 
   @override
   String get predictionMethod =>
-      'Calculado combinando datos genéticos (padres), velocidad de crecimiento, IMC y edad.';
+      'Calculado combinando datos genéticos (padres), ritmo de crecimiento, IMC y edad.';
 
   @override
-  String get growthStatus => 'Estado de Crecimiento';
+  String get growthStatus => 'Estado de crecimiento';
 
   @override
   String get growthRemaining => 'Todavía por delante';
@@ -433,10 +433,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get growthBreakdown => 'De dónde vienen esos centímetros';
 
   @override
-  String get geneticGainLabel => 'Ganancia Genética';
+  String get geneticGainLabel => 'Ganancia genética';
 
   @override
-  String get lifestyleLabel => 'Estilo de Vida';
+  String get lifestyleLabel => 'Estilo de vida';
 
   @override
   String get geneticCeilingLabel => 'Techo';
@@ -451,7 +451,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get completionLabel => 'COMPLETADO';
 
   @override
-  String get growthVelocity => 'VELOCIDAD DE CRECIMIENTO';
+  String get growthVelocity => 'RITMO DE CRECIMIENTO';
 
   @override
   String get noData => 'SIN DATOS';
@@ -489,7 +489,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get female => 'Femenino';
 
   @override
-  String get yearlyPrediction => 'PREDICCIÓN ANUAL';
+  String get yearlyPrediction => 'ESTIMACIÓN ANUAL';
 
   @override
   String ageYear(int age) {
@@ -497,19 +497,19 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get progressTitle => 'Seguimiento de Progreso';
+  String get progressTitle => 'Seguimiento de progreso';
 
   @override
   String get totalGrowth => 'Total';
 
   @override
-  String get lastDiff => 'Última Dif.';
+  String get lastDiff => 'Última dif.';
 
   @override
   String get measurementCount => 'Med.';
 
   @override
-  String get heightChart => 'Gráfico de Altura';
+  String get heightChart => 'Gráfico de altura';
 
   @override
   String get chartMinData =>
@@ -517,20 +517,19 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get chartInstruction =>
-      '¡Agrega mediciones para ver tu gráfico de progreso!';
+      '¡Añade mediciones para ver tu gráfico de progreso!';
 
   @override
-  String get addMeasurementButton => 'AGREGAR NUEVA MEDICIÓN';
+  String get addMeasurementButton => 'AÑADIR NUEVA MEDICIÓN';
 
   @override
   String get measurementHistory => 'HISTORIAL DE MEDICIONES';
 
   @override
-  String get deleteTitle => 'Eliminar Medición';
+  String get deleteTitle => 'Eliminar medición';
 
   @override
-  String get deleteMessage =>
-      '¿Estás seguro de que quieres eliminar esta medición?';
+  String get deleteMessage => '¿Seguro que quieres eliminar esta medición?';
 
   @override
   String get dismiss => 'Cancelar';
@@ -539,24 +538,24 @@ class AppLocalizationsEs extends AppLocalizations {
   String get delete => 'Eliminar';
 
   @override
-  String get newMeasurement => 'Nueva Medición de Altura';
+  String get newMeasurement => 'Nueva medición de altura';
 
   @override
   String get routines => 'Rutinas';
 
   @override
   String streakDays(int days) {
-    return '$days Días';
+    return '$days días';
   }
 
   @override
-  String get progressStatus => 'Estado de Progreso';
+  String get progressStatus => 'Estado de progreso';
 
   @override
   String get completedLabel => '¡Completado!';
 
   @override
-  String get all => 'Todos';
+  String get all => 'Todo';
 
   @override
   String get exercise => 'Ejercicio';
@@ -576,7 +575,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get editProfile => 'Editar Perfil';
+  String get editProfile => 'Editar perfil';
 
   @override
   String get editProfileSubtitle =>
@@ -597,10 +596,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get weightKg => 'Peso (kg)';
 
   @override
-  String get fatherHeight => 'Altura del Padre (cm)';
+  String get fatherHeight => 'Altura del padre (cm)';
 
   @override
-  String get motherHeight => 'Altura de la Madre (cm)';
+  String get motherHeight => 'Altura de la madre (cm)';
 
   @override
   String get notifications => 'Notificaciones';
@@ -644,7 +643,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get reminderEveryDay => 'Todos los días';
 
   @override
-  String get reminderLabelHint => '¿De qué quieres que te recordemos?';
+  String get reminderLabelHint => '¿Qué quieres que te recordemos?';
 
   @override
   String get reminderEmptyHint =>
@@ -684,7 +683,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get notificationsOff => 'Recordatorios desactivados';
 
   @override
-  String get premium => 'Actualizar a Premium';
+  String get premium => 'Pasar a Premium';
 
   @override
   String get premiumSubtitle => 'Desbloquea todas las funciones';
@@ -696,36 +695,36 @@ class AppLocalizationsEs extends AppLocalizations {
   String get rateSubtitle => '¿Te gusta la app? ¡Danos 5 estrellas!';
 
   @override
-  String get share => 'Compartir App';
+  String get share => 'Compartir la app';
 
   @override
-  String get shareSubtitle => 'Cuéntale a tus amigos sobre BeTaller';
+  String get shareSubtitle => 'Cuéntales a tus amigos sobre BeTaller';
 
   @override
   String get shareText =>
       '¡Descubrí mi potencial de crecimiento con BeTaller! Pruébalo tú también: https://apps.apple.com/app/id6761445065';
 
   @override
-  String get feedback => 'Enviar Comentarios';
+  String get feedback => 'Enviar comentarios';
 
   @override
   String get feedbackSubtitle => 'Contáctanos';
 
   @override
-  String get resetData => 'Restablecer Todos los Datos';
+  String get resetData => 'Borrar todos los datos';
 
   @override
   String get resetSubtitle => 'Se eliminarán todos los datos';
 
   @override
-  String get resetTitle => 'Restablecer Datos';
+  String get resetTitle => 'Borrar datos';
 
   @override
   String get resetMessage =>
       'Se eliminarán todos los datos y volverás a la pantalla de introducción. ¡Esto no se puede deshacer!';
 
   @override
-  String get reset => 'Restablecer';
+  String get reset => 'Borrar';
 
   @override
   String get premiumSoon => '¡Premium disponible pronto!';
@@ -754,16 +753,16 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get profileYourJourney => 'Tu progreso';
+  String get profileYourJourney => 'Tu recorrido';
 
   @override
   String get profileTotalGrowth => 'Total';
 
   @override
-  String get currentStreak => 'Racha Actual';
+  String get currentStreak => 'Racha actual';
 
   @override
-  String get bestStreakLabel => 'Mejor Racha';
+  String get bestStreakLabel => 'Mejor racha';
 
   @override
   String get achievementLabel => 'Logro';
@@ -799,7 +798,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboardingSubtitle => 'Descubre tu potencial de crecimiento';
 
   @override
-  String get onboardingMeetYou => 'Vamos a Conocerte';
+  String get onboardingMeetYou => 'Vamos a conocerte';
 
   @override
   String get onboardingInfoNeeded =>
@@ -812,44 +811,44 @@ class AppLocalizationsEs extends AppLocalizations {
   String get birthDateLabel => 'FECHA DE NACIMIENTO';
 
   @override
-  String get bodyMeasurements => 'Medidas Corporales';
+  String get bodyMeasurements => 'Medidas corporales';
 
   @override
   String get bodyInfo =>
       'Tu altura y peso actuales son necesarios para el análisis.';
 
   @override
-  String get geneticData => 'Datos Genéticos';
+  String get geneticData => 'Datos genéticos';
 
   @override
   String get geneticInfo =>
       'La altura de los padres determina tu potencial genético.';
 
   @override
-  String get pastHeights => 'Alturas Anteriores';
+  String get pastHeights => 'Alturas pasadas';
 
   @override
   String get pastHeightsInfo =>
-      'Ingresa las alturas que recuerdes a distintas edades. Puedes dejar espacios en blanco.';
+      'Escribe las alturas que recuerdes a distintas edades. Puedes dejar espacios en blanco.';
 
   @override
-  String get heightHint => 'Ingresa altura...';
+  String get heightHint => 'Escribe altura...';
 
   @override
   String get ageLabel => 'edad';
 
   @override
-  String get habits => 'Tus Hábitos';
+  String get habits => 'Tus hábitos';
 
   @override
   String get habitsInfo =>
-      'Tu estilo de vida afecta directamente las predicciones.';
+      'Tu estilo de vida afecta directamente las estimaciones.';
 
   @override
-  String get weeklyExercise => 'Ejercicio Semanal';
+  String get weeklyExercise => 'Ejercicio semanal';
 
   @override
-  String get dailySleep => 'Sueño Diario';
+  String get dailySleep => 'Sueño diario';
 
   @override
   String get nutritionQuality => 'CALIDAD NUTRICIONAL';
@@ -874,7 +873,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get nutritionGreat => 'Excelente';
 
   @override
-  String get startAnalysis => 'Iniciar Análisis';
+  String get startAnalysis => 'Iniciar análisis';
 
   @override
   String get continueBtn => 'Continuar';
@@ -895,7 +894,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get analysisDataReceivedSubtitle => 'Iniciando tu análisis...';
 
   @override
-  String get yourScore => 'Tu Puntuación BeTaller';
+  String get yourScore => 'Tu puntuación BeTaller';
 
   @override
   String get letsStart => 'Comencemos';
@@ -905,29 +904,29 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get splashPlanSubtitle =>
-      'Tu plan personalizado está listo.\n¿Listo para descubrir tu potencial de altura?';
+      'Tu plan personalizado está listo.\n¿Descubrimos tu potencial de altura?';
 
   @override
-  String get doneBtn => 'Listo';
+  String get doneBtn => 'Hecho';
 
   @override
   String get analysisStep1 => 'Analizando datos genéticos...';
 
   @override
-  String get analysisStep2 => 'Calculando velocidad de crecimiento...';
+  String get analysisStep2 => 'Calculando ritmo de crecimiento...';
 
   @override
   String get analysisStep3 => 'Procesando datos de nutrición y sueño...';
 
   @override
-  String get analysisStep4 => 'Generando predicción de altura...';
+  String get analysisStep4 => 'Generando estimación de altura...';
 
   @override
   String get analysisStep5 => 'Calculando puntuación BeTaller...';
 
   @override
   String growthPotential(String cm, String unit) {
-    return '+$cm $unit de potencial de crecimiento';
+    return '+$cm $unit de potencial de crecimiento';
   }
 
   @override
@@ -940,7 +939,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String heightRange(String min, String max, String unit) {
-    return 'Rango de $min - $max $unit';
+    return 'Rango de $min - $max $unit';
   }
 
   @override
@@ -950,7 +949,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get predictedLabel => 'PREDICHO';
 
   @override
-  String get yearlyPredictions => 'Predicciones Anuales';
+  String get yearlyPredictions => 'Estimaciones anuales';
 
   @override
   String get tipMorningMeasure =>
@@ -962,7 +961,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tipGrowthHormone =>
-      'La hormona de crecimiento alcanza su pico durante el sueño. ¡Duerme entre las 10 PM y las 2 AM!';
+      'La hormona del crecimiento alcanza su pico durante el sueño. ¡Duerme entre las 22:00 y las 2:00!';
 
   @override
   String get tipVitaminD =>
@@ -978,108 +977,108 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tipStress =>
-      'El estrés suprime la hormona de crecimiento. Reduce el estrés con meditación y yoga.';
+      'El estrés suprime la hormona del crecimiento. Reduce el estrés con meditación y yoga.';
 
   @override
-  String get routineMorningStretch => 'Estiramientos Matutinos';
+  String get routineMorningStretch => 'Estiramientos matutinos';
 
   @override
   String get routineMorningStretchDesc =>
       'Haz 10 minutos de estiramientos al despertar. Estira la columna y los músculos de las piernas.';
 
   @override
-  String get routineBarHanging => 'Colgarse de la Barra';
+  String get routineBarHanging => 'Colgarse de la barra';
 
   @override
   String get routineBarHangingDesc =>
-      'Cuélgate de una barra para estirar los hombros y la espalda. 3 series x 30 segundos.';
+      'Cuélgate de una barra para estirar los hombros y la espalda. 3 series de 30 segundos.';
 
   @override
-  String get routineCobraStretch => 'Estiramiento de Cobra';
+  String get routineCobraStretch => 'Estiramiento de cobra';
 
   @override
   String get routineCobraStretchDesc =>
-      'Acuéstate boca abajo y levanta el torso. Estira la columna. 3 series x 15 segundos.';
+      'Acuéstate boca abajo y levanta el torso. Estira la columna. 3 series de 15 segundos.';
 
   @override
-  String get routineJumping => 'Ejercicios de Salto';
+  String get routineJumping => 'Ejercicios de salto';
 
   @override
   String get routineJumpingDesc =>
-      'Salta a la comba o haz sentadillas con salto. Ayuda a fortalecer los huesos. 3 series x 20 repeticiones.';
+      'Salta la cuerda o haz sentadillas con salto. Ayuda a fortalecer los huesos. 3 series de 20 repeticiones.';
 
   @override
-  String get routineSwimming => 'Natación o Baloncesto';
+  String get routineSwimming => 'Natación o baloncesto';
 
   @override
   String get routineSwimmingDesc =>
       'Practica un deporte que te guste para ganar forma física y fuerza. Al menos 30 minutos.';
 
   @override
-  String get routineYoga => 'Yoga y Estiramientos Nocturnos';
+  String get routineYoga => 'Yoga y estiramientos nocturnos';
 
   @override
   String get routineYogaDesc =>
       'Rutina de yoga y estiramientos antes de dormir. Libera estrés, relaja músculos.';
 
   @override
-  String get routineProtein => 'Ingesta de Proteínas';
+  String get routineProtein => 'Ingesta de proteínas';
 
   @override
   String get routineProteinDesc =>
-      'Huevos, pollo, pescado, lácteos. Al menos 1.5g/kg de proteína diaria.';
+      'Huevos, pollo, pescado, lácteos. Al menos 1.5 g/kg de proteína diaria.';
 
   @override
-  String get routineCalcium => 'Calcio y Vitamina D';
+  String get routineCalcium => 'Calcio y vitamina D';
 
   @override
   String get routineCalciumDesc =>
-      'Consume leche, queso, yogur. Toma el sol 15 min. Esencial para el desarrollo óseo.';
+      'Consume leche, queso, yogur. Toma el sol 15 min. Esencial para el desarrollo óseo.';
 
   @override
-  String get routineWater => 'Meta de Ingesta de Agua';
+  String get routineWater => 'Objetivo de agua';
 
   @override
   String get routineWaterDesc =>
       'Bebe al menos 2-3 litros de agua al día. Esencial para el metabolismo y el crecimiento.';
 
   @override
-  String get routineAvoidJunk => 'Evitar Comida Chatarra';
+  String get routineAvoidJunk => 'Evitar comida chatarra';
 
   @override
   String get routineAvoidJunkDesc =>
       'Aléjate de la comida rápida, bebidas azucaradas y alimentos procesados.';
 
   @override
-  String get routineSleep => 'Sueño de Calidad (8-10 hrs)';
+  String get routineSleep => 'Sueño de calidad (8-10 h)';
 
   @override
   String get routineSleepDesc =>
-      'La hormona de crecimiento se libera durante el sueño. 10 PM-6 AM son horas doradas.';
+      'La hormona del crecimiento se libera durante el sueño. La mejor franja es de 22:00 a 6:00.';
 
   @override
-  String get routineNoScreen => 'Descanso de Pantallas Antes de Dormir';
+  String get routineNoScreen => 'Descanso de pantallas antes de dormir';
 
   @override
   String get routineNoScreenDesc =>
       'Deja el teléfono y la computadora 1 hora antes de dormir. No bloquees la producción de melatonina.';
 
   @override
-  String get routinePosture => 'Control de Postura';
+  String get routinePosture => 'Revisión de postura';
 
   @override
   String get routinePostureDesc =>
-      'Mantén la espalda recta, hombros hacia atrás. Revisa cada hora. Buena postura = 2-3 cm de diferencia.';
+      'Mantén la espalda recta, hombros hacia atrás. Revisa cada hora. Buena postura = 2-3 cm de diferencia.';
 
   @override
-  String get routineWallStand => 'Ejercicio de Pared';
+  String get routineWallStand => 'Ejercicio de pared';
 
   @override
   String get routineWallStandDesc =>
-      'Apóyate contra la pared: talones, caderas, hombros y cabeza tocando la pared. Mantén 5 min.';
+      'Apóyate contra la pared: talones, caderas, hombros y cabeza tocando la pared. Mantén 5 min.';
 
   @override
-  String get routineSprintIntervals => 'Intervalos de Sprint';
+  String get routineSprintIntervals => 'Intervalos de sprint';
 
   @override
   String get routineSprintIntervalsDesc =>
@@ -1093,67 +1092,67 @@ class AppLocalizationsEs extends AppLocalizations {
       'El entrenamiento por intervalos de alta intensidad mejora la forma física y la fuerza.';
 
   @override
-  String get routineSquats => 'Sentadillas con Peso Corporal';
+  String get routineSquats => 'Sentadillas con peso corporal';
 
   @override
   String get routineSquatsDesc =>
       'Las sentadillas con peso corporal fortalecen las piernas y los músculos de la postura.';
 
   @override
-  String get routineDeadliftStretch => 'Estiramiento Deadlift';
+  String get routineDeadliftStretch => 'Estiramiento de peso muerto';
 
   @override
   String get routineDeadliftStretchDesc =>
       'Estiramiento de peso muerto para isquiotibiales flexibles y una espalda más fuerte.';
 
   @override
-  String get routineOverheadPress => 'Press por Encima de la Cabeza';
+  String get routineOverheadPress => 'Press de hombros';
 
   @override
   String get routineOverheadPressDesc =>
       'El press sobre la cabeza fortalece los hombros y los músculos de la postura.';
 
   @override
-  String get routineSkippingRope => 'Saltar la Cuerda';
+  String get routineSkippingRope => 'Saltar la cuerda';
 
   @override
   String get routineSkippingRopeDesc =>
-      'Saltar a la comba de forma repetida carga los huesos de las piernas y ayuda a fortalecerlos.';
+      'Saltar la cuerda de forma repetida carga los huesos de las piernas y ayuda a fortalecerlos.';
 
   @override
-  String get routinePilatesCore => 'Pilates Core';
+  String get routinePilatesCore => 'Pilates de core';
 
   @override
   String get routinePilatesCoreDesc =>
-      'Los ejercicios de Pilates Core apoyan la alineación espinal y la postura.';
+      'El Pilates de core ayuda a alinear la columna y mejorar la postura.';
 
   @override
-  String get routineInversionHang => 'Suspensión Invertida';
+  String get routineInversionHang => 'Suspensión invertida';
 
   @override
   String get routineInversionHangDesc =>
       'La inversión puede relajar los músculos de la espalda. Cualquier cambio de altura es temporal.';
 
   @override
-  String get routineZincIntake => 'Alimentos Ricos en Zinc';
+  String get routineZincIntake => 'Alimentos ricos en zinc';
 
   @override
   String get routineZincIntakeDesc =>
-      'Consume alimentos ricos en zinc durante el día para la producción de hormona de crecimiento.';
+      'Consume alimentos ricos en zinc durante el día para la producción de hormona del crecimiento.';
 
   @override
-  String get routineVitaminDSunlight => 'Vitamina D y Luz Solar';
+  String get routineVitaminDSunlight => 'Vitamina D y luz solar';
 
   @override
   String get routineVitaminDSunlightDesc =>
       'Recibe al menos 15 minutos de luz solar directa para la síntesis de vitamina D y el crecimiento óseo.';
 
   @override
-  String get routineArginineFoods => 'Alimentos Ricos en Arginina';
+  String get routineArginineFoods => 'Alimentos ricos en arginina';
 
   @override
   String get routineArginineFoodsDesc =>
-      'Come alimentos ricos en arginina para estimular la secreción de hormona de crecimiento.';
+      'Come alimentos ricos en arginina para estimular la secreción de hormona del crecimiento.';
 
   @override
   String get routineDailyCalories => 'Objetivo calórico diario';
@@ -1163,130 +1162,130 @@ class AppLocalizationsEs extends AppLocalizations {
       'Alcanza tu objetivo calórico diario. Comer de menos frena el crecimiento.';
 
   @override
-  String get routineSleepEnvironment => 'Optimizar el Entorno de Sueño';
+  String get routineSleepEnvironment => 'Optimizar el entorno de sueño';
 
   @override
   String get routineSleepEnvironmentDesc =>
-      'Crea un entorno de sueño oscuro y fresco para maximizar la liberación de melatonina y hormona de crecimiento.';
+      'Crea un entorno de sueño oscuro y fresco para maximizar la liberación de melatonina y hormona del crecimiento.';
 
   @override
-  String get routinePreSleepRoutine => 'Rutina Pre-Sueño';
+  String get routinePreSleepRoutine => 'Rutina antes de dormir';
 
   @override
   String get routinePreSleepRoutineDesc =>
-      'Una rutina pre-sueño constante mejora la calidad del sueño profundo en un 23%.';
+      'Una rutina constante antes de dormir mejora la calidad del sueño profundo un 23%.';
 
   @override
-  String get routineNeckStretches => 'Estiramientos de Cuello';
+  String get routineNeckStretches => 'Estiramientos de cuello';
 
   @override
   String get routineNeckStretchesDesc =>
       'Los estiramientos de cuello alivian la compresión y mejoran la alineación cervical.';
 
   @override
-  String get routineShoulderRolls => 'Rotaciones y Aperturas de Hombros';
+  String get routineShoulderRolls => 'Rotaciones y aperturas de hombros';
 
   @override
   String get routineShoulderRollsDesc =>
-      'Abrir los hombros corrige la postura hacia adelante y puede añadir 1-2 cm en apariencia.';
+      'Abrir los hombros corrige la postura hacia adelante y puede añadir 1-2 cm en apariencia.';
 
   @override
-  String get achieveCommitment => 'Determinación';
+  String get achieveCommitment => 'Compromiso';
 
   @override
   String get achieveCommitmentDesc =>
-      'Introduce todos tus datos, explora la app por completo y empieza a usarla';
+      'Escribe todos tus datos, explora la app por completo y empieza a usarla';
 
   @override
-  String get achieveFirstDay => 'Primer Paso';
+  String get achieveFirstDay => 'Primer paso';
 
   @override
   String get achieveFirstDayDesc => 'Completa tu primer día';
 
   @override
-  String get achieveThreeStreak => 'Racha de 3 Días';
+  String get achieveThreeStreak => 'Racha de 3 días';
 
   @override
   String get achieveThreeStreakDesc => 'Completa rutinas 3 días seguidos';
 
   @override
-  String get achieveWeekStreak => 'Racha de 7 Días';
+  String get achieveWeekStreak => 'Racha de 7 días';
 
   @override
   String get achieveWeekStreakDesc => 'Completa rutinas 7 días seguidos';
 
   @override
-  String get achieveTwoWeekStreak => 'Racha de 14 Días';
+  String get achieveTwoWeekStreak => 'Racha de 14 días';
 
   @override
   String get achieveTwoWeekStreakDesc => 'Continúa durante 14 días seguidos';
 
   @override
-  String get achieveMonthStreak => 'Racha de 30 Días';
+  String get achieveMonthStreak => 'Racha de 30 días';
 
   @override
   String get achieveMonthStreakDesc => 'Completa 30 días seguidos';
 
   @override
-  String get achieveTwoMonthStreak => 'Racha de 60 Días';
+  String get achieveTwoMonthStreak => 'Racha de 60 días';
 
   @override
   String get achieveTwoMonthStreakDesc => 'Completa 60 días seguidos';
 
   @override
-  String get achieveHundredStreak => 'Racha de 100 Días';
+  String get achieveHundredStreak => 'Racha de 100 días';
 
   @override
   String get achieveHundredStreakDesc => 'Completa 100 días seguidos';
 
   @override
-  String get achieveFirstMeasure => 'Primera Medición';
+  String get achieveFirstMeasure => 'Primera medición';
 
   @override
   String get achieveFirstMeasureDesc =>
       'Registra tu primera medición de altura';
 
   @override
-  String get achieveThreeMeasures => 'Rastreador';
+  String get achieveThreeMeasures => 'Buen ritmo';
 
   @override
   String get achieveThreeMeasuresDesc => 'Registra 3 mediciones de altura';
 
   @override
-  String get achieveFiveMeasures => 'Seguimiento Regular';
+  String get achieveFiveMeasures => 'Medición regular';
 
   @override
   String get achieveFiveMeasuresDesc => 'Registra 5 mediciones de altura';
 
   @override
-  String get achieveTenMeasures => 'Cazador de Datos';
+  String get achieveTenMeasures => 'Cazador de datos';
 
   @override
   String get achieveTenMeasuresDesc => 'Registra 10 mediciones de altura';
 
   @override
-  String get achieveFirstCm => 'Primer Centímetro';
+  String get achieveFirstCm => 'Primer centímetro';
 
   @override
-  String get achieveFirstCmDesc => 'Registra 1 cm de crecimiento total';
+  String get achieveFirstCmDesc => 'Registra 1 cm de crecimiento total';
 
   @override
-  String get achieveThreeCm => '3 cm de Crecimiento';
+  String get achieveThreeCm => '3 cm de crecimiento';
 
   @override
-  String get achieveThreeCmDesc => 'Registra 3 cm de crecimiento total';
+  String get achieveThreeCmDesc => 'Registra 3 cm de crecimiento total';
 
   @override
-  String get achieveFiveCm => '5 cm de Crecimiento';
+  String get achieveFiveCm => '5 cm de crecimiento';
 
   @override
-  String get achieveFiveCmDesc => 'Registra 5 cm de crecimiento total';
+  String get achieveFiveCmDesc => 'Registra 5 cm de crecimiento total';
 
   @override
-  String get achieveTenCm => '10 cm de Crecimiento';
+  String get achieveTenCm => '10 cm de crecimiento';
 
   @override
-  String get achieveTenCmDesc => 'Registra 10 cm de crecimiento total';
+  String get achieveTenCmDesc => 'Registra 10 cm de crecimiento total';
 
   @override
   String get quote1 => 'Sé mejor que ayer, cada día.';
@@ -1318,7 +1317,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quote9 => 'La mejor inversión es en ti mismo.';
 
   @override
-  String get quote10 => 'Cada día estás más cerca de tu meta.';
+  String get quote10 => 'Cada día estás más cerca de tu objetivo.';
 
   @override
   String get quote11 =>
@@ -1328,16 +1327,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quote12 => 'Tu cuerpo es un templo, cuídalo.';
 
   @override
-  String get quote13 => 'Tu rival es el tú de ayer. ¡Supéralo hoy!';
+  String get quote13 => 'Tu rival eres tú ayer. ¡Supérate hoy!';
 
   @override
-  String get quote14 => 'BeTaller = Paciencia + Disciplina + Convicción';
+  String get quote14 => 'BeTaller = paciencia + disciplina + confianza';
 
   @override
-  String get quote15 => 'Cree en ti mismo, el proceso te formará.';
+  String get quote15 => 'Cree en ti, el proceso te formará.';
 
   @override
-  String get quote16 => 'No digas hoy no puedo, no te arrepientas mañana.';
+  String get quote16 => 'No digas hoy «no puedo» y no te arrepentirás mañana.';
 
   @override
   String get quote17 => 'Muestra progreso cada día, aunque sea solo un 1%.';
@@ -1367,11 +1366,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get velocitySlow => 'Lento';
 
   @override
-  String get velocityVeryLow => 'Muy Bajo';
+  String get velocityVeryLow => 'Muy bajo';
 
   @override
   String durationMinutes(String min) {
-    return '$min min';
+    return '$min min';
   }
 
   @override
@@ -1386,7 +1385,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get onboardingStep1 => 'Ingresa tu información personal';
+  String get onboardingStep1 => 'Escribe tu información personal';
 
   @override
   String get onboardingStep2 => 'Comparte tus alturas anteriores';
@@ -1395,7 +1394,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboardingStep3 => 'Evalúa tus hábitos';
 
   @override
-  String get onboardingStep4 => 'Ve tu predicción y puntuación';
+  String get onboardingStep4 => 'Ve tu estimación y puntuación';
 
   @override
   String get hoursShort => 'h';
@@ -1407,18 +1406,18 @@ class AppLocalizationsEs extends AppLocalizations {
   String get systemLanguage => 'Idioma del sistema';
 
   @override
-  String get emailSubject => 'BeTaller Comentarios';
+  String get emailSubject => 'Comentarios sobre BeTaller';
 
   @override
   String get pastHeightsTip =>
-      'Puedes dejar en blanco las edades que no recuerdes. Ingresar 1-2 alturas pasadas es suficiente.';
+      'Puedes dejar en blanco las edades que no recuerdes. Escribir 1-2 alturas pasadas es suficiente.';
 
   @override
-  String get obPastHeightsTitle => 'Alturas Pasadas';
+  String get obPastHeightsTitle => 'Alturas pasadas';
 
   @override
   String get obPastHeightsSubPart1 =>
-      'Tus alturas pasadas hacen tu predicción más precisa.';
+      'Tus alturas pasadas hacen tu estimación más precisa.';
 
   @override
   String get obPastHeightsSubPart2 => ' ';
@@ -1442,22 +1441,22 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String personalizedProtein(String amount) {
-    return 'Huevos, pollo, pescado, lácteos. Come al menos ${amount}g de proteína al día.';
+    return 'Huevos, pollo, pescado, lácteos. Come al menos $amount g de proteína al día.';
   }
 
   @override
   String personalizedWater(String amount) {
-    return 'Bebe al menos ${amount}L de agua al día. Esencial para el metabolismo y crecimiento.';
+    return 'Bebe al menos $amount L de agua al día. Esencial para el metabolismo y crecimiento.';
   }
 
   @override
   String personalizedSleep(String hours) {
-    return 'La hormona del crecimiento se libera durante el sueño. Duerme al menos $hours horas. 22:00-06:00 son horas doradas.';
+    return 'La hormona del crecimiento se libera durante el sueño. Duerme al menos $hours horas. La mejor franja es de 22:00 a 6:00.';
   }
 
   @override
   String personalizedCalcium(String calories) {
-    return 'Consume leche, queso, yogur. 15 min de sol. Meta calórica diaria: $calories kcal.';
+    return 'Consume leche, queso, yogur. 15 min de sol. Objetivo calórico diario: $calories kcal.';
   }
 
   @override
@@ -1485,7 +1484,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cmPerYear => 'cm/año';
 
   @override
-  String get howToDoIt => 'Cómo hacerlo';
+  String get howToDoIt => 'Cómo se hace';
 
   @override
   String get musclesTargeted => 'Músculos y huesos trabajados';
@@ -1528,10 +1527,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get doneExclamation => '¡Hecho!';
 
   @override
-  String get start => 'Iniciar';
+  String get start => 'Empezar';
 
   @override
-  String get pause => 'Pausar';
+  String get pause => 'Pausa';
 
   @override
   String get resetTimer => 'Reiniciar';
@@ -1607,7 +1606,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return 'Plan de hoy — $day';
+    return 'Plan de hoy, $day';
   }
 
   @override
@@ -1720,7 +1719,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String xpToNextLevel(String xp) {
-    return '$xp XP para el siguiente nivel';
+    return '$xp XP para el siguiente nivel';
   }
 
   @override
@@ -1738,7 +1737,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get shareComingSoon => '¡Función de compartir próximamente!';
 
   @override
-  String get premiumTest => 'Premium (Test)';
+  String get premiumTest => 'Premium (test)';
 
   @override
   String get premiumActive => 'Activo';
@@ -1760,7 +1759,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get featureGrowthAnalysis => 'Análisis de crecimiento y puntuación';
 
   @override
-  String get featureHeightPrediction => 'Predicción y pronóstico de altura';
+  String get featureHeightPrediction => 'Estimación de altura';
 
   @override
   String get featureAllRoutines => 'Las 14 rutinas diarias';
@@ -1861,10 +1860,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get challengeHydrationHero => 'Héroe de hidratación';
 
   @override
-  String get challengeHydrationHeroDesc => 'Alcanzar tu meta diaria de agua';
+  String get challengeHydrationHeroDesc =>
+      'Alcanzar tu objetivo diario de agua';
 
   @override
-  String get challengeEarlySleeper => 'Dormilón temprano';
+  String get challengeEarlySleeper => 'A dormir temprano';
 
   @override
   String get challengeEarlySleeperDesc => 'Registrar 8+ horas de sueño';
@@ -1879,7 +1879,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get challengeMorningStretch => 'Estiramiento matutino';
 
   @override
-  String get challengeMorningStretchDesc => 'Estirar antes de las 9 AM';
+  String get challengeMorningStretchDesc => 'Estirar antes de las 9:00';
 
   @override
   String get challenge7DayWarrior => 'Guerrero de 7 días';
@@ -1889,7 +1889,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Completar todas las rutinas durante 7 días consecutivos';
 
   @override
-  String get challengeGrowthTracker => 'Rastreador de crecimiento';
+  String get challengeGrowthTracker => 'Seguimiento del crecimiento';
 
   @override
   String get challengeGrowthTrackerDesc =>
@@ -1900,7 +1900,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get challengeHydrationWeekDesc =>
-      'Alcanzar la meta de agua 5 días esta semana';
+      'Alcanzar el objetivo de agua 5 días esta semana';
 
   @override
   String get challengeFitnessChampion => 'Campeón de fitness';
@@ -1964,25 +1964,25 @@ class AppLocalizationsEs extends AppLocalizations {
   String get hideAll => 'Ocultar todo';
 
   @override
-  String get heightAnalysis => 'Análisis de Altura';
+  String get heightAnalysis => 'Análisis de altura';
 
   @override
-  String get heightVsPopulation => 'Tu Posición en la Curva de Crecimiento CDC';
+  String get heightVsPopulation => 'Tu posición en la curva de crecimiento CDC';
 
   @override
-  String get globalAveragesTable => 'Estatura Media por Edad (CDC)';
+  String get globalAveragesTable => 'Altura media por edad (CDC)';
 
   @override
-  String get standingTall => 'Estatura Alta';
+  String get standingTall => 'Altura destacada';
 
   @override
-  String get standingAboveAverage => 'Por Encima del Promedio';
+  String get standingAboveAverage => 'Por encima de la media';
 
   @override
-  String get standingBelowAverage => 'Por Debajo del Promedio';
+  String get standingBelowAverage => 'Por debajo de la media';
 
   @override
-  String get standingShort => 'Por Debajo de los Compañeros';
+  String get standingShort => 'Por debajo de tu edad';
 
   @override
   String get yourHeightStanding => 'TU POSICIÓN DE ALTURA';
@@ -2033,7 +2033,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get whoSourceNote =>
-      'Fuente: curvas de crecimiento CDC 2000 de EE. UU. (estatura para la edad, de 2 a 20 años). Los percentiles te comparan con la población de EE. UU. y pueden variar según el país.';
+      'Fuente: curvas de crecimiento CDC 2000 de EE. UU. (altura para la edad, de 2 a 20 años). Los percentiles te comparan con la población de EE. UU. y pueden variar según el país.';
 
   @override
   String get quickPhotos => 'Fotos';
@@ -2048,7 +2048,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get quickRecipes => 'Recetas';
 
   @override
-  String get wellnessTitle => 'Seguimiento de Bienestar';
+  String get wellnessTitle => 'Seguimiento de bienestar';
 
   @override
   String get wellnessHeader => 'BIENESTAR';
@@ -2104,10 +2104,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get journalEdit => 'Editar';
 
   @override
-  String get journalHowWasToday => '¿Cómo fue tu día?';
+  String get journalHowWasToday => '¿Cómo te fue hoy?';
 
   @override
-  String get journalSaved => 'Diario guardado · +5 XP';
+  String get journalSaved => 'Diario guardado · +5 XP';
 
   @override
   String get journalSaveEntry => 'Guardar';
@@ -2136,7 +2136,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get insightCaffeineHigh =>
-      'Tu cafeína está alta esta semana. Intenta reducir para mejor sueño y HGH.';
+      'Tu cafeína está alta esta semana. Redúcela para dormir mejor y ayudar a la HGH.';
 
   @override
   String get insightStressHigh =>
@@ -2201,7 +2201,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String photoGainInDays(String cm, int days, String unit) {
-    return '$cm $unit en $days días';
+    return '$cm $unit en $days días';
   }
 
   @override
@@ -2240,16 +2240,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get yourHeightDialog => 'Tu altura';
 
   @override
-  String get heightDialogMessage => 'Introduce tu altura actual para esta foto';
+  String get heightDialogMessage => 'Escribe tu altura actual para esta foto';
 
   @override
-  String get postureAnalysisTitle => 'Análisis postural';
+  String get postureAnalysisTitle => 'Análisis de postura';
 
   @override
   String get postureCoachHeader => 'COACH DE POSTURA';
 
   @override
-  String get postureCoachSubtitle => 'Autoevaluación con tu foto de perfil';
+  String get postureCoachSubtitle => 'Revisión con tu foto de perfil';
 
   @override
   String get latestScore => 'ÚLTIMA PUNTUACIÓN';
@@ -2285,7 +2285,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get postureNeedsWork => 'Necesita mejorar';
 
   @override
-  String get posturePoor => 'Pobre';
+  String get posturePoor => 'Floja';
 
   @override
   String get recommendedExercises => 'EJERCICIOS RECOMENDADOS';
@@ -2309,7 +2309,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get postureChinTucksDesc =>
-      'Corrige la postura de cabeza adelantada — 3×10 repeticiones.';
+      'Corrige la cabeza adelantada, 3×10 repeticiones.';
 
   @override
   String get postureDeadbug => 'Deadbug';
@@ -2418,19 +2418,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get animHintGravityReversal => 'Relajación de la espalda';
 
   @override
-  String get animHintImpactBones => 'Carga de impacto óseo';
+  String get animHintImpactBones => 'Impacto que fortalece los huesos';
 
   @override
-  String get animHintHighImpact => 'Carga ósea de alto impacto';
+  String get animHintHighImpact => 'Alto impacto para los huesos';
 
   @override
   String get animHintMetabolicBurst => 'Entrenamiento metabólico intenso';
 
   @override
-  String get animHintFullBodyStretch => 'Estiramiento corporal de despertar';
+  String get animHintFullBodyStretch => 'Estiramiento completo al despertar';
 
   @override
-  String get animHintSpinalExtension => 'Extensión espinal';
+  String get animHintSpinalExtension => 'Extensión de la columna';
 
   @override
   String get animHintCervicalDecomp => 'Relajación del cuello';
@@ -2442,34 +2442,34 @@ class AppLocalizationsEs extends AppLocalizations {
   String get animHintFullBodyMotion => 'Movimiento corporal completo';
 
   @override
-  String get animHintPosteriorChain => 'Estiramiento cadena posterior';
+  String get animHintPosteriorChain => 'Estiramiento de la cadena posterior';
 
   @override
   String get animHintMuscleGrowth => 'Combustible de crecimiento muscular';
 
   @override
-  String get animHintBoneDensity => 'Soporte de densidad ósea';
+  String get animHintBoneDensity => 'Apoyo a la densidad ósea';
 
   @override
-  String get animHintSpinalDisc => 'Hidratación de discos espinales';
+  String get animHintSpinalDisc => 'Hidratación de los discos';
 
   @override
-  String get animHintCleanNutrition => 'Nutrición limpia';
+  String get animHintCleanNutrition => 'Alimentación sana';
 
   @override
-  String get animHintIgf1 => 'Optimización IGF-1';
+  String get animHintIgf1 => 'Optimización del IGF-1';
 
   @override
-  String get animHintHghAmino => 'Precursor amino HGH';
+  String get animHintHghAmino => 'Aminoácido precursor de la HGH';
 
   @override
   String get animHintCalciumAbsorption => 'Absorción de calcio';
 
   @override
-  String get animHintSpinalAlignment => 'Alineación espinal';
+  String get animHintSpinalAlignment => 'Alineación de la columna';
 
   @override
-  String get animHintPostureCorrection => 'Corrección postural';
+  String get animHintPostureCorrection => 'Corrección de la postura';
 
   @override
   String get animHintMindBody => 'Equilibrio mente-cuerpo';
@@ -2487,13 +2487,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get animHintHghSurge => 'Entrenamiento de alta intensidad';
 
   @override
-  String get animHintPeakHgh => 'Ventana de liberación máxima de HGH';
+  String get animHintPeakHgh => 'Pico de liberación de HGH';
 
   @override
   String get animHintMelatonin => 'Optimización de melatonina';
 
   @override
-  String get animHintDeepSleep => 'Configuración de sueño profundo';
+  String get animHintDeepSleep => 'Preparar un sueño profundo';
 
   @override
   String get animHintSleepOpt => 'Optimización del sueño';
@@ -2503,7 +2503,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get formMorningStretch =>
-      'Start with neck rolls, then move to full body stretches. Hold each stretch for 20-30 seconds without bouncing.';
+      'Empieza girando el cuello y sigue con estiramientos de todo el cuerpo. Mantén cada uno de 20 a 30 segundos, sin rebotes.';
 
   @override
   String get formBarHanging =>
@@ -2511,51 +2511,51 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get formCobraStretch =>
-      'Lie face down, place hands under shoulders, slowly push upper body up while keeping hips on the floor. Look upward.';
+      'Túmbate boca abajo con las manos bajo los hombros. Sube el torso despacio sin despegar la cadera del suelo. Mira hacia arriba.';
 
   @override
   String get formJumping =>
-      'Perform squat jumps or jump rope. Land softly on the balls of your feet. Rest 30 seconds between sets.';
+      'Haz sentadillas con salto o salta la cuerda. Cae suave sobre la parte delantera de los pies. Descansa 30 segundos entre series.';
 
   @override
   String get formSwimmingBasketball =>
-      'Choose swimming (freestyle/backstroke) or basketball. Focus on jumping, reaching, and full range of motion.';
+      'Elige natación (crol o espalda) o baloncesto. Céntrate en saltar, estirar los brazos y mover todo el cuerpo.';
 
   @override
   String get formEveningYoga =>
-      'Perform gentle poses: cat-cow, child pose, downward dog, forward fold. Breathe deeply and hold each pose 30-60 seconds.';
+      'Haz posturas suaves: gato-vaca, niño, perro boca abajo y flexión hacia delante. Respira hondo y mantén cada una de 30 a 60 segundos.';
 
   @override
   String get formSprintIntervals =>
-      'Warm up for 5 minutes, then sprint at maximum effort for 30 seconds. Walk or jog for 90 seconds to recover. Repeat.';
+      'Calienta 5 minutos y luego esprinta a tope 30 segundos. Camina o trota 90 segundos para recuperarte. Repite.';
 
   @override
   String get formHiitWorkout =>
-      'Perform exercises like burpees, mountain climbers, and jump squats at maximum intensity for 45 seconds, rest 15 seconds.';
+      'Haz burpees, escaladores y sentadillas con salto a máxima intensidad durante 45 segundos y descansa 15.';
 
   @override
   String get formSquats =>
-      'Stand with feet shoulder-width apart. Lower your body until thighs are parallel to ground. Keep back straight and knees behind toes.';
+      'Pies a la anchura de los hombros. Baja hasta que los muslos queden paralelos al suelo. Espalda recta y rodillas detrás de los dedos.';
 
   @override
   String get formDeadliftStretch =>
-      'Stand with feet hip-width apart, hinge at hips keeping back flat. Reach toward toes, feel the stretch in hamstrings and back.';
+      'Pies a la anchura de la cadera, inclínate desde la cadera con la espalda plana. Busca los dedos de los pies y siente el estiramiento en isquiotibiales y espalda.';
 
   @override
   String get formOverheadPress =>
-      'Stand tall, press arms overhead fully extending. Use light weights or bodyweight. Keep core tight and avoid arching back.';
+      'De pie y con la espalda recta, sube los brazos por encima de la cabeza hasta estirarlos. Usa poco peso o ninguno. Aprieta el abdomen y no arquees la espalda.';
 
   @override
   String get formSkippingRope =>
-      'Jump with both feet, landing softly on the balls of your feet. Keep jumps low and consistent. Rest between sets.';
+      'Salta con los dos pies y cae suave sobre la parte delantera. Haz saltos bajos y constantes. Descansa entre series.';
 
   @override
   String get formPilatesCore =>
-      'Perform plank, dead bug, bird dog, bridge, and leg raises. Focus on controlled movement and breathing.';
+      'Haz plancha, dead bug, bird dog, puente y elevaciones de piernas. Céntrate en moverte con control y en respirar.';
 
   @override
   String get formInversionHang =>
-      'Use an inversion table or gravity boots. Start with a slight incline and gradually increase. Keep sessions short.';
+      'Usa una mesa de inversión o botas antigravedad. Empieza con poca inclinación y auméntala poco a poco. Que cada vez dure poco.';
 
   @override
   String get formProtein =>
@@ -2575,7 +2575,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get formZincIntake =>
-      'Incluye carne roja, semillas de calabaza, garbanzos, anacardos y ostras en tu dieta. Apunta a 8-11 mg al día.';
+      'Incluye carne roja, semillas de calabaza, garbanzos, anacardos y ostras en tu dieta. Apunta a 8-11 mg al día.';
 
   @override
   String get formVitaminDSunlight =>
@@ -2603,23 +2603,23 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get formPreSleepRoutine =>
-      'Start 30 minutes before bed: dim lights, read a book, do breathing exercises, avoid stimulating activities.';
+      'Empieza 30 minutos antes de dormir: baja las luces, lee un libro, haz ejercicios de respiración y evita lo que te active.';
 
   @override
   String get formPostureCheck =>
-      'Stand tall with shoulders back and down. Engage core slightly. Imagine a string pulling you up from the crown of your head.';
+      'Ponte de pie con los hombros atrás y abajo. Activa un poco el abdomen. Imagina un hilo que tira de tu coronilla hacia arriba.';
 
   @override
   String get formWallStand =>
-      'Stand with heels, buttocks, shoulder blades, and head touching the wall. Hold for 5 minutes. Breathe normally.';
+      'Talones, glúteos, omóplatos y cabeza tocando la pared. Aguanta 5 minutos. Respira con normalidad.';
 
   @override
   String get formNeckStretches =>
-      'Tilt head slowly to each side, forward, and backward. Hold each direction for 30 seconds. Do not force the stretch.';
+      'Inclina la cabeza despacio a cada lado, hacia delante y hacia atrás. Mantén cada dirección 30 segundos. No fuerces.';
 
   @override
   String get formShoulderRolls =>
-      'Roll shoulders forward 15 times, then backward 15 times. Follow with chest-opening stretches holding for 20 seconds.';
+      'Gira los hombros 15 veces hacia delante y 15 hacia atrás. Sigue con aperturas de pecho de 20 segundos.';
 
   @override
   String get sciMorningStretch =>
@@ -2667,7 +2667,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sciSkippingRope =>
-      'Saltar a la comba de forma repetida carga los huesos de las piernas y ayuda a fortalecerlos';
+      'Saltar la cuerda de forma repetida carga los huesos de las piernas y ayuda a fortalecerlos';
 
   @override
   String get sciPilatesCore =>
@@ -2711,7 +2711,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sciQualitySleep =>
-      'El 70-80 % de la hormona del crecimiento del día se libera en el sueño profundo, sobre todo entre las 22:00 y las 2:00';
+      'El 70-80% de la hormona del crecimiento del día se libera en el sueño profundo, sobre todo entre las 22:00 y las 2:00';
 
   @override
   String get sciNoScreen =>
@@ -2723,11 +2723,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sciPreSleepRoutine =>
-      'Una rutina constante antes de dormir mejora la calidad del sueño profundo un 23 %';
+      'Una rutina constante antes de dormir mejora la calidad del sueño profundo un 23%';
 
   @override
   String get sciPostureCheck =>
-      'Una buena postura puede hacerte parecer 2-3 cm más alto al instante y evita que la columna se comprima';
+      'Una buena postura puede hacerte parecer 2-3 cm más alto al instante y evita que la columna se comprima';
 
   @override
   String get sciWallStand =>
@@ -2739,7 +2739,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sciShoulderRolls =>
-      'Abrir los hombros corrige la postura encorvada y puede hacerte parecer 1-2 cm más alto';
+      'Abrir los hombros corrige la postura encorvada y puede hacerte parecer 1-2 cm más alto';
 
   @override
   String get muscleSpine => 'Columna';
@@ -2817,7 +2817,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get routineDurationField => 'Duración';
 
   @override
-  String get routineSetsRepsField => 'Series x Repeticiones';
+  String get routineSetsRepsField => 'Series x repeticiones';
 
   @override
   String get routineFormField => 'Instrucciones';
@@ -2847,19 +2847,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get catPosture => 'Postura';
 
   @override
-  String get postureTip1 => 'Stand sideways (side profile) to the camera.';
+  String get postureTip1 => 'Ponte de lado (de perfil) a la cámara.';
 
   @override
-  String get postureTip2 => 'Keep ~2 meters distance from the lens.';
+  String get postureTip2 => 'Mantén unos 2 metros de distancia de la cámara.';
 
   @override
-  String get postureTip3 => 'Arms relaxed, look straight ahead.';
+  String get postureTip3 => 'Brazos relajados, mirada al frente.';
 
   @override
-  String get postureTip4 => 'Wear fitted clothes for accurate scoring.';
+  String get postureTip4 => 'Lleva ropa ajustada para una puntuación precisa.';
 
   @override
-  String get postureTip5 => 'Use good lighting and a plain background.';
+  String get postureTip5 => 'Busca buena luz y un fondo liso.';
 
   @override
   String get kyphosisLabel => 'Cifosis (espalda alta)';
@@ -2868,7 +2868,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get lordosisLabel => 'Lordosis (espalda baja)';
 
   @override
-  String get analyzingPosture => 'ANALYZING POSTURE';
+  String get analyzingPosture => 'ANALIZANDO TU POSTURA';
 
   @override
   String get privacyPolicy => 'Política de privacidad';
@@ -2882,10 +2882,10 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get rateApp => 'Rate BeTaller';
+  String get rateApp => 'Valora BeTaller';
 
   @override
-  String get rateAppSubtitle => 'Your review helps us grow!';
+  String get rateAppSubtitle => '¡Tu opinión nos ayuda a crecer!';
 
   @override
   String get unitSystem => 'Sistema de unidades';
@@ -2897,35 +2897,35 @@ class AppLocalizationsEs extends AppLocalizations {
   String get unitImperial => 'Imperial (ft-in, lbs)';
 
   @override
-  String get healthDisclaimer => 'Health Disclaimer';
+  String get healthDisclaimer => 'Aviso de salud';
 
   @override
   String get healthDisclaimerBody =>
-      'BeTaller provides general wellness and fitness guidance. Results vary based on age, genetics, and individual factors. This app does not provide medical advice. Exercises focus on posture optimization, spinal health, and growth hormone support through natural habits. Consult a healthcare professional before starting any new exercise or nutrition program. Height changes after growth plate closure (typically 18-25) are primarily from posture improvement.';
+      'BeTaller ofrece orientación general de bienestar y ejercicio. Los resultados varían según la edad, la genética y factores personales. Esta app no da consejo médico. Los ejercicios se centran en mejorar la postura, la salud de la columna y el apoyo a la hormona del crecimiento con hábitos naturales. Consulta a un profesional de la salud antes de empezar un nuevo programa de ejercicio o nutrición. Tras el cierre de los cartílagos de crecimiento (normalmente entre los 18 y los 25), los cambios de altura vienen sobre todo de mejorar la postura.';
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Consume hoy al menos ${grams}g de proteína — calculado según tu peso.';
+    return 'Consume hoy al menos $grams g de proteína, según tu peso.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Bebe hoy al menos ${liters}L de agua — calculado según tu peso.';
+    return 'Bebe hoy al menos $liters L de agua, según tu peso.';
   }
 
   @override
   String routineCalorieAmountDesc(int kcal) {
-    return 'Intenta consumir hoy unas $kcal kcal para impulsar el crecimiento.';
+    return 'Intenta consumir hoy unas $kcal kcal para impulsar el crecimiento.';
   }
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Consume hoy $iu UI de vitamina D — con sol, alimentos o un suplemento.';
+    return 'Consume hoy $iu UI de vitamina D, con sol, alimentos o un suplemento.';
   }
 
   @override
   String routineZincAmountDesc(int mg) {
-    return 'Consume hoy ${mg}mg de zinc para apoyar la producción de hormona del crecimiento.';
+    return 'Consume hoy $mg mg de zinc para apoyar la producción de hormona del crecimiento.';
   }
 
   @override
@@ -2939,17 +2939,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get supplementVitaminDName => 'Vitamina D3';
 
   @override
-  String get supplementVitaminDDose => '3.000 UI';
+  String get supplementVitaminDDose => '3.000 UI';
 
   @override
   String get supplementVitaminDBenefit =>
-      'Mejora la absorción de calcio para la densidad ósea y la salud de las placas de crecimiento';
+      'Mejora la absorción de calcio para la densidad ósea y la salud de los cartílagos de crecimiento';
 
   @override
   String get supplementZincName => 'Zinc';
 
   @override
-  String get supplementZincDose => '8-11mg';
+  String get supplementZincDose => '8-11 mg';
 
   @override
   String get supplementZincBenefit =>
@@ -2959,7 +2959,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get supplementMagnesiumName => 'Magnesio';
 
   @override
-  String get supplementMagnesiumDose => '300-400mg';
+  String get supplementMagnesiumDose => '300-400 mg';
 
   @override
   String get supplementMagnesiumBenefit =>
@@ -2969,34 +2969,34 @@ class AppLocalizationsEs extends AppLocalizations {
   String get supplementCalciumName => 'Calcio';
 
   @override
-  String get supplementCalciumDose => '1.000-1.300mg';
+  String get supplementCalciumDose => '1.000-1.300 mg';
 
   @override
   String get supplementCalciumBenefit =>
-      'El componente principal de la densidad ósea y las placas de crecimiento';
+      'El componente principal de la densidad ósea y los cartílagos de crecimiento';
 
   @override
   String get supplementOmega3Name => 'Omega-3';
 
   @override
-  String get supplementOmega3Dose => '1.000mg';
+  String get supplementOmega3Dose => '1.000 mg';
 
   @override
   String get supplementOmega3Benefit =>
-      'Reduce la inflamación y favorece el buen funcionamiento de las placas de crecimiento';
+      'Reduce la inflamación y favorece el buen funcionamiento de los cartílagos de crecimiento';
 
   @override
-  String get supplementCollagenName => 'Colágeno + Vitamina C';
+  String get supplementCollagenName => 'Colágeno + vitamina C';
 
   @override
-  String get supplementCollagenDose => '10g + 500mg';
+  String get supplementCollagenDose => '10 g + 500 mg';
 
   @override
   String get supplementCollagenBenefit =>
       'La vitamina C ayuda a tu cuerpo a usar el colágeno para formar cartílago y matriz ósea';
 
   @override
-  String get sciSourcePrefix => 'Source: ';
+  String get sciSourcePrefix => 'Fuente: ';
 
   @override
   String get program => 'Programa';
@@ -3059,7 +3059,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get designedForYouDesc =>
-      'BeTaller fue creado para que alcances tu límite genético. Cada función, para ti.';
+      'BeTaller está hecho para que alcances tu límite genético y hasta lo superes. Cada función, para ti.';
 
   @override
   String get greetingAllDone => '¡Gran trabajo! 🎯';
@@ -3123,10 +3123,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get growthTracking => 'Seguimiento de crecimiento';
 
   @override
-  String get growthEmptyFirst => 'Registra tu primera altura.';
+  String get growthEmptyFirst => 'Registra tu primera altura para empezar.';
 
   @override
-  String get growthEmptySecond => '2ª medición para ver el gráfico.';
+  String get growthEmptySecond => 'Añade tu 2.ª medición para ver el gráfico.';
 
   @override
   String get growthSectionLabel => 'CRECIMIENTO';
@@ -3141,7 +3141,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get analysisWeakest => 'Tu punto más débil';
 
   @override
-  String get analysisPrediction => 'Predicción de altura';
+  String get analysisPrediction => 'Estimación de altura';
 
   @override
   String get analysisComparison => 'Comparación';
@@ -3157,7 +3157,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get exploreLabel => 'EXPLORAR';
 
   @override
-  String get explorePosture => 'Análisis postural';
+  String get explorePosture => 'Análisis de postura';
 
   @override
   String get explorePostureSub => 'Análisis y consejos de postura';
@@ -3199,72 +3199,82 @@ class AppLocalizationsEs extends AppLocalizations {
   String get aiAnalysisLabel => 'ANÁLISIS DE CRECIMIENTO';
 
   @override
-  String get peerCompareLabel => 'COMPARAR CON PARES';
+  String get peerCompareLabel => 'COMPARAR CON TU EDAD';
 
   @override
   String peerCompareText(int topPct) {
-    return 'Estás en el Top $topPct% de tus compañeros';
+    return 'Estás en el top $topPct% de tu edad';
   }
 
   @override
   String get notifWaterTitle => '💧 ¡No olvides beber agua!';
 
   @override
-  String get notifWaterBody => '¿Meta alcanzada? ¡Bebe otro vaso!';
+  String get notifWaterBody =>
+      '¿Llegaste a tu objetivo de agua? ¡Bebe otro vaso!';
 
   @override
-  String get notifMorningTitle => '🌅 ¡Buenos días! Ejercicio';
+  String get notifMorningTitle => '🌅 ¡Buenos días! Hora de moverte';
 
   @override
-  String get notifMorningBody => '¡Estiramientos matutinos! 10 min.';
+  String get notifMorningBody =>
+      '¡Haz tus estiramientos de la mañana! 10 minutos para columna y piernas.';
 
   @override
-  String get notifRoutineTitle => '🔥 ¡Completa rutinas!';
+  String get notifRoutineTitle => '🔥 ¡Completa tus rutinas!';
 
   @override
-  String get notifRoutineBody => 'Revisa antes de que termine el día.';
+  String get notifRoutineBody =>
+      'Revisa tus rutinas antes de que acabe el día.';
 
   @override
   String get notifProteinTitle => '🥚 ¡Día de proteínas!';
 
   @override
-  String get notifProteinBody => '¡Semana fuerte! Proteína en cada comida.';
+  String get notifProteinBody =>
+      '¡Empieza la semana con fuerza! Proteína en cada comida.';
 
   @override
   String get notifNewWeekTitle => '✨ ¡Nueva semana!';
 
   @override
-  String get notifNewWeekBody => 'No te saltes rutinas. ¡Pequeños pasos!';
+  String get notifNewWeekBody =>
+      'No te saltes tus rutinas esta semana. ¡Pequeños pasos, grandes cambios!';
 
   @override
   String get notifSleepTitle => '😴 ¡A dormir!';
 
   @override
-  String get notifSleepBody => 'Hormona del crecimiento máxima entre 22h-2h.';
+  String get notifSleepBody =>
+      'La hormona del crecimiento está al máximo entre las 22:00 y las 2:00. ¡Suelta el teléfono!';
 
   @override
-  String get notifPostureTitle => '🧍 ¡Postura!';
+  String get notifPostureTitle => '🧍 ¡Revisa tu postura!';
 
   @override
-  String get notifPostureBody => 'Espalda recta, hombros atrás. ¡2-3 cm!';
+  String get notifPostureBody =>
+      'Espalda recta, hombros atrás. ¡Una buena postura = 2-3 cm!';
 
   @override
-  String get notifVitaminDTitle => '☀️ ¡Vitamina D!';
+  String get notifVitaminDTitle => '☀️ ¡Hora de la vitamina D!';
 
   @override
-  String get notifVitaminDBody => '¡15 min de sol!';
+  String get notifVitaminDBody =>
+      '¡15 min de sol! La vitamina D ayuda a absorber el calcio.';
 
   @override
-  String get notifMidweekTitle => '✨ ¡Mitad de semana!';
+  String get notifMidweekTitle => '✨ ¡Ya vas por la mitad!';
 
   @override
-  String get notifMidweekBody => '¡Sigue adelante!';
+  String get notifMidweekBody =>
+      'Mitad de semana. Crecer pide paciencia, ¡y la constancia gana!';
 
   @override
   String get notifScreenTitle => '📵 ¡Pantallas apagadas!';
 
   @override
-  String get notifScreenBody => 'Sin pantallas 1h antes de dormir.';
+  String get notifScreenBody =>
+      'Sin pantallas 1 h antes de dormir. ¡La luz azul bloquea la melatonina!';
 
   @override
   String get notifJumpTitle => '🦘 ¡A saltar!';
@@ -3274,87 +3284,94 @@ class AppLocalizationsEs extends AppLocalizations {
       'Saltar ayuda a fortalecer los huesos. ¡Prueba 3 x 20 repeticiones!';
 
   @override
-  String get notifCalciumTitle => '🥛 ¡Calcio!';
+  String get notifCalciumTitle => '🥛 ¡Hora del calcio!';
 
   @override
-  String get notifCalciumBody => 'Leche o yogur. ¡Calcio crítico para huesos!';
+  String get notifCalciumBody =>
+      'Un vaso de leche o un yogur. ¡El calcio es clave para tus huesos!';
 
   @override
-  String get notifPostureCheckTitle => '🧍 ¡Postura!';
+  String get notifPostureCheckTitle => '🧍 ¡Revisa tu postura!';
 
   @override
-  String get notifPostureCheckBody => '¡No inclines el cuello!';
+  String get notifPostureCheckBody =>
+      '¡No dobles el cuello hacia el teléfono! Siéntate y camina con la espalda recta.';
 
   @override
-  String get notifWeekendTitle => '✨ Motivación fin de semana';
+  String get notifWeekendTitle => '✨ Motivación de fin de semana';
 
   @override
-  String get notifWeekendBody => '¡No te saltes rutinas!';
+  String get notifWeekendBody =>
+      '¡No te saltes tus rutinas el fin de semana! La disciplina es de cada día.';
 
   @override
   String get notifWeeklyProgressTitle => '📊 Progreso semanal';
 
   @override
-  String get notifWeeklyProgressBody => '¡Revisa tu gráfico!';
+  String get notifWeeklyProgressBody => '¿Qué tal tu semana? ¡Mira tu gráfico!';
 
   @override
   String get notifMeasureTitle => '📏 ¡Medición semanal!';
 
   @override
-  String get notifMeasureBody => '¡Mídete! Mañana es más preciso.';
+  String get notifMeasureBody =>
+      '¡Mídete y registra tu altura! Por la mañana es más preciso.';
 
   @override
   String get notifEarlySleepTitle => '😴 ¡A dormir temprano!';
 
   @override
-  String get notifEarlySleepBody => '¡Mañana es lunes! Al menos 8 horas.';
+  String get notifEarlySleepBody =>
+      '¡Mañana es lunes! Empieza bien la semana: duerme al menos 8 horas.';
 
   @override
   String get notifStreak3Title => '🔥 ¡Racha de 3 días!';
 
   @override
-  String get notifStreak3Body => '¡Gran inicio! ¡Sigue a 7!';
+  String get notifStreak3Body =>
+      '¡Gran inicio! 3 días seguidos. ¡Sigue hasta 7!';
 
   @override
-  String get notifStreak7Title => '🏆 ¡1 semana!';
+  String get notifStreak7Title => '🏆 ¡1 semana de racha!';
 
   @override
-  String get notifStreak7Body => '¡Increíble! 7 días consecutivos!';
+  String get notifStreak7Body => '¡Increíble! ¡7 días seguidos de rutinas!';
 
   @override
-  String get notifStreak14Title => '⭐ ¡2 semanas!';
+  String get notifStreak14Title => '⭐ ¡2 semanas de racha!';
 
   @override
-  String get notifStreak14Body => '¡14 días de disciplina!';
+  String get notifStreak14Body =>
+      '¡14 días de disciplina! Tu cuerpo empieza a cambiar.';
 
   @override
-  String get notifStreak30Title => '👑 ¡1 mes!';
+  String get notifStreak30Title => '👑 ¡1 mes de racha!';
 
   @override
-  String get notifStreak30Body => '¡30 días! ¡Eres campeón!';
+  String get notifStreak30Body => '¡30 días! ¡Nivel campeón!';
 
   @override
-  String get notifStreak60Title => '🌟 ¡60 días!';
+  String get notifStreak60Title => '🌟 ¡60 días de racha!';
 
   @override
-  String get notifStreak60Body => '¡60 días! Logro increíble.';
+  String get notifStreak60Body => '¡60 días! Un logro increíble.';
 
   @override
   String get notifStreak100Title => '💎 ¡100 DÍAS! ¡LEGENDARIO!';
 
   @override
-  String get notifStreak100Body => '¡100 días! ¡Eres leyenda!';
+  String get notifStreak100Body => '¡100 días seguidos! Ya eres leyenda.';
 
   @override
   String get notifStreakRiskTitle => '⚠️ ¡No pierdas tu racha!';
 
   @override
   String notifStreakRiskBody(int streak) {
-    return '¡Tu racha de $streak días está en riesgo!';
+    return '¡Tu racha de $streak días está en riesgo! Completa tus rutinas.';
   }
 
   @override
-  String get paywallStat1 => 'cm — tu potencial bloqueado';
+  String get paywallStat1 => 'cm de potencial bloqueado';
 
   @override
   String get paywallTitle1 => '¿Cuántos cm\npuedes crecer?';
@@ -3375,10 +3392,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get paywallTitle2 => 'Tu plan\nestá listo';
 
   @override
-  String get paywallBullet2a => '8 min cada mañana — para tu columna';
+  String get paywallBullet2a => '8 min cada mañana para tu columna';
 
   @override
-  String get paywallBullet2b => 'Sueño, nutrición, agua — todo controlado';
+  String get paywallBullet2b => 'Sueño, nutrición, agua: todo controlado';
 
   @override
   String get paywallBullet2c => 'Un paso más cada día';
@@ -3390,28 +3407,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get paywallTitle3 => 'Sigue tu\ncrecimiento';
 
   @override
-  String get paywallBullet3a => 'Mediciones mensuales — ve tu crecimiento';
+  String get paywallBullet3a => 'Mediciones mensuales: ve tu crecimiento';
 
   @override
-  String get paywallBullet3b => '2 cm ahora con análisis postural';
+  String get paywallBullet3b => 'Gana 2 cm ahora con el análisis de postura';
 
   @override
-  String get paywallBullet3c => 'Fotos de progreso — verás la diferencia';
+  String get paywallBullet3c => 'Fotos de progreso: verás la diferencia';
 
   @override
-  String get paywallStat4 => 'programa diario — subiendo';
+  String get paywallStat4 => 'programa diario, nivel a nivel';
 
   @override
   String get paywallTitle4 => 'Más fuerte\ncada día';
 
   @override
-  String get paywallBullet4a => 'XP, niveles — hábitos = juego';
+  String get paywallBullet4a => 'XP y niveles: tus hábitos se vuelven un juego';
 
   @override
   String get paywallBullet4b => 'Los que llegaron pasaron por aquí';
 
   @override
-  String get paywallBullet4c => 'Empieza — primera semana gratis';
+  String get paywallBullet4c => 'Empieza, primera semana gratis';
 
   @override
   String get paywallRestore => 'No se encontró compra anterior';
@@ -3430,7 +3447,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get paywallHeightDesc =>
-      'Analizamos tu genética, tu estilo de vida y tu postura, y trazamos la predicción año a año. Nada es fijo: cada paso la actualiza.';
+      'Analizamos tu genética, tu estilo de vida y tu postura, y trazamos la estimación año a año. Nada es fijo: cada paso la actualiza.';
 
   @override
   String get paywallGrowthUnit => 'este año';
@@ -3450,7 +3467,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get paywallPostureDesc =>
-      'Un control rápido de 3 preguntas sobre cabeza, hombros y zona lumbar, con los ejercicios exactos para corregir cada uno.';
+      'Una revisión rápida de 3 preguntas sobre cabeza, hombros y zona lumbar, con los ejercicios exactos para corregir cada parte.';
 
   @override
   String get paywallReportUnit => 'rutinas completadas';
@@ -3493,7 +3510,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Las comparaciones de antes y después se crean solas, y la foto de cada mes queda junta en tu línea de tiempo.';
 
   @override
-  String get paywallReportStat => '82 %';
+  String get paywallReportStat => '82%';
 
   @override
   String get journeyIntroTitle => 'Empecemos en tres pasos';
@@ -3533,154 +3550,154 @@ class AppLocalizationsEs extends AppLocalizations {
   String get journeySoon => 'PRONTO';
 
   @override
-  String get tourHomeStreakTitle => 'Tu Racha';
+  String get tourHomeStreakTitle => 'Tu racha';
 
   @override
   String get tourHomeStreakDesc =>
       'Crece mientras mantengas tu disciplina. Si te saltas un día, se reinicia.';
 
   @override
-  String get tourHomeXpTitle => 'Tu Nivel';
+  String get tourHomeXpTitle => 'Tu nivel';
 
   @override
   String get tourHomeXpDesc =>
       'Sube con la XP que ganas por ser disciplinado. ¡No te descarriles!';
 
   @override
-  String get tourHomeGoalsTitle => 'Objetivos de Hoy';
+  String get tourHomeGoalsTitle => 'Objetivos de hoy';
 
   @override
   String get tourHomeGoalsDesc =>
       'Muestra tus rutinas, tareas y objetivo de agua del día de un vistazo.';
 
   @override
-  String get tourHomeTrackTitle => 'Seguimiento de Agua y Sueño';
+  String get tourHomeTrackTitle => 'Seguimiento de agua y sueño';
 
   @override
   String get tourHomeTrackDesc =>
       'Registra tu agua y sueño diarios aquí mismo, en segundos.';
 
   @override
-  String get tourPlanTabsTitle => 'Tres Pestañas: Hoy, Disciplina, Nutrición';
+  String get tourPlanTabsTitle => 'Tres pestañas: hoy, disciplina, nutrición';
 
   @override
   String get tourPlanTabsDesc =>
       'Tu rutina diaria, tu programa semanal y tu plan de nutrición están todos aquí.';
 
   @override
-  String get tourPlanLevelTitle => 'Tu Nivel de Disciplina';
+  String get tourPlanLevelTitle => 'Tu nivel de disciplina';
 
   @override
   String get tourPlanLevelDesc =>
       'Muestra con qué constancia completas tus rutinas. Sube de nivel para mejores resultados.';
 
   @override
-  String get tourPlanTodayTitle => 'Plan de Hoy';
+  String get tourPlanTodayTitle => 'Plan de hoy';
 
   @override
   String get tourPlanTodayDesc =>
       'Marca aquí tus rutinas diarias para hacer crecer tu racha.';
 
   @override
-  String get tourPlanTodayListTitle => 'Tus Rutinas de Hoy';
+  String get tourPlanTodayListTitle => 'Tus rutinas de hoy';
 
   @override
   String get tourPlanTodayListDesc =>
       'Marca cada una a medida que la haces. Toca una rutina para ver los detalles.';
 
   @override
-  String get tourPlanWeekGoalsTitle => 'Esta Semana';
+  String get tourPlanWeekGoalsTitle => 'Esta semana';
 
   @override
   String get tourPlanWeekGoalsDesc =>
       'Días perfectos, entrenamientos y la medición que pide esta semana, incluida la obligatoria.';
 
   @override
-  String get tourPlanMonthGoalsTitle => 'Este Mes';
+  String get tourPlanMonthGoalsTitle => 'Este mes';
 
   @override
   String get tourPlanMonthGoalsDesc =>
-      'Foto de progreso, chequeo de postura y las mediciones de este mes: las que no debes saltarte.';
+      'Foto de progreso, revisión de postura y las mediciones de este mes: las que no debes saltarte.';
 
   @override
-  String get tourProgressHeightTitle => 'Tu Altura Actual';
+  String get tourProgressHeightTitle => 'Tu altura actual';
 
   @override
   String get tourProgressHeightDesc =>
       'Muestra tu altura actual y tu ganancia total. Añade una nueva medición desde aquí.';
 
   @override
-  String get tourProgressPhotosTitle => 'Fotos de Progreso';
+  String get tourProgressPhotosTitle => 'Fotos de progreso';
 
   @override
   String get tourProgressPhotosDesc =>
       'Sigue tu transformación visualmente con fotos que tomas regularmente.';
 
   @override
-  String get tourProgressPostureTitle => 'Análisis de Postura';
+  String get tourProgressPostureTitle => 'Análisis de postura';
 
   @override
   String get tourProgressPostureDesc =>
       'Analiza tu postura a partir de una foto y descubre en qué trabajar.';
 
   @override
-  String get tourAnalysisScoreTitle => 'Tu Puntuación BeTaller';
+  String get tourAnalysisScoreTitle => 'Tu puntuación BeTaller';
 
   @override
   String get tourAnalysisScoreDesc =>
-      'Tu puntuación general, calculada a partir de tu genética, velocidad, nutrición y sueño.';
+      'Tu puntuación general, calculada a partir de tu genética, ritmo, nutrición y sueño.';
 
   @override
-  String get tourAnalysisPredictionTitle => 'Tu Predicción de Altura';
+  String get tourAnalysisPredictionTitle => 'Tu estimación de altura';
 
   @override
   String get tourAnalysisPredictionDesc =>
-      'Muestra tu altura final prevista y tu trayectoria año a año.';
+      'Muestra tu altura final estimada y tu trayectoria año a año.';
 
   @override
-  String get tourAnalysisPeerTitle => 'Compárate con tus Pares';
+  String get tourAnalysisPeerTitle => 'Compárate con tu edad';
 
   @override
   String get tourAnalysisPeerDesc =>
       'Ve en qué posición estás y compárate con otros de tu edad.';
 
   @override
-  String get tourHomeGoalsRoutinesTitle => 'Tus Rutinas';
+  String get tourHomeGoalsRoutinesTitle => 'Tus rutinas';
 
   @override
   String get tourHomeGoalsRoutinesDesc =>
       'Ve cuántas rutinas de ejercicio te faltan por completar hoy.';
 
   @override
-  String get tourHomeGoalsChallengesTitle => 'Tus Tareas';
+  String get tourHomeGoalsChallengesTitle => 'Tus tareas';
 
   @override
   String get tourHomeGoalsChallengesDesc =>
-      'Sigue el progreso de tus retos activos justo aquí.';
+      'Sigue el progreso de tus desafíos activos justo aquí.';
 
   @override
-  String get tourHomeGoalsWaterTitle => 'Tu Objetivo de Agua';
+  String get tourHomeGoalsWaterTitle => 'Tu objetivo de agua';
 
   @override
   String get tourHomeGoalsWaterDesc =>
       'Ve qué tan cerca estás de tu objetivo diario de agua.';
 
   @override
-  String get tourHomeReminderTitle => 'Tu Próximo Recordatorio';
+  String get tourHomeReminderTitle => 'Tu próximo recordatorio';
 
   @override
   String get tourHomeReminderDesc =>
       'Ve cuándo llega tu próximo recordatorio y edítalo desde aquí.';
 
   @override
-  String get tourHomeChallengesTitle => 'Tus Retos';
+  String get tourHomeChallengesTitle => 'Tus desafíos';
 
   @override
   String get tourHomeChallengesDesc =>
-      'Completa los retos activos para ganar XP extra.';
+      'Completa los desafíos activos para ganar XP extra.';
 
   @override
-  String get tourHomeGrowthTitle => 'Tu Estado de Crecimiento';
+  String get tourHomeGrowthTitle => 'Tu crecimiento';
 
   @override
   String get tourHomeGrowthDesc =>
@@ -3694,7 +3711,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Guías de nutrición, recetas de crecimiento y más te esperan aquí.';
 
   @override
-  String get tourPlanProgramHeaderTitle => 'Tu Programa de 70 Días';
+  String get tourPlanProgramHeaderTitle => 'Tu programa de 70 días';
 
   @override
   String get tourPlanProgramHeaderDesc =>
@@ -3708,49 +3725,49 @@ class AppLocalizationsEs extends AppLocalizations {
       'Ve en cuál de los 10 niveles estás y cuáles siguen bloqueados.';
 
   @override
-  String get tourPlanNutritionHeaderTitle => 'Tu Progreso de Nutrición';
+  String get tourPlanNutritionHeaderTitle => 'Tu progreso de nutrición';
 
   @override
   String get tourPlanNutritionHeaderDesc =>
       'Sigue cuántas de tus rutinas de nutrición diarias has completado.';
 
   @override
-  String get tourPlanNutritionFirstTitle => 'Rutinas de Nutrición';
+  String get tourPlanNutritionFirstTitle => 'Rutinas de nutrición';
 
   @override
   String get tourPlanNutritionFirstDesc =>
       'Marca los hábitos de nutrición que apoyan tu crecimiento.';
 
   @override
-  String get tourProgressChartTitle => 'Curva de Crecimiento';
+  String get tourProgressChartTitle => 'Curva de crecimiento';
 
   @override
   String get tourProgressChartDesc =>
       'Ve tus mediciones anteriores en un gráfico y entiende hacia dónde vas.';
 
   @override
-  String get tourProgressReportTitle => 'Informe Semanal';
+  String get tourProgressReportTitle => 'Informe semanal';
 
   @override
   String get tourProgressReportDesc =>
       'Revisa el informe que resume el progreso de tu semana.';
 
   @override
-  String get tourProgressHistoryTitle => 'Tu Historial de Mediciones';
+  String get tourProgressHistoryTitle => 'Tu historial de mediciones';
 
   @override
   String get tourProgressHistoryDesc =>
       'Ve cada medición de altura que has registrado en una línea de tiempo.';
 
   @override
-  String get tourAnalysisRadarTitle => 'Tu Gráfico de Equilibrio';
+  String get tourAnalysisRadarTitle => 'Tu gráfico de equilibrio';
 
   @override
   String get tourAnalysisRadarDesc =>
-      'Ve tu equilibrio de genética, velocidad de crecimiento, nutrición, sueño y disciplina en un gráfico de radar, y descubre tu punto más débil.';
+      'Ve tu equilibrio de genética, ritmo de crecimiento, nutrición, sueño y disciplina en un gráfico de radar, y descubre tu punto más débil.';
 
   @override
-  String get tourAnalysisDailyNeedsTitle => 'Tus Necesidades Diarias';
+  String get tourAnalysisDailyNeedsTitle => 'Tus necesidades diarias';
 
   @override
   String get tourAnalysisDailyNeedsDesc =>
@@ -3773,7 +3790,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get journeyProgressLabel => 'Inicio';
 
   @override
-  String get journeyTourDoneTitle => '¡Bienvenido a BeTaller!';
+  String get journeyTourDoneTitle => '¡Te damos la bienvenida a BeTaller!';
 
   @override
   String get journeyTourDoneSubtitle =>
@@ -3821,7 +3838,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get paywallFreeTrial => '3 días gratis';
 
   @override
-  String get paywallLoadError => 'No se pudo cargar, inténtalo de nuevo';
+  String get paywallLoadError =>
+      'No se pudieron cargar las opciones, inténtalo de nuevo';
 
   @override
   String get paywallCtaAlt => 'Continuar';
@@ -3858,7 +3876,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Renovación mensual auto · cancela cuando quieras';
 
   @override
-  String get resultCardTitle => 'Tu estatura adulta estimada';
+  String get resultCardTitle => 'Tu altura adulta estimada';
 
   @override
   String resultRange(String min, String max) {
@@ -3867,7 +3885,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String resultPercentile(String percent) {
-    return 'Superas al $percent % de las personas de tu edad';
+    return 'Superas al $percent% de las personas de tu edad';
   }
 
   @override
@@ -3877,7 +3895,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get resultFootnote =>
-      'Estimación basada en la estatura de tus padres y en curvas de crecimiento. No es consejo médico.';
+      'Estimación basada en la altura de tus padres y en curvas de crecimiento. No es consejo médico.';
 
   @override
   String get postureCheckTitle => 'Revisión rápida de postura';
@@ -3936,7 +3954,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get paywallTester => 'Tester';
 
   @override
-  String get introTag1 => 'PREDICCIÓN';
+  String get introTag1 => 'ESTIMACIÓN';
 
   @override
   String get introTag2 => 'CRECIMIENTO';
@@ -3992,7 +4010,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get heightPotentialFading => 'Los datos sobre tu';
 
   @override
-  String get fadingAway => 'potencial de altura..';
+  String get fadingAway => 'potencial de altura';
 
   @override
   String get painHookDesc =>
@@ -4013,17 +4031,17 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get painSleepDesc =>
-      'Dormir bien cada noche puede aumentar la producción de hormona del crecimiento un 70%. BeTaller automatiza el seguimiento del sueño, tú solo duerme.';
+      'Dormir bien cada noche puede aumentar la producción de hormona del crecimiento un 70%. BeTaller lleva el registro del sueño, tú solo duerme.';
 
   @override
-  String get painSleepTag => 'Seguimiento';
+  String get painSleepTag => 'Registro';
 
   @override
   String get painPostureTitle => 'Gana centímetros ahora con la postura';
 
   @override
   String get painPostureDesc =>
-      'Una postura correcta puede añadir al instante entre 1,5 y 3 cm. La rutina diaria de postura de BeTaller lo consolida en pocas semanas.';
+      'Una postura correcta puede añadir al instante entre 1,5 y 3 cm. La rutina diaria de postura de BeTaller lo consolida en pocas semanas.';
 
   @override
   String get painPostureTag => 'Postura';
@@ -4088,28 +4106,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get whatsYourEthnicity => '¿Cuál es tu origen étnico?';
 
   @override
-  String get whiteCaucasian => 'Blanco / Caucásico';
+  String get whiteCaucasian => 'Blanco / caucásico';
 
   @override
-  String get blackAfricanAmerican => 'Negro / Afroamericano';
+  String get blackAfricanAmerican => 'Negro / afroamericano';
 
   @override
-  String get hispanicLatino => 'Hispano / Latino';
+  String get hispanicLatino => 'Hispano / latino';
 
   @override
   String get asian => 'Asiático';
 
   @override
-  String get middleEasternIndigenous => 'Oriente Medio / Indígena';
+  String get middleEasternIndigenous => 'Oriente Medio / indígena';
 
   @override
   String get dontWantToAnswer => 'Prefiero no responder';
 
   @override
-  String get footSizeLabel => 'Talla de pie';
+  String get footSizeLabel => 'Número de calzado';
 
   @override
-  String get selectYourSize => 'Selecciona tu talla';
+  String get selectYourSize => 'Selecciona tu número';
 
   @override
   String get whatsYourDreamHeight => '¿Cuál es tu altura ideal?';
@@ -4169,7 +4187,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'El sueño ideal impulsa la\nhormona del crecimiento';
 
   @override
-  String get chartFact3Pct => '3 cm';
+  String get chartFact3Pct => '3 cm';
 
   @override
   String get chartFact3Desc => 'Se pueden ganar mejorando\nla postura';
@@ -4183,7 +4201,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get didYouKnowFact2 =>
-      'La compresión de la columna te roba 1,5-3 cm de altura';
+      'La compresión de la columna te roba 1,5-3 cm de altura';
 
   @override
   String get didYouKnowFact3 => 'La falta de sueño reduce la HGH un 70%';
@@ -4222,7 +4240,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get month3Title => 'Mes 3';
 
   @override
-  String get month3Desc => 'Ganancia media de +1,5–2,5 cm, desarrollo muscular';
+  String get month3Desc => 'Ganancia media de +1,5–2,5 cm, desarrollo muscular';
 
   @override
   String get month6Label => '6M';
@@ -4256,7 +4274,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get growthCompleteLabel => 'Crecimiento\ncompletado';
 
   @override
-  String get tallerThanPct => 'Más alto que el 76,7% de tu edad';
+  String get tallerThanPct => 'Mides más que el 76,7% a tu edad';
 
   @override
   String get levelNovice => 'Novato';
@@ -4271,7 +4289,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get levelWarrior => 'Guerrero';
 
   @override
-  String get levelGodTier => 'Dios';
+  String get levelGodTier => 'Divino';
 
   @override
   String get levelDesc0 => 'Construye tu base';
@@ -4286,7 +4304,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get levelDesc3 => 'Supera tus límites';
 
   @override
-  String get levelDesc4 => 'Sin dolor no hay ganancia';
+  String get levelDesc4 => 'Sin esfuerzo no hay resultado';
 
   @override
   String get levelDesc5 => 'Mentalidad de campeón';
@@ -4324,7 +4342,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String kcalPer100g(int calories) {
-    return '$calories kcal / 100g';
+    return '$calories kcal / 100 g';
   }
 
   @override
@@ -4334,7 +4352,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get legendShort => 'Bajo';
 
   @override
-  String get legendBelowAvg => 'Bajo promedio';
+  String get legendBelowAvg => 'Bajo la media';
 
   @override
   String get legendAverage => 'Promedio';
@@ -4365,7 +4383,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String readTimeMinutes(int minutes) {
-    return '$minutes min de lectura';
+    return '$minutes min de lectura';
   }
 
   @override
@@ -4386,7 +4404,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String predictionConfidenceHint(String percent) {
-    return 'Cada medición añadida lleva la predicción al $percent %';
+    return 'Cada medición añadida lleva la estimación al $percent%';
   }
 
   @override
@@ -4435,7 +4453,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get paywallSlidePostureCaption =>
-      'Una foto de perfil, una autoevaluación rápida, una rutina clara.';
+      'Una foto de perfil, una revisión rápida, una rutina clara.';
 
   @override
   String paywallTrialHeadline(String days) {
@@ -4497,7 +4515,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Con una estimación vale; la afinamos después.';
 
   @override
-  String get obNotSure => 'No estoy seguro';
+  String get obNotSure => 'No lo sé';
 
   @override
   String get silNow => 'AHORA';
@@ -4506,7 +4524,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get silPotential => 'POTENCIAL';
 
   @override
-  String get chartMeasured => 'Tus medidas';
+  String get chartMeasured => 'Tus mediciones';
 
   @override
   String chartPotential(String height) {
@@ -4541,11 +4559,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get targetSleep => 'Sueño';
 
   @override
-  String get targetMove => 'Entreno';
+  String get targetMove => 'Entrenamiento';
 
   @override
   String targetPerMeal(String g) {
-    return '$g g por comida';
+    return '$g g por comida';
   }
 
   @override
@@ -4574,7 +4592,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String planWeekTitle(int days) {
-    return 'Tu semana: $days días de entreno';
+    return 'Tu semana: $days días de entrenamiento';
   }
 
   @override
@@ -4582,12 +4600,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String planPreviewTraining(int days) {
-    return '$days días de entreno a la semana, pensados para crecer';
+    return '$days días de entrenamiento a la semana, pensados para crecer';
   }
 
   @override
   String planPreviewProtein(int grams) {
-    return '$grams g de proteína al día, repartidos en tus comidas';
+    return '$grams g de proteína al día, repartidos en tus comidas';
   }
 
   @override
@@ -4597,7 +4615,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nTrainTitle(String plan, int minutes) {
-    return 'Hoy: $plan · $minutes min';
+    return 'Hoy: $plan · $minutes min';
   }
 
   @override
@@ -4609,33 +4627,33 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nProteinTitle(int grams) {
-    return 'Tu meta de proteína hoy: $grams g';
+    return 'Tu objetivo de proteína hoy: $grams g';
   }
 
   @override
   String nProteinBody(int grams) {
-    return 'Unos $grams g por comida: huevos, yogur, pollo, lentejas.';
+    return 'Unos $grams g por comida: huevos, yogur, pollo, lentejas.';
   }
 
   @override
   String nWaterTitle(String liters) {
-    return 'Meta de agua: $liters';
+    return 'Objetivo de agua: $liters';
   }
 
   @override
-  String get nWaterBody => 'Un vaso ahora y sigues en la meta de hoy.';
+  String get nWaterBody => 'Un vaso ahora y sigues en el objetivo de hoy.';
 
   @override
   String get nSleepTitle => 'Hora de ir a dormir';
 
   @override
   String nSleepBody(String hours) {
-    return 'Tu meta: $hours horas. Pantallas fuera, luz baja.';
+    return 'Tu objetivo: $hours horas. Pantallas fuera, luz baja.';
   }
 
   @override
   String nMeasureBody(String potential) {
-    return 'Tu potencial: $potential. Mídete por la mañana y mira avanzar tu gráfica.';
+    return 'Tu potencial: $potential. Mídete por la mañana y mira avanzar tu gráfico.';
   }
 
   @override
@@ -4643,7 +4661,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nTrialDay1Body(String plan, int minutes) {
-    return 'Hoy: $plan, $minutes min. Registra tu altura y empieza tu gráfica.';
+    return 'Hoy: $plan, $minutes min. Registra tu altura y empieza tu gráfico.';
   }
 
   @override
@@ -4684,7 +4702,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get anTierStarting => 'Inicio';
 
   @override
-  String get anTierBuilding => 'Construyendo';
+  String get anTierBuilding => 'En progreso';
 
   @override
   String get anTierRising => 'Subiendo';
@@ -4697,12 +4715,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String anTrendUp(int n) {
-    return '+$n vs la semana pasada';
+    return '+$n desde la semana pasada';
   }
 
   @override
   String anTrendDown(int n) {
-    return '-$n vs la semana pasada';
+    return '-$n desde la semana pasada';
   }
 
   @override
@@ -4743,7 +4761,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String anWeight(int n) {
-    return '$n %';
+    return '$n%';
   }
 
   @override
@@ -4774,7 +4792,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get anFMeasuring => 'Medición';
 
   @override
-  String get anFGrowth => 'Velocidad de crecimiento';
+  String get anFGrowth => 'Ritmo de crecimiento';
 
   @override
   String get anFHeadroom => 'Margen de crecimiento';
@@ -4811,7 +4829,7 @@ class AppLocalizationsEs extends AppLocalizations {
       other: '$days noches registradas',
       one: '$days noche registrada',
     );
-    return '$hours h por noche de media, objetivo $target h, $_temp0';
+    return '$hours h por noche de media, objetivo $target h, $_temp0';
   }
 
   @override
@@ -4848,16 +4866,16 @@ class AppLocalizationsEs extends AppLocalizations {
       other: '$days días',
       one: '$days día',
     );
-    return 'Autotest de pared $raw/90, hace $_temp0';
+    return 'Revisión en la pared $raw/100, hace $_temp0';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Autotest de pared $raw/90, hoy';
+    return 'Revisión en la pared $raw/100, hoy';
   }
 
   @override
-  String get anBPostureNone => 'Aún no hay autotest de postura.';
+  String get anBPostureNone => 'Aún no hay revisión de postura.';
 
   @override
   String anBMeasuring(int days) {
@@ -4883,11 +4901,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get anBGrowthNone =>
-      'Necesita dos mediciones separadas al menos 30 días.';
+      'Hacen falta dos mediciones con unos seis meses de diferencia.';
 
   @override
   String get anBGrowthAdult =>
-      'Los cartílagos de crecimiento suelen cerrarse a los 21, así que la velocidad de crecimiento no cuenta para ti.';
+      'Los cartílagos de crecimiento suelen cerrarse a los 21, así que el ritmo de crecimiento no cuenta para ti.';
 
   @override
   String anBHeadroom(String cm) {
@@ -4905,7 +4923,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String anASleep(String target) {
-    return 'Duerme $target h esta noche';
+    return 'Duerme $target h esta noche';
   }
 
   @override
@@ -4923,10 +4941,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get anANutrition => 'Marca los hábitos de nutrición de hoy';
 
   @override
-  String get anAPostureFirst => 'Haz el autotest de postura de 1 minuto';
+  String get anAPostureFirst => 'Haz la revisión de postura de 1 minuto';
 
   @override
-  String get anAPostureRedo => 'Repite tu autotest de postura';
+  String get anAPostureRedo => 'Repite tu revisión de postura';
 
   @override
   String get anAPostureKeep => 'Mantén la rutina diaria de postura';
@@ -4958,7 +4976,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get anPotentialTitle => 'Tu potencial';
 
   @override
-  String get anPotentialLabel => 'Altura adulta prevista';
+  String get anPotentialLabel => 'Altura adulta estimada';
 
   @override
   String anPotentialToGo(String cm) {
@@ -4966,7 +4984,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get anPotentialReached => 'Ya estás en tu altura prevista';
+  String get anPotentialReached => 'Ya estás en tu altura estimada';
 
   @override
   String get anPotentialNote =>
@@ -4994,7 +5012,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String anPctValue(int p) {
-    return 'Más alto que el $p % de la gente de tu edad';
+    return 'Mides más que el $p% de la gente de tu edad';
   }
 
   @override
@@ -5057,7 +5075,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String anTopPct(int p) {
-    return 'TOP $p %';
+    return 'TOP $p%';
   }
 
   @override
@@ -5159,7 +5177,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Tu última foto se ve en transparencia. Alinéate con ella.';
 
   @override
-  String get pgGuideStep1 => 'Ponte a 2 m, móvil a la altura del pecho';
+  String get pgGuideStep1 => 'Ponte a 2 m, teléfono a la altura del pecho';
 
   @override
   String get pgGuideStep2 =>
@@ -5169,7 +5187,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get pgGuideStep3 => 'Mismo sitio, misma luz, ropa ajustada';
 
   @override
-  String get pgGuideDistance => '2 m';
+  String get pgGuideDistance => '2 m';
 
   @override
   String get pgChestHeight => 'altura del pecho';
@@ -5208,7 +5226,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pgHeadMeaning1 =>
-      'Tu cabeza se va hacia delante cuando te relajas. Muy común con mucho móvil, y mejora rápido.';
+      'Tu cabeza se va hacia delante cuando te relajas. Muy común con mucho teléfono, y mejora rápido.';
 
   @override
   String get pgHeadMeaning2 =>
@@ -5266,7 +5284,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String pgVsLastCheck(String delta) {
-    return '$delta vs. la anterior';
+    return '$delta desde la anterior';
   }
 
   @override
@@ -5326,7 +5344,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Es tu primera revisión. Repítela en 7 días y aquí empieza tu evolución.';
 
   @override
-  String get pgPostureIntroTitle => '¿Qué tan recto te pones de pie?';
+  String get pgPostureIntroTitle => '¿Qué tal es tu postura?';
 
   @override
   String get pgPostureIntroBody =>
@@ -5373,7 +5391,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String pgVsLastWeek(String delta) {
-    return '$delta vs. la semana pasada';
+    return '$delta desde la semana pasada';
   }
 
   @override
@@ -5402,16 +5420,16 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pgFocusMeasure =>
-      'Mide tu altura una vez, por la mañana, descalzo, en el mismo sitio. Así ves el cambio real.';
+      'Mide tu altura una vez, por la mañana, sin zapatos, en el mismo sitio. Así ves el cambio real.';
 
   @override
   String pgFocusKeepDay(String day) {
-    return 'Todas las metas cumplidas. Ahora haz que el $day también sea un día completo.';
+    return 'Todos los objetivos cumplidos. Ahora haz que el $day también sea un día completo.';
   }
 
   @override
   String get pgFocusKeep =>
-      'Todas las metas cumplidas y cada día completo. Mismo plan, mismo ritmo.';
+      'Todos los objetivos cumplidos y cada día completo. Mismo plan, mismo ritmo.';
 
   @override
   String get pgHeightThisWeek => 'Altura esta semana';
@@ -5451,7 +5469,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plWorkoutMeta(int moves, int minutes) {
-    return '$moves ejercicios · $minutes min';
+    return '$moves ejercicios · $minutes min';
   }
 
   @override
@@ -5480,27 +5498,27 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plDoseReps(int sets, int reps) {
-    return '$sets x $reps repeticiones';
+    return '$sets x $reps reps';
   }
 
   @override
   String plDoseSeconds(int sets, int seconds) {
-    return '$sets x $seconds s';
+    return '$sets x $seconds s';
   }
 
   @override
   String plDoseSecondsSide(int sets, int seconds) {
-    return '$sets x $seconds s por lado';
+    return '$sets x $seconds s por lado';
   }
 
   @override
   String plDoseMinutes(int minutes) {
-    return '$minutes min';
+    return '$minutes min';
   }
 
   @override
   String plHabitProtein(int grams) {
-    return '$grams g repartidos en tus comidas';
+    return '$grams g repartidos en tus comidas';
   }
 
   @override
@@ -5510,7 +5528,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plHabitSleep(String hours) {
-    return '$hours h esta noche';
+    return '$hours h esta noche';
   }
 
   @override
@@ -5524,7 +5542,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plDeleteRoutineQ(String name) {
-    return '¿Eliminar \"$name\"?';
+    return '¿Eliminar “$name”?';
   }
 
   @override
@@ -5566,7 +5584,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plWorkoutSummary(int moves, int minutes) {
-    return '$moves ejercicios en unos $minutes min. Cada sesión cuenta.';
+    return '$moves ejercicios en unos $minutes min. Cada sesión cuenta.';
   }
 
   @override
@@ -5577,7 +5595,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plRepsBig(int reps) {
-    return '$reps repeticiones';
+    return '$reps reps';
   }
 
   @override
@@ -5637,7 +5655,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get plProgramPitch =>
-      '10 niveles, uno por semana. Cada uno suma segundos a tus aguantes, repeticiones a tus saltos y una serie cuando estés listo.';
+      '10 niveles, uno por semana. Cada uno suma segundos a tus aguantes, repeticiones a tus saltos y una serie cuando toque.';
 
   @override
   String plDayLocked(int day) {
@@ -5657,7 +5675,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plProteinSplit(int meals, int grams) {
-    return '$meals comidas x $grams g';
+    return '$meals comidas x $grams g';
   }
 
   @override
@@ -5674,17 +5692,17 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plCheckProtein(int grams) {
-    return 'Proteína $grams g';
+    return 'Proteína $grams g';
   }
 
   @override
   String plCheckCalcium(String mg) {
-    return 'Calcio $mg mg';
+    return 'Calcio $mg mg';
   }
 
   @override
   String plCheckVitaminD(String iu) {
-    return 'Vitamina D $iu UI';
+    return 'Vitamina D $iu UI';
   }
 
   @override
@@ -5699,7 +5717,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get plVitaminDNote =>
-      '15 min de sol de mediodía en brazos y cara, o un suplemento que apruebe tu médico';
+      '15 min de sol de mediodía en brazos y cara, o un suplemento que apruebe tu médico';
 
   @override
   String plWaterLogged(String liters) {
@@ -5718,12 +5736,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plMealSum(int protein, String calcium, String kcal) {
-    return '$protein g proteína · $calcium mg calcio · $kcal kcal';
+    return '$protein g proteína · $calcium mg calcio · $kcal kcal';
   }
 
   @override
   String plMealGoal(int grams) {
-    return 'objetivo $grams g';
+    return 'objetivo $grams g';
   }
 
   @override
@@ -5737,7 +5755,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String plFillEnergy(String planKcal, String kcal) {
-    return 'Estas comidas dan unas $planKcal de tus $kcal kcal. Completa con fruta, verdura, pan o arroz.';
+    return 'Estas comidas dan unas $planKcal de tus $kcal kcal. Completa con fruta, verdura, pan o arroz.';
   }
 
   @override
@@ -5908,7 +5926,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pwSlideTodayCaption =>
-      'Entrenos cortos cada día, guiados en vídeo.';
+      'Entrenamientos cortos cada día, guiados en video.';
 
   @override
   String get pwSlideProgramTitle => '70 días, 10 niveles';
@@ -5922,14 +5940,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pwSlideNutritionCaption =>
-      'Tus metas diarias de proteína, calcio y vitamina D.';
+      'Tus objetivos diarios de proteína, calcio y vitamina D.';
 
   @override
   String get pwSlideChartTitle => 'Mira cómo sube tu curva';
 
   @override
   String get pwSlideChartCaption =>
-      'Cada medida se suma al camino hacia tu potencial.';
+      'Cada medición se suma al camino hacia tu potencial.';
 
   @override
   String get pwSlideScoreTitle => 'Una puntuación para tus hábitos';
@@ -5942,7 +5960,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pwSlidePostureCaption =>
-      'Un chequeo rápido de postura y los ejercicios para corregirla.';
+      'Una revisión rápida de postura y los ejercicios para corregirla.';
 
   @override
   String get pwExample => 'Ejemplo';
@@ -5983,7 +6001,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get tv3ProgramTitle => '70 días de Disciplina';
+  String get tv3ProgramTitle => '70 días de disciplina';
 
   @override
   String get tv3ProgramDesc =>
@@ -6014,7 +6032,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get tv3Next => 'Siguiente';
 
   @override
-  String get tv3ShowMe => 'Muéstramelo';
+  String get tv3ShowMe => 'Muéstrame';
 
   @override
   String get tv3Done => 'Vamos';
@@ -6085,7 +6103,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get obTriedCardTitle => 'Lo que marcas cada día';
 
   @override
-  String get obTriedItem1 => 'Un entreno corto, elegido para tu semana';
+  String get obTriedItem1 => 'Un entrenamiento corto, elegido para tu semana';
 
   @override
   String get obTriedItem2 => 'Tu objetivo de proteína';
@@ -6165,7 +6183,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get obFixTime => 'Sesiones cortas, la mayoría de unos 15 minutos';
 
   @override
-  String get obFixExercises => 'Ejercicios guiados con vídeo, paso a paso';
+  String get obFixExercises => 'Ejercicios guiados con video, paso a paso';
 
   @override
   String get obFixMotivation => 'Rachas y niveles que te mantienen en marcha';
@@ -6184,11 +6202,11 @@ class AppLocalizationsEs extends AppLocalizations {
       'Con las horas que nos diste. Puedes cambiarlas cuando quieras.';
 
   @override
-  String get obNotifWorkout => 'Entreno';
+  String get obNotifWorkout => 'Entrenamiento';
 
   @override
   String obNotifWorkoutDetail(String time) {
-    return '30 min antes de tu entreno de las $time';
+    return '30 min antes de tu entrenamiento de las $time';
   }
 
   @override
@@ -6267,7 +6285,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ftOutReportBody =>
-      'Recibe tu resumen completo cada semana con Pro: cada día puntuado, tus metas y una cosa que mejorar.';
+      'Recibe tu informe completo cada semana con Pro: cada día puntuado, tus objetivos y una cosa que mejorar.';
 
   @override
   String get ftOutScoreTitle => 'Ya viste el desglose gratis de tu puntuación';
@@ -6351,7 +6369,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ftReportLockedBody =>
-      'Cada día puntuado según tu plan, tus metas, tu altura y un foco para la próxima semana.';
+      'Cada día puntuado según tu plan, tus objetivos, tu altura y un foco para la próxima semana.';
 
   @override
   String get ftPhotosLockedTitle => 'Compara estas dos';
@@ -6383,7 +6401,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get obTriedSleepSub => 'Un recordatorio antes de dormir';
 
   @override
-  String get obTriedFeatVideo => 'Ejercicios con vídeo';
+  String get obTriedFeatVideo => 'Ejercicios con video';
 
   @override
   String get obTriedFeatReminders => 'Recordatorios a tus horas';
@@ -6470,7 +6488,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get notifPostureBodyIn =>
-      'Espalda recta, hombros atrás. ¡Cerca de 1 pulgada!';
+      'Espalda recta, hombros atrás. ¡Una buena postura = casi 1 pulgada!';
 
   @override
   String get painPostureDescIn =>
@@ -6486,7 +6504,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get routineProteinDescLb =>
-      'Huevos, pollo, pescado, lácteos. Al menos 0,7 g de proteína por lb de peso corporal al día.';
+      'Huevos, pollo, pescado, lácteos. Al menos 0,7 g de proteína por lb de peso corporal al día.';
 
   @override
   String pwPersonalTitle(String height) {
@@ -6512,23 +6530,23 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get obParentUnknownHint =>
-      'Usaremos la estatura adulta media en su lugar. Es menos preciso, y puedes añadirla en tu perfil cuando quieras.';
+      'Usaremos la altura adulta media en su lugar. Es menos preciso, y puedes añadirla en tu perfil cuando quieras.';
 
   @override
   String get obEthnicityWhy =>
-      'Solo se usa para estimar la estatura del padre o madre que no sabes.';
+      'Solo se usa para estimar la altura del padre o madre que no sabes.';
 
   @override
   String get resultNoParentNote =>
-      'Estimado sin la estatura de uno de tus padres, así que es menos preciso. Añádela en tu perfil cuando quieras.';
+      'Estimado sin la altura de uno de tus padres, así que es menos preciso. Añádela en tu perfil cuando quieras.';
 
   @override
   String get resultNoParentsNote =>
-      'Estimado sin la estatura de tus padres, así que es menos preciso. Añádelas en tu perfil cuando quieras.';
+      'Estimado sin la altura de tus padres, así que es menos preciso. Añádelas en tu perfil cuando quieras.';
 
   @override
   String get resultFootnoteEstimated =>
-      'Estimación basada en curvas de crecimiento y estaturas adultas medias. No es consejo médico.';
+      'Estimación basada en curvas de crecimiento y alturas adultas medias. No es consejo médico.';
 
   @override
   String get obBudgetChip => 'PRECIO JUSTO';
@@ -6621,15 +6639,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get nWb3Body =>
-      'Esa es la parte de tu predicción que depende de tus hábitos.';
+      'Esa es la parte de tu estimación que depende de tus hábitos.';
 
   @override
   String nWb5Title(String name) {
-    return '$name, tu gráfica se quedó plana';
+    return '$name, tu gráfico se quedó plano';
   }
 
   @override
-  String get nWb5TitleNoName => 'Tu gráfica se quedó plana';
+  String get nWb5TitleNoName => 'Tu gráfico se quedó plano';
 
   @override
   String get nWb5Body => '5 días sin medirte. ¿Cómo vas ahora?';
@@ -6641,7 +6659,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get nWb7Body => 'Tus amigos no dejaron de crecer esta semana. ¿Y tú?';
 
   @override
-  String get nWb10Title => 'Puede que tu predicción haya cambiado';
+  String get nWb10Title => 'Puede que tu estimación haya cambiado';
 
   @override
   String get nWb10Body => 'Mídete una vez y mira el nuevo número.';
@@ -6687,16 +6705,16 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nProteinHookTitle(int grams) {
-    return '$grams g de proteína hoy. ¿Ya empezaste?';
+    return '$grams g de proteína hoy. ¿Ya empezaste?';
   }
 
   @override
   String nSleepHookTitle(String name) {
-    return 'Suelta el móvil, $name';
+    return 'Suelta el teléfono, $name';
   }
 
   @override
-  String get nSleepHookTitleNoName => 'Suelta el móvil';
+  String get nSleepHookTitleNoName => 'Suelta el teléfono';
 
   @override
   String get nMeasureHookTitle => '¿Creciste esta semana?';
@@ -6725,7 +6743,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String hkHabits(String gain) {
-    return '$gain de tu predicción depende de tus hábitos';
+    return '$gain de tu estimación depende de tus hábitos';
   }
 
   @override
@@ -6735,10 +6753,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get hkPredictionUpdated =>
-      'Tu predicción se acaba de actualizar. Toca para verla.';
+      'Tu estimación se acaba de actualizar. Toca para verla.';
 
   @override
-  String get hkMeasureDue => 'Tu gráfica espera el dato de esta semana';
+  String get hkMeasureDue => 'Tu gráfico espera el dato de esta semana';
 
   @override
   String get hkLeaveTitle => 'Tu plan está listo. ¿Te vas sin abrirlo?';
@@ -6822,7 +6840,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get obFootSub =>
-      'Los pies crecen antes que el resto del cuerpo, así que tu talla da una pista de dónde estás.';
+      'Los pies crecen antes que el resto del cuerpo, así que tu número de calzado da una pista de dónde estás.';
 
   @override
   String obFootLength(String length) {
@@ -6923,7 +6941,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String obDayProtein(int grams) {
-    return '$grams g de proteína';
+    return '$grams g de proteína';
   }
 
   @override
@@ -6939,7 +6957,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get obParentsSub =>
-      'La mayor parte de tu estatura viene de tus padres. Estos dos números son la base del cálculo.';
+      'La mayor parte de tu altura viene de tus padres. Estos dos números son la base del cálculo.';
 
   @override
   String get obSleepSub =>
@@ -6947,12 +6965,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String obDreamDelta(String delta) {
-    return '$delta más que tu estatura de hoy';
+    return '$delta más que tu altura de hoy';
   }
 
   @override
   String get obEthnicitySubAll =>
-      'La estatura adulta media cambia unos centímetros según el origen.';
+      'La altura adulta media cambia unos centímetros según el origen.';
 
   @override
   String obEthReplyHigh(String avg) {
@@ -6971,7 +6989,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get obEthReplyNoAnswer =>
-      'No pasa nada. Calculamos con tus padres y tus propias medidas.';
+      'No pasa nada. Calculamos con tus padres y tus propias mediciones.';
 
   @override
   String obEthAbove(String avg, String you) {
@@ -7031,7 +7049,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get obReplyGoal120 =>
-      'En 120 días los hábitos ya están en su sitio. Seguiremos tus medidas juntos todo el camino.';
+      'En 120 días los hábitos ya están en su sitio. Seguiremos juntos tus mediciones todo el camino.';
 
   @override
   String get obReplyGoal180 =>
@@ -7160,7 +7178,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return '$protein g de proteína y $calcium mg de calcio. No te saltes esta comida por nada.';
+    return '$protein g de proteína y $calcium mg de calcio. No te saltes esta comida por nada.';
   }
 
   @override
@@ -7168,12 +7186,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String nPmWaterBody(String name, String liters) {
-    return '$name, acuérdate de beber agua durante el día. Tu meta diaria es $liters.';
+    return '$name, acuérdate de beber agua durante el día. Tu objetivo diario es $liters.';
   }
 
   @override
   String nPmWaterBodyNoName(String liters) {
-    return 'Acuérdate de beber agua durante el día. Tu meta diaria es $liters.';
+    return 'Acuérdate de beber agua durante el día. Tu objetivo diario es $liters.';
   }
 
   @override

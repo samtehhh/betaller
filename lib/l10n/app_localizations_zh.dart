@@ -669,7 +669,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notificationsOff => '提醒已关闭';
 
   @override
-  String get premium => '升级高级版';
+  String get premium => '升级到 Pro';
 
   @override
   String get premiumSubtitle => '解锁全部功能';
@@ -712,7 +712,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get reset => '重置';
 
   @override
-  String get premiumSoon => '高级版即将推出！';
+  String get premiumSoon => 'Pro 即将推出！';
 
   @override
   String get brandingSubtitle => '发现你的长高潜力';
@@ -990,7 +990,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get routineProtein => '蛋白质摄入';
 
   @override
-  String get routineProteinDesc => '鸡蛋、鸡肉、鱼、奶制品。每天至少 1.5g/kg 蛋白质。';
+  String get routineProteinDesc => '鸡蛋、鸡肉、鱼、奶制品。每天每公斤体重至少 1.5 克蛋白质。';
 
   @override
   String get routineCalcium => '钙和维生素 D';
@@ -1293,7 +1293,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get bmiObese => '肥胖';
 
   @override
-  String get velocityExcellent => '非常好';
+  String get velocityExcellent => '非常快';
 
   @override
   String get velocityNormal => '正常';
@@ -1375,7 +1375,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String personalizedProtein(String amount) {
-    return '鸡蛋、鸡肉、鱼、奶制品。每天至少吃 ${amount}g 蛋白质。';
+    return '鸡蛋、鸡肉、鱼、奶制品。每天至少吃 $amount 克蛋白质。';
   }
 
   @override
@@ -1537,7 +1537,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return '今日计划 · $day';
+    return '今日计划：$day';
   }
 
   @override
@@ -1668,7 +1668,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get shareComingSoon => '分享功能即将推出！';
 
   @override
-  String get premiumTest => '高级版（测试）';
+  String get premiumTest => 'Pro（测试）';
 
   @override
   String get premiumActive => '已开通';
@@ -1713,7 +1713,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get bestValue => '最划算';
 
   @override
-  String get premiumLabel => '高级版';
+  String get premiumLabel => 'Pro';
 
   @override
   String lvl(String level) {
@@ -1867,7 +1867,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get premiumBadge => '高级版';
+  String get premiumBadge => 'Pro';
 
   @override
   String get manageRoutines => '管理任务';
@@ -2753,7 +2753,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return '今天至少摄入 ${grams}g 蛋白质（根据你的体重计算）。';
+    return '今天至少摄入 $grams 克蛋白质（根据你的体重计算）。';
   }
 
   @override
@@ -3764,7 +3764,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get heightPotentialFading => '关于你的';
 
   @override
-  String get fadingAway => '身高潜力..';
+  String get fadingAway => '身高潜力的真相';
 
   @override
   String get painHookDesc => '没有正确的习惯，每过一天，都可能永久错失一些厘米。但现在还来得及扭转。';
@@ -3979,7 +3979,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get month3Title => '第 3 个月';
 
   @override
-  String get month3Desc => '平均增长 +1.5–2.5 cm，肌肉得到发展';
+  String get month3Desc => '平均增长 +1.5-2.5 cm，肌肉得到发展';
 
   @override
   String get month6Label => '6月';
@@ -4075,11 +4075,11 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get tapLabel => '点击';
+  String get tapLabel => '点一下';
 
   @override
   String kcalPer100g(int calories) {
-    return '$calories kcal / 100g';
+    return '$calories kcal / 100 克';
   }
 
   @override
@@ -4254,7 +4254,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String chartPotential(String height) {
-    return '潜力 $height';
+    return '预测 $height';
   }
 
   @override
@@ -4288,7 +4288,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String targetPerMeal(String g) {
-    return '每餐 $g g';
+    return '每餐 $g 克';
   }
 
   @override
@@ -4330,12 +4330,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String planPreviewProtein(int grams) {
-    return '每天 $grams g 蛋白质，分配到各餐';
+    return '每天 $grams 克蛋白质，分配到各餐';
   }
 
   @override
   String planPreviewSleep(String hours) {
-    return '$hours 小时睡眠，附带睡前提醒';
+    return '$hours 小时睡眠，附带睡觉提醒';
   }
 
   @override
@@ -4351,12 +4351,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String nProteinTitle(int grams) {
-    return '今日蛋白质目标：$grams g';
+    return '今日蛋白质目标：$grams 克';
   }
 
   @override
   String nProteinBody(int grams) {
-    return '每餐约 $grams g：鸡蛋、酸奶、鸡肉、扁豆。';
+    return '每餐约 $grams 克：鸡蛋、酸奶、鸡肉、扁豆。';
   }
 
   @override
@@ -4581,12 +4581,12 @@ class AppLocalizationsZh extends AppLocalizations {
       locale: localeName,
       other: '$days 天前',
     );
-    return '靠墙自检 $raw/90，$_temp0';
+    return '靠墙自检 $raw/100，$_temp0';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return '靠墙自检 $raw/90，今天';
+    return '靠墙自检 $raw/100，今天';
   }
 
   @override
@@ -4614,7 +4614,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => '需要两次间隔至少 30 天的测量。';
+  String get anBGrowthNone => '需要两次间隔约六个月的测量。';
 
   @override
   String get anBGrowthAdult => '生长板通常在 21 岁前闭合，所以成长速度不计入你的分数。';
@@ -5131,16 +5131,16 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String pgPotentialAt(String height) {
-    return '潜力 $height';
+    return '预测 $height';
   }
 
   @override
   String pgToPotential(String cm) {
-    return '距预测潜力还差 $cm。';
+    return '离预测身高还差 $cm。';
   }
 
   @override
-  String get pgPotentialReached => '你已达到预测潜力。改善体态仍能让你展现出更多身高。';
+  String get pgPotentialReached => '你已达到预测身高。改善体态仍能让你显得更高。';
 
   @override
   String get pgHabitsToday => '今日记录';
@@ -5195,7 +5195,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String plHabitProtein(int grams) {
-    return '$grams g，分配到各餐';
+    return '$grams 克，分配到各餐';
   }
 
   @override
@@ -5350,7 +5350,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String plProteinSplit(int meals, int grams) {
-    return '$meals 餐 x $grams g';
+    return '$meals 餐 x $grams 克';
   }
 
   @override
@@ -5367,7 +5367,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String plCheckProtein(int grams) {
-    return '蛋白质 $grams g';
+    return '蛋白质 $grams 克';
   }
 
   @override
@@ -5409,12 +5409,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String plMealSum(int protein, String calcium, String kcal) {
-    return '$protein g 蛋白质 · $calcium mg 钙 · $kcal kcal';
+    return '$protein 克蛋白质 · $calcium mg 钙 · $kcal kcal';
   }
 
   @override
   String plMealGoal(int grams) {
-    return '目标 $grams g';
+    return '目标 $grams 克';
   }
 
   @override
@@ -5506,7 +5506,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get plFoodChicken => '鸡胸肉';
 
   @override
-  String get plFoodBulgur => '碎干小麦';
+  String get plFoodBulgur => '布格麦';
 
   @override
   String get plFoodAyran => '咸酸奶饮（Ayran）';
@@ -5632,12 +5632,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String pwYouLine(String now, String potential) {
-    return '你：$now → 潜力 $potential';
+    return '你：$now → 预测 $potential';
   }
 
   @override
   String pwExampleLine(String now, String potential) {
-    return '示例：$now → 潜力 $potential';
+    return '示例：$now → 预测 $potential';
   }
 
   @override
@@ -5842,7 +5842,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get obFixMotivation => '连续打卡和等级，让你坚持下去';
 
   @override
-  String get obFixBedtime => '睡眠目标和睡前提醒';
+  String get obFixBedtime => '睡眠目标和睡觉提醒';
 
   @override
   String get obFixMeals => '蛋白质目标和饮食计划';
@@ -5972,7 +5972,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get ftWhyPhotos => '照片对比是 Pro 功能';
 
   @override
-  String get ftWhyReport => '每周报告是 Pro 功能';
+  String get ftWhyReport => '周报是 Pro 功能';
 
   @override
   String get ftWhyScore => '分数详情是 Pro 功能';
@@ -6094,7 +6094,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get unitOptFtIn => '英尺和英寸';
 
   @override
-  String get unitOptKg => '千克';
+  String get unitOptKg => '公斤';
 
   @override
   String get unitOptLb => '磅';
@@ -6134,7 +6134,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sciPostureCheckIn => '正确的体态能立即让你看起来高约 1 in，还能防止脊柱受压';
 
   @override
-  String get routineProteinDescLb => '鸡蛋、鸡肉、鱼、奶制品。每天每 lb 体重至少摄入 0.7 g 蛋白质。';
+  String get routineProteinDescLb => '鸡蛋、鸡肉、鱼、奶制品。每天每磅体重至少 0.7 克蛋白质。';
 
   @override
   String pwPersonalTitle(String height) {
@@ -6339,11 +6339,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String nStreakHookTitle(int streak) {
-    return '你的 $streak 天连胜今晚要断了';
+    return '你连续 $streak 天的打卡今晚要断了';
   }
 
   @override
-  String get nStreakHookBody => '做一个训练就能保住。';
+  String get nStreakHookBody => '完成一个任务就能保住。';
 
   @override
   String get nPostureHookTitle => '现在检查一下你的背';
@@ -6363,14 +6363,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String hkStreakDay(int day) {
-    return '第 $day 天。你的连胜更难断了。';
+    return '第 $day 天。你的连续打卡更难断了。';
   }
 
   @override
-  String get hkPredictionUpdated => '你的预测刚刚更新。点按查看。';
+  String get hkPredictionUpdated => '你的预测刚刚更新。点一下查看。';
 
   @override
-  String get hkMeasureDue => '你的图表在等这周的数据';
+  String get hkMeasureDue => '你的曲线在等这周的数据';
 
   @override
   String get hkLeaveTitle => '你的计划已准备好。不打开就走吗？';
@@ -6415,10 +6415,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get rsLevelLine => '组数、进步和变强';
 
   @override
-  String get pwBuyWeekly => '开始周度方案';
+  String get pwBuyWeekly => '开始每周方案';
 
   @override
-  String get pwBuyMonthly => '开始月度方案';
+  String get pwBuyMonthly => '开始每月方案';
 
   @override
   String get pwBuyLifetime => '购买终身权限';
@@ -6530,7 +6530,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String obDayProtein(int grams) {
-    return '$grams g 蛋白质';
+    return '$grams 克蛋白质';
   }
 
   @override
@@ -6552,7 +6552,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String obDreamDelta(String delta) {
-    return '比现在的身高高$delta';
+    return '比现在高 $delta';
   }
 
   @override
@@ -6560,17 +6560,17 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String obEthReplyHigh(String avg) {
-    return '这一族裔的成年人平均身高为$avg，高于世界平均。你的潜力非常高！';
+    return '这一族裔的成年人平均身高为 $avg，高于世界平均。你的潜力非常高！';
   }
 
   @override
   String obEthReplyMid(String avg) {
-    return '这一族裔的成年人平均身高约为$avg。你的潜力很高，好习惯能让你超过平均。';
+    return '这一族裔的成年人平均身高约为 $avg。你的潜力很高，好习惯能让你超过平均。';
   }
 
   @override
   String obEthReplyRising(String avg) {
-    return '这一族裔的成年人平均身高约为$avg，而且近几代上升得很快。你的潜力可能比你想的更高。';
+    return '这一族裔的成年人平均身高约为 $avg，而且近几代上升得很快。你的潜力可能比你想的更高。';
   }
 
   @override
@@ -6609,7 +6609,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get obReplyWeCalc => '别担心，这个我们本来就会帮你算。';
 
   @override
-  String get obGoalDaysTitle => '你真心希望在多久之内长高？';
+  String get obGoalDaysTitle => '你希望在多久之内长高？';
 
   @override
   String get obGoalDaysSub => '给你的目标定个期限吧。';
@@ -6741,7 +6741,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return '$protein g 蛋白质和 $calcium mg 钙。这一餐千万别跳过。';
+    return '$protein 克蛋白质和 $calcium mg 钙。这一餐千万别跳过。';
   }
 
   @override
@@ -6882,7 +6882,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get paGoal => '计划时长';
 
   @override
-  String get paBedtime => '就寝时间';
+  String get paBedtime => '睡觉时间';
 
   @override
   String get paWorkoutTime => '训练时间';
@@ -7567,7 +7567,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get notificationsOff => '提醒已關閉';
 
   @override
-  String get premium => '升級 Premium';
+  String get premium => '升級到 Pro';
 
   @override
   String get premiumSubtitle => '解鎖所有功能';
@@ -7610,7 +7610,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get reset => '重設';
 
   @override
-  String get premiumSoon => 'Premium 即將推出！';
+  String get premiumSoon => 'Pro 即將推出！';
 
   @override
   String get brandingSubtitle => '發現你的長高潛力';
@@ -7840,7 +7840,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get tipVitaminD => '每天曬太陽 15 分鐘能增加維生素 D 合成，而維生素 D 是吸收鈣質的關鍵。';
 
   @override
-  String get tipBarHanging => '懸掛單槓可以伸展肩部和背部。每天試試 3x30 秒。';
+  String get tipBarHanging => '懸吊單槓可以伸展肩部和背部。每天試試 3x30 秒。';
 
   @override
   String get tipSwimming => '游泳是全身運動的首選，也有助於支持長高。';
@@ -7858,7 +7858,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get routineBarHanging => '單槓懸吊';
 
   @override
-  String get routineBarHangingDesc => '懸掛在單槓上，伸展肩部和背部。3 組 x 30 秒。';
+  String get routineBarHangingDesc => '懸吊在單槓上，伸展肩部和背部。3 組 x 30 秒。';
 
   @override
   String get routineCobraStretch => '眼鏡蛇式伸展';
@@ -7888,7 +7888,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get routineProtein => '攝取蛋白質';
 
   @override
-  String get routineProteinDesc => '蛋、雞肉、魚、乳製品。每天至少 1.5g/kg 蛋白質。';
+  String get routineProteinDesc => '蛋、雞肉、魚、乳製品。每天每公斤體重至少 1.5 克蛋白質。';
 
   @override
   String get routineCalcium => '鈣與維生素 D';
@@ -8191,7 +8191,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get bmiObese => '肥胖';
 
   @override
-  String get velocityExcellent => '非常好';
+  String get velocityExcellent => '非常快';
 
   @override
   String get velocityNormal => '正常';
@@ -8200,7 +8200,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get velocitySlow => '偏慢';
 
   @override
-  String get velocityVeryLow => '很低';
+  String get velocityVeryLow => '很慢';
 
   @override
   String durationMinutes(String min) {
@@ -8273,7 +8273,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String personalizedProtein(String amount) {
-    return '蛋、雞肉、魚、乳製品。每天至少吃 ${amount}g 蛋白質。';
+    return '蛋、雞肉、魚、乳製品。每天至少吃 $amount 克蛋白質。';
   }
 
   @override
@@ -8566,7 +8566,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get shareComingSoon => '分享功能即將推出！';
 
   @override
-  String get premiumTest => 'Premium（測試）';
+  String get premiumTest => 'Pro（測試）';
 
   @override
   String get premiumActive => '已啟用';
@@ -8611,7 +8611,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get bestValue => '最划算';
 
   @override
-  String get premiumLabel => 'Premium';
+  String get premiumLabel => 'Pro';
 
   @override
   String lvl(String level) {
@@ -8765,7 +8765,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get premiumBadge => 'Premium';
+  String get premiumBadge => 'Pro';
 
   @override
   String get manageRoutines => '管理任務';
@@ -8887,7 +8887,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get approachingLimit => '快到上限';
 
   @override
-  String get overLimit => '超過上限，會影響 HGH';
+  String get overLimit => '超過上限，會影響生長激素';
 
   @override
   String get resetToday => '重設今天';
@@ -8908,7 +8908,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get stressStressedLabel => '有壓力';
 
   @override
-  String get stressVeryStressedLabel => '壓力很大，皮質醇會阻礙 HGH';
+  String get stressVeryStressedLabel => '壓力很大，皮質醇會阻礙生長激素';
 
   @override
   String get stressTapToLog => '點一下記錄今天的感受';
@@ -8948,13 +8948,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get wellnessInfoBody =>
-      '咖啡因會干擾深層睡眠，而大部分生長激素（HGH）都在深層睡眠時分泌。長期壓力會讓皮質醇升高，直接抑制 HGH。寫日記能幫你持續維持有助成長的習慣。';
+      '咖啡因會干擾深層睡眠，而大部分生長激素（HGH）都在深層睡眠時分泌。長期壓力會讓皮質醇升高，直接抑制生長激素。寫日記能幫你持續維持有助成長的習慣。';
 
   @override
   String get wellnessInfoGotIt => '了解';
 
   @override
-  String get insightCaffeineHigh => '你這週咖啡因攝取偏高。試著減量，睡得更好、HGH 也更多。';
+  String get insightCaffeineHigh => '你這週咖啡因攝取偏高。試著減量，睡得更好、生長激素也更多。';
 
   @override
   String get insightStressHigh => '這週壓力偏高。試試呼吸練習：皮質醇會阻礙成長。';
@@ -9267,7 +9267,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get animHintIgf1 => '優化 IGF-1';
 
   @override
-  String get animHintHghAmino => 'HGH 胺基酸前驅物';
+  String get animHintHghAmino => '生長激素胺基酸前驅物';
 
   @override
   String get animHintCalciumAbsorption => '鈣質吸收';
@@ -9294,7 +9294,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get animHintHghSurge => '高強度訓練';
 
   @override
-  String get animHintPeakHgh => 'HGH 分泌高峰時段';
+  String get animHintPeakHgh => '生長激素分泌高峰時段';
 
   @override
   String get animHintMelatonin => '優化褪黑激素';
@@ -9403,7 +9403,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get sciMorningStretch => '晨間伸展可緩解一夜的僵硬，讓肌肉活動起來';
 
   @override
-  String get sciBarHanging => '懸掛可伸展肩部和背部並鍛鍊握力。身高變化只是暫時的';
+  String get sciBarHanging => '懸吊可伸展肩部和背部並鍛鍊握力。身高變化只是暫時的';
 
   @override
   String get sciCobraStretch => '眼鏡蛇式能打開胸部，緩解久坐帶來的僵硬';
@@ -9653,7 +9653,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return '今天至少攝取 ${grams}g 蛋白質，依你的體重計算。';
+    return '今天至少攝取 $grams 克蛋白質，依你的體重計算。';
   }
 
   @override
@@ -10664,7 +10664,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get heightPotentialFading => '關於你的';
 
   @override
-  String get fadingAway => '長高潛力的真相..';
+  String get fadingAway => '長高潛力的真相';
 
   @override
   String get painHookDesc => '沒有正確的習慣，每過一天都可能永久失去幾公分。但現在還來得及扭轉。';
@@ -10757,7 +10757,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get whiteCaucasian => '白人';
 
   @override
-  String get blackAfricanAmerican => '黑人 / 非裔美國人';
+  String get blackAfricanAmerican => '黑人 / 非裔';
 
   @override
   String get hispanicLatino => '西班牙裔 / 拉丁裔';
@@ -10847,7 +10847,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get didYouKnowFact2 => '脊椎受壓會偷走 1.5-3 cm 身高';
 
   @override
-  String get didYouKnowFact3 => '睡眠不足會讓 HGH 減少 70%';
+  String get didYouKnowFact3 => '睡眠不足會讓生長激素減少 70%';
 
   @override
   String get transformJourneyBegins => '你的蛻變\n旅程開始了';
@@ -10880,7 +10880,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get month3Title => '第 3 個月';
 
   @override
-  String get month3Desc => '平均增加 +1.5–2.5 cm，肌肉發展';
+  String get month3Desc => '平均增加 +1.5-2.5 cm，肌肉發展';
 
   @override
   String get month6Label => '6月';
@@ -10977,11 +10977,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get tapLabel => '點擊';
+  String get tapLabel => '點一下';
 
   @override
   String kcalPer100g(int calories) {
-    return '$calories kcal / 100g';
+    return '$calories kcal / 100 克';
   }
 
   @override
@@ -11156,7 +11156,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String chartPotential(String height) {
-    return '潛力 $height';
+    return '預測 $height';
   }
 
   @override
@@ -11190,7 +11190,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String targetPerMeal(String g) {
-    return '每餐 $g g';
+    return '每餐 $g 克';
   }
 
   @override
@@ -11232,12 +11232,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String planPreviewProtein(int grams) {
-    return '每天 $grams g 蛋白質，分配到各餐';
+    return '每天 $grams 克蛋白質，分配到各餐';
   }
 
   @override
   String planPreviewSleep(String hours) {
-    return '睡 $hours 小時，搭配就寢提醒';
+    return '睡 $hours 小時，搭配睡覺提醒';
   }
 
   @override
@@ -11253,12 +11253,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String nProteinTitle(int grams) {
-    return '今日蛋白質目標：$grams g';
+    return '今日蛋白質目標：$grams 克';
   }
 
   @override
   String nProteinBody(int grams) {
-    return '每餐約 $grams g：蛋、優格、雞肉、扁豆。';
+    return '每餐約 $grams 克：蛋、優格、雞肉、扁豆。';
   }
 
   @override
@@ -11487,12 +11487,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
       other: '$days 天前',
       one: '$days 天前',
     );
-    return '靠牆自我檢查 $raw/90，$_temp0';
+    return '靠牆自我檢查 $raw/100，$_temp0';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return '靠牆自我檢查 $raw/90，今天';
+    return '靠牆自我檢查 $raw/100，今天';
   }
 
   @override
@@ -11521,7 +11521,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get anBGrowthNone => '需要兩筆相隔至少 30 天的測量。';
+  String get anBGrowthNone => '需要兩筆相隔約六個月的測量。';
 
   @override
   String get anBGrowthAdult => '生長板通常在 21 歲前閉合，所以成長速度不計入你的分數。';
@@ -12041,16 +12041,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String pgPotentialAt(String height) {
-    return '潛力 $height';
+    return '預測 $height';
   }
 
   @override
   String pgToPotential(String cm) {
-    return '離預測潛力還有 $cm。';
+    return '離預測身高還差 $cm。';
   }
 
   @override
-  String get pgPotentialReached => '你已達到預測潛力。改善體態仍能讓你展現更多身高。';
+  String get pgPotentialReached => '你已達到預測身高。改善體態仍能讓你顯得更高。';
 
   @override
   String get pgHabitsToday => '今日紀錄';
@@ -12105,7 +12105,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String plHabitProtein(int grams) {
-    return '$grams g，分配到各餐';
+    return '$grams 克，分配到各餐';
   }
 
   @override
@@ -12261,7 +12261,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String plProteinSplit(int meals, int grams) {
-    return '$meals 餐 x $grams g';
+    return '$meals 餐 x $grams 克';
   }
 
   @override
@@ -12278,7 +12278,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String plCheckProtein(int grams) {
-    return '蛋白質 $grams g';
+    return '蛋白質 $grams 克';
   }
 
   @override
@@ -12320,12 +12320,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String plMealSum(int protein, String calcium, String kcal) {
-    return '蛋白質 $protein g · 鈣 $calcium mg · $kcal kcal';
+    return '蛋白質 $protein 克 · 鈣 $calcium mg · $kcal kcal';
   }
 
   @override
   String plMealGoal(int grams) {
-    return '目標 $grams g';
+    return '目標 $grams 克';
   }
 
   @override
@@ -12441,7 +12441,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get plFoodSalmon => '鮭魚';
 
   @override
-  String get plFoodBroccoli => '花椰菜';
+  String get plFoodBroccoli => '青花菜';
 
   @override
   String get plFoodPotato => '馬鈴薯';
@@ -12543,12 +12543,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String pwYouLine(String now, String potential) {
-    return '你：$now → 潛力 $potential';
+    return '你：$now → 預測 $potential';
   }
 
   @override
   String pwExampleLine(String now, String potential) {
-    return '範例：$now → 潛力 $potential';
+    return '範例：$now → 預測 $potential';
   }
 
   @override
@@ -12735,7 +12735,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obBuiltGoal => '目標';
 
   @override
-  String get obBuiltWhen => '預計達成時間';
+  String get obBuiltWhen => '達成之後';
 
   @override
   String get obBuiltBlockers => '阻礙你的事，已經處理好';
@@ -12753,7 +12753,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obFixMotivation => '連續紀錄和等級讓你持續前進';
 
   @override
-  String get obFixBedtime => '睡眠目標和就寢提醒';
+  String get obFixBedtime => '睡眠目標和睡覺提醒';
 
   @override
   String get obFixMeals => '蛋白質目標和菜單';
@@ -12834,10 +12834,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get ftOutPostureBody => '你的結果會保留在這裡。用 Pro 每週再檢查，看著體態變好。';
 
   @override
-  String get ftOutPhotosTitle => '你已用完免費照片比較';
+  String get ftOutPhotosTitle => '你已用完免費照片對比';
 
   @override
-  String get ftOutPhotosBody => '那組照片你還是可以看。用 Pro 新增更多照片，任選兩張比較。';
+  String get ftOutPhotosBody => '那組照片你還是可以看。用 Pro 新增更多照片，任選兩張對比。';
 
   @override
   String get ftOutReportTitle => '你已用完免費每週報告';
@@ -12846,7 +12846,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get ftOutReportBody => '用 Pro 每週取得完整回顧：每天的分數、你的目標，以及一件可以做得更好的事。';
 
   @override
-  String get ftOutScoreTitle => '你已看過免費的分數分析';
+  String get ftOutScoreTitle => '你已看過免費的分數細節';
 
   @override
   String get ftOutScoreBody => '你的分數會留在畫面上。用 Pro 每天看看分數怎麼來、下一步該做什麼。';
@@ -12879,13 +12879,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get ftWhyPosture => '每週體態檢查是 Pro 功能';
 
   @override
-  String get ftWhyPhotos => '照片比較是 Pro 功能';
+  String get ftWhyPhotos => '照片對比是 Pro 功能';
 
   @override
   String get ftWhyReport => '每週報告是 Pro 功能';
 
   @override
-  String get ftWhyScore => '分數分析是 Pro 功能';
+  String get ftWhyScore => '分數細節是 Pro 功能';
 
   @override
   String get ftWhyArticle => '完整文章庫是 Pro 功能';
@@ -12921,10 +12921,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get ftReportLockedBody => '依計畫替每天打分數，還有你的目標、身高和下週的一個重點。';
 
   @override
-  String get ftPhotosLockedTitle => '比較這兩張';
+  String get ftPhotosLockedTitle => '對比這兩張';
 
   @override
-  String get ftPhotosLockedBody => '你的免費比較已用完。用 Pro 可以在任兩張照片間滑動比較。';
+  String get ftPhotosLockedBody => '你的免費對比已用完。用 Pro 可以在任兩張照片間滑動對比。';
 
   @override
   String get ftArticleFreeLine => '第一篇文章免費，挑你想看的吧。';
@@ -13001,7 +13001,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get unitOptCm => '公分';
 
   @override
-  String get unitOptFtIn => '英尺和英寸';
+  String get unitOptFtIn => '英尺和英吋';
 
   @override
   String get unitOptKg => '公斤';
@@ -13045,7 +13045,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get sciPostureCheckIn => '正確的體態能讓你看起來立刻高約 1 in，還能避免脊椎受壓';
 
   @override
-  String get routineProteinDescLb => '蛋、雞肉、魚、乳製品。每天每 lb 體重至少 0.7 g 蛋白質。';
+  String get routineProteinDescLb => '蛋、雞肉、魚、乳製品。每天每磅體重至少 0.7 克蛋白質。';
 
   @override
   String pwPersonalTitle(String height) {
@@ -13250,11 +13250,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String nStreakHookTitle(int streak) {
-    return '你的 $streak 天連勝今晚要斷了';
+    return '你的 $streak 天連續紀錄今晚要斷了';
   }
 
   @override
-  String get nStreakHookBody => '做一個訓練就能保住。';
+  String get nStreakHookBody => '完成一個任務就能保住。';
 
   @override
   String get nPostureHookTitle => '現在檢查一下你的背';
@@ -13274,14 +13274,14 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String hkStreakDay(int day) {
-    return '第 $day 天。你的連勝更難斷了。';
+    return '第 $day 天。你的連續紀錄更難斷了。';
   }
 
   @override
-  String get hkPredictionUpdated => '你的預測剛剛更新。點按查看。';
+  String get hkPredictionUpdated => '你的預測剛剛更新。點一下查看。';
 
   @override
-  String get hkMeasureDue => '你的圖表在等這週的數據';
+  String get hkMeasureDue => '你的曲線在等這週的數據';
 
   @override
   String get hkLeaveTitle => '你的計畫已準備好。不打開就走嗎？';
@@ -13326,10 +13326,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get rsLevelLine => '組數、進步和變強';
 
   @override
-  String get pwBuyWeekly => '開始每週方案';
+  String get pwBuyWeekly => '開始週方案';
 
   @override
-  String get pwBuyMonthly => '開始每月方案';
+  String get pwBuyMonthly => '開始月方案';
 
   @override
   String get pwBuyLifetime => '購買終身權限';
@@ -13404,7 +13404,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obReplyWhyClothes => '同樣的衣服，背挺直了穿起來就不一樣。我們先解決這個。';
 
   @override
-  String get obReplyWhyPhotos => '拍照時，體態對身高的影響最大。你還可以在 App 裡比較前後照片。';
+  String get obReplyWhyPhotos => '拍照時，體態對身高的影響最大。你還可以在 App 裡對比前後照片。';
 
   @override
   String get obReplyWhyPotential => '好的。再回答幾個問題，我們就能算出你的潛力。';
@@ -13425,7 +13425,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obReplyFirstMuscle => '計畫裡的動作也會為這個打下基礎。';
 
   @override
-  String get obReplyFirstPhotos => '第一天拍張照吧。以後把照片放在一起比較，你會喜歡的。';
+  String get obReplyFirstPhotos => '第一天拍張照吧。以後把照片放在一起對比，你會喜歡的。';
 
   @override
   String get obReplyFirstTeam => '我們會為你設好提醒，讓你堅持到選拔那天。';
@@ -13441,7 +13441,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String obDayProtein(int grams) {
-    return '$grams g 蛋白質';
+    return '$grams 克蛋白質';
   }
 
   @override
@@ -13459,11 +13459,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obParentsSub => '身高大部分來自父母。這兩個數字是估算的基礎。';
 
   @override
-  String get obSleepSub => '生長激素大多在深度睡眠時分泌。';
+  String get obSleepSub => '生長激素大多在深層睡眠時分泌。';
 
   @override
   String obDreamDelta(String delta) {
-    return '比現在的身高高$delta';
+    return '比現在高 $delta';
   }
 
   @override
@@ -13471,17 +13471,17 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String obEthReplyHigh(String avg) {
-    return '這一族裔的成年人平均身高為$avg，高於世界平均。你的潛力非常高！';
+    return '這一族裔的成年人平均身高為 $avg，高於世界平均。你的潛力非常高！';
   }
 
   @override
   String obEthReplyMid(String avg) {
-    return '這一族裔的成年人平均身高約為$avg。你的潛力很高，好習慣能讓你超過平均。';
+    return '這一族裔的成年人平均身高約為 $avg。你的潛力很高，好習慣能讓你超過平均。';
   }
 
   @override
   String obEthReplyRising(String avg) {
-    return '這一族裔的成年人平均身高約為$avg，而且近幾代上升得很快。你的潛力可能比你想的更高。';
+    return '這一族裔的成年人平均身高約為 $avg，而且近幾代上升得很快。你的潛力可能比你想的更高。';
   }
 
   @override
@@ -13520,7 +13520,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get obReplyWeCalc => '別擔心，這個我們本來就會幫你算。';
 
   @override
-  String get obGoalDaysTitle => '你真心希望在多久之內長高？';
+  String get obGoalDaysTitle => '你希望在多久之內長高？';
 
   @override
   String get obGoalDaysSub => '給你的目標定個期限吧。';
@@ -13561,7 +13561,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get tv4PhotosTitle => '前後對比照';
 
   @override
-  String get tv4PhotosDesc => '用同一個姿勢拍照，再把幾週的照片並排比較。';
+  String get tv4PhotosDesc => '用同一個姿勢拍照，再把幾週的照片並排對比。';
 
   @override
   String get tv4PostureTitle => '用相機檢查體態';
@@ -13579,7 +13579,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get tv4BreakdownTitle => '什麼能提高你的分數';
 
   @override
-  String get tv4BreakdownDesc => '顯示每個因素的占比，以及你的下一步。';
+  String get tv4BreakdownDesc => '顯示每個因素的比重，以及你的下一步。';
 
   @override
   String get reminderProTitle => '提醒功能包含在 Pro 中';
@@ -13652,7 +13652,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return '$protein g 蛋白質和 $calcium mg 鈣。這一餐千萬別跳過。';
+    return '$protein 克蛋白質和 $calcium mg 鈣。這一餐千萬別跳過。';
   }
 
   @override
@@ -13716,7 +13716,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get libStretch => '伸展';
 
   @override
-  String get libStrength => '力量';
+  String get libStrength => '肌力';
 
   @override
   String get libPosture => '體態';
@@ -13793,7 +13793,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get paGoal => '計畫時長';
 
   @override
-  String get paBedtime => '就寢時間';
+  String get paBedtime => '睡覺時間';
 
   @override
   String get paWorkoutTime => '訓練時間';

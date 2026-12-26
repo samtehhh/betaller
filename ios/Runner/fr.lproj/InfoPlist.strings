@@ -1,1 +1,4 @@
 CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller utilise l’appareil photo pour prendre tes photos de progrès et de posture.";
+NSPhotoLibraryUsageDescription = "BeTaller ouvre ta photothèque pour que tu choisisses une photo de progrès ou de posture.";
+NSPhotoLibraryAddUsageDescription = "BeTaller ouvre ta photothèque pour que tu choisisses une photo de progrès ou de posture.";

@@ -1,0 +1,4 @@
+CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller 使用相機拍攝你的成長紀錄照片和體態照片。";
+NSPhotoLibraryUsageDescription = "BeTaller 會開啟照片圖庫，讓你選擇成長紀錄照片或體態照片。";
+NSPhotoLibraryAddUsageDescription = "BeTaller 會開啟照片圖庫，讓你選擇成長紀錄照片或體態照片。";

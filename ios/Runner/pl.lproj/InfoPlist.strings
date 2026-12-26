@@ -1,1 +1,4 @@
 CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller używa aparatu, aby robić zdjęcia Twoich postępów i postawy.";
+NSPhotoLibraryUsageDescription = "BeTaller otwiera bibliotekę zdjęć, aby można było wybrać zdjęcie postępów lub postawy.";
+NSPhotoLibraryAddUsageDescription = "BeTaller otwiera bibliotekę zdjęć, aby można było wybrać zdjęcie postępów lub postawy.";

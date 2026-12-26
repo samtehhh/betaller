@@ -2,55 +2,40 @@ import 'dart:async' show unawaited;
 import 'dart:io' show Platform;
 import 'package:app_links/app_links.dart';
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart' show Intl;
-import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
-import 'package:intl/date_symbol_data_local.dart';
 
+import 'gokyuzu/eylem.dart' show bildirimDurumuOku;
+import 'gokyuzu/uygulama.dart';
 import 'providers/app_provider.dart';
-import 'screens/splash_screen.dart';
 import 'package:posthog_flutter/posthog_flutter.dart' show PostHogWidget;
 import 'services/analytics.dart';
 import 'services/notification_service.dart';
 import 'services/purchase_service.dart';
 import 'services/push_service.dart';
-import 'utils/constants.dart';
 import 'widgets/premium_paywall.dart';
-import 'utils/app_languages.dart';
 
 /// Lets the deep-link handler push routes without threading a BuildContext
 /// through main() — the link can arrive before the first frame is built.
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await initializeDateFormatting();
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-
-  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
-    statusBarColor: Colors.transparent,
-    statusBarIconBrightness: Brightness.light,
-    statusBarBrightness: Brightness.dark,
-    systemNavigationBarColor: AppColors.scaffold,
-    systemNavigationBarIconBrightness: Brightness.light,
-  ));
-
+Future<void> main() async {
   // The stored profile decides what the first frame looks like, so this one
-  // has to finish first. Everything else is started after the UI is up —
+  // has to finish first. Everything else is started after the UI is up:
   // awaiting the notification and billing SDKs here left the user staring at a
   // blank screen for as long as they took, and a hang in either one meant the
   // app never drew at all.
-  final appProvider = AppProvider();
-  await appProvider.loadData();
+  final appProvider = await hazirla();
+  // The first screen can already be the Pro page (a deep link, a reminder);
+  // it waits for the store instead of calling it unreachable.
+  PurchaseService.expected = true;
 
   runApp(
     ChangeNotifierProvider.value(
       value: appProvider,
       // PostHogWidget captures the (fully masked) session replay frames.
-      child: const PostHogWidget(child: BeTallerApp()),
+      child: PostHogWidget(child: GokyuzuApp(gezgin: navigatorKey)),
     ),
   );
 
@@ -105,6 +90,8 @@ Future<BuildContext?> _waitForNavigatorContext() async {
 /// Notifications and billing, off the start-up path. Failures are contained:
 /// a dead store connection must not take the rest of the app down with it.
 Future<void> _initServices(AppProvider appProvider) async {
+  // Prices should not queue behind analytics and reminders.
+  unawaited(PurchaseService().init());
   // The rating prompt is limited to one request per app version.
   var version = '';
   try {
@@ -122,6 +109,7 @@ Future<void> _initServices(AppProvider appProvider) async {
   try {
     final notifService = NotificationService();
     await notifService.init();
+    await bildirimDurumuOku();
     if (await notifService.isEnabled()) {
       // The user's own reminders, not the old fixed timetable, and in the
       // language the app is actually running in.
@@ -157,78 +145,4 @@ Future<void> _initServices(AppProvider appProvider) async {
     PushService.setLanguage(appProvider.effectiveLocale.languageCode);
     PushService.setPremium(appProvider.isPremium);
   });
-}
-
-class BeTallerApp extends StatelessWidget {
-  const BeTallerApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final fontFamily = Platform.isIOS ? '.SF Pro Display' : 'Inter';
-    final provider = context.watch<AppProvider>();
-
-    return MaterialApp(
-      navigatorKey: navigatorKey,
-      title: 'BeTaller',
-      debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        brightness: Brightness.dark,
-        scaffoldBackgroundColor: AppColors.scaffold,
-        colorScheme: const ColorScheme.dark(
-          primary: AppColors.primary,
-          secondary: AppColors.primaryLight,
-          surface: AppColors.surfaceDark,
-          error: AppColors.error,
-        ),
-        useMaterial3: true,
-        fontFamily: fontFamily,
-        appBarTheme: const AppBarTheme(
-          backgroundColor: Colors.transparent,
-          elevation: 0,
-          scrolledUnderElevation: 0,
-          foregroundColor: Colors.white,
-          systemOverlayStyle: SystemUiOverlayStyle.light,
-        ),
-        // Every snack bar here sets a dark background; the default text colour
-        // for this colour scheme is dark too, which made them unreadable.
-        snackBarTheme: SnackBarThemeData(
-          contentTextStyle: TextStyle(
-            color: Colors.white,
-            fontFamily: fontFamily,
-            fontSize: 14,
-          ),
-        ),
-        splashColor: Colors.white10,
-        highlightColor: Colors.white10,
-      ),
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      locale: provider.locale,
-      supportedLocales: supportedAppLocales,
-      localeResolutionCallback: (deviceLocale, supported) {
-        // If user has explicitly set a locale, use it
-        if (provider.locale != null) return provider.locale;
-        // Match device locale to supported locales
-        if (deviceLocale != null) {
-          final match = matchAppLocale(deviceLocale);
-          if (match != null) return match;
-        }
-        // Fallback to English
-        return const Locale('en');
-      },
-      builder: (context, child) {
-        // Numbers on screen follow the app language (lib/utils/num_format.dart).
-        Intl.defaultLocale = Localizations.localeOf(context).languageCode;
-        return ScrollConfiguration(
-          behavior: ScrollConfiguration.of(context).copyWith(overscroll: false),
-          child: child!,
-        );
-      },
-      home: const SplashScreen(),
-    );
-  }
 }

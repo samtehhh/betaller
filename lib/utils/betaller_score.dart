@@ -4,6 +4,7 @@ import '../models/height_record.dart';
 import 'calculations.dart';
 import 'daily_plan.dart';
 import 'daily_targets.dart';
+import 'height_reference.dart';
 
 /// The signals the BeTaller Score is built from. Every one is worked out from
 /// data the app already holds; none is a guess.
@@ -69,6 +70,9 @@ class ScoreInputs {
   /// When the account was made: days before it are never held against anyone.
   final DateTime accountCreated;
   final int age;
+
+  /// Exact age, for the growth charts; the middle of [age] when null.
+  final double? ageMonths;
   final String gender;
   final double latestHeight;
   final double potentialHeight;
@@ -105,6 +109,7 @@ class ScoreInputs {
     required this.now,
     required this.accountCreated,
     required this.age,
+    this.ageMonths,
     required this.gender,
     required this.latestHeight,
     required this.potentialHeight,
@@ -413,29 +418,42 @@ class BetallerScore {
     return FactorResult(ScoreFactor.measuring, score, facts: {'daysAgo': ago});
   }
 
-  /// Measured growth speed against what is typical at this age. Not counted
-  /// from 21, when growth plates have usually closed.
+  /// Measured growth speed against what is typical at the age it was measured
+  /// at. Not counted from 21, when growth plates have usually closed.
+  ///
+  /// Full marks as soon as the typical speed is within what the readings can
+  /// tell: half a centimetre between a morning and an evening one is not slow
+  /// growth.
   static FactorResult _growth(ScoreInputs i) {
     if (i.age >= 21) {
       return const FactorResult(ScoreFactor.growth, null, counted: false);
     }
-    final v = Calculations.growthVelocity(i.records);
-    final expected = Calculations.expectedGrowthVelocity(i.age, i.gender);
-    if (v == null || expected <= 0) {
-      // When the next measurement would make the 30-day span.
+    final v = Calculations.growthSpeed(i.records);
+    if (v == null || v.isBand) {
+      // When the next measurement would make a span long enough for a number.
       var wait = 0;
       if (i.records.isNotEmpty) {
         final first = DateTime.tryParse(i.records.first.date);
         if (first != null) {
-          wait = math.max(0, 30 - _day(i.now).difference(_day(first)).inDays);
+          wait = math.max(
+            0,
+            Calculations.speedNumberDays -
+                _day(i.now).difference(_day(first)).inDays,
+          );
         }
       }
       return FactorResult(ScoreFactor.growth, null, facts: {'wait': wait});
     }
+    final now = i.ageMonths ?? HeightReference.monthsForAge(i.age);
+    final expected = Calculations.expectedGrowthVelocity(
+      i.age,
+      i.gender,
+      ageMonths: now - i.now.difference(v.middle).inDays / 30.4375,
+    );
     return FactorResult(
       ScoreFactor.growth,
-      (math.min(1.0, v / expected) * 100).round(),
-      facts: {'velocity': v, 'expected': expected},
+      expected <= v.high ? 100 : (v.high / expected * 100).round(),
+      facts: {'velocity': v.perYear, 'expected': expected},
     );
   }
 
@@ -443,7 +461,17 @@ class BetallerScore {
   /// most that is realistic at this age.
   static FactorResult _headroom(ScoreInputs i) {
     final cm = math.max(0.0, i.potentialHeight - i.latestHeight);
-    final full = i.age < 21 ? 8.0 : 2.5;
+    // One and a half times what the median still grows from this age, within
+    // the 8 cm a growing user and the 2.5 an adult are measured against.
+    final isMale = i.gender == 'male';
+    final left =
+        HeightReference.getMean(
+          20,
+          isMale,
+          ageMonths: HeightReference.maxMonths,
+        ) -
+        HeightReference.getMean(i.age, isMale, ageMonths: i.ageMonths);
+    final full = (left * 1.5).clamp(2.5, 8.0);
     return FactorResult(
       ScoreFactor.headroom,
       (math.min(1.0, cm / full) * 100).round(),

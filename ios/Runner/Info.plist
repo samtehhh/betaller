@@ -76,11 +76,11 @@
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>NSCameraUsageDescription</key>
-	<string>BeTaller uses your camera to take posture and progress photos.</string>
+	<string>BeTaller uses the camera to take your progress and posture photos.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>BeTaller saves your progress photos to your photo library.</string>
+	<string>BeTaller opens your library so you can pick a progress or posture photo.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>BeTaller saves your progress photos to your photo library.</string>
+	<string>BeTaller opens your library so you can pick a progress or posture photo.</string>
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>

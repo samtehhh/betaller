@@ -3144,7 +3144,7 @@ abstract class AppLocalizations {
   /// No description provided for @motherLabel.
   ///
   /// In en, this message translates to:
-  /// **'Mother'**
+  /// **'Mom'**
   String get motherLabel;
 
   /// No description provided for @metricShort.
@@ -8694,13 +8694,13 @@ abstract class AppLocalizations {
   /// No description provided for @anBPosture.
   ///
   /// In en, this message translates to:
-  /// **'Wall self-check {raw}/90, {days, plural, =1{{days} day} other{{days} days}} ago'**
+  /// **'Wall self-check {raw}/100, {days, plural, =1{{days} day} other{{days} days}} ago'**
   String anBPosture(int raw, int days);
 
   /// No description provided for @anBPostureToday.
   ///
   /// In en, this message translates to:
-  /// **'Wall self-check {raw}/90, today'**
+  /// **'Wall self-check {raw}/100, today'**
   String anBPostureToday(int raw);
 
   /// No description provided for @anBPostureNone.
@@ -8736,7 +8736,7 @@ abstract class AppLocalizations {
   /// No description provided for @anBGrowthNone.
   ///
   /// In en, this message translates to:
-  /// **'Needs two measurements at least 30 days apart.'**
+  /// **'Needs two measurements about six months apart.'**
   String get anBGrowthNone;
 
   /// No description provided for @anBGrowthAdult.

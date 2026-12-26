@@ -125,7 +125,10 @@ void main() {
     final f = s.factor(ScoreFactor.training);
     expect(f.facts['done'], 1);
     expect(f.facts['planned'], 6);
-    expect(f.facts['done'] as int, lessThanOrEqualTo(f.facts['planned'] as int));
+    expect(
+      f.facts['done'] as int,
+      lessThanOrEqualTo(f.facts['planned'] as int),
+    );
   });
 
   test('days before the account existed are not held against anyone', () {
@@ -214,12 +217,12 @@ void main() {
     expect(at(45), 15);
   });
 
-  test('growth speed needs two measurements a month apart', () {
+  test('growth speed needs measurements half a year apart', () {
     final one = BetallerScore.compute(
       _inputs(records: [HeightRecord(date: _k(10), height: 165)]),
     ).factor(ScoreFactor.growth);
     expect(one.hasData, isFalse);
-    expect(one.facts['wait'], 20);
+    expect(one.facts['wait'], 165);
 
     final two = BetallerScore.compute(
       _inputs(
@@ -229,8 +232,45 @@ void main() {
         ],
       ),
     ).factor(ScoreFactor.growth);
-    // 6 cm in a year at 15, against a typical 6 cm.
+    // 6 cm over the year before 15.5, when the CDC median grows 5.
     expect(two.score, 100);
+    expect(two.facts['expected'], closeTo(4.8, .3));
+
+    // A month of morning and evening is not a speed.
+    final month = BetallerScore.compute(
+      _inputs(
+        records: [
+          HeightRecord(date: _k(30), height: 165),
+          HeightRecord(date: _k(0), height: 166.5),
+        ],
+      ),
+    ).factor(ScoreFactor.growth);
+    expect(month.hasData, isFalse);
+
+    // Standing still through the spurt does cost points.
+    final still = BetallerScore.compute(
+      _inputs(
+        records: [
+          HeightRecord(date: _k(365), height: 165),
+          HeightRecord(date: _k(0), height: 165),
+        ],
+      ),
+    ).factor(ScoreFactor.growth);
+    expect(still.score, lessThan(40));
+  });
+
+  test('a 17-year-old growing like everybody else loses nothing', () {
+    // The old table expected 3 cm a year here; the CDC median grows 1.
+    final s = BetallerScore.compute(
+      _inputs(
+        age: 17,
+        records: [
+          HeightRecord(date: _k(365), height: 174.6),
+          HeightRecord(date: _k(0), height: 175.8),
+        ],
+      ),
+    );
+    expect(s.factor(ScoreFactor.growth).score, 100);
   });
 
   test('growth speed is not counted for adults', () {
@@ -245,7 +285,21 @@ void main() {
       BetallerScore.compute(
         _inputs(latest: 165, potential: 169),
       ).factor(ScoreFactor.headroom).score,
+      // 4 cm, where the median 15-year-old boy has 4.9 left.
+      55,
+    );
+    // At 13 the full 8 cm; at 17 the bar is far lower.
+    expect(
+      BetallerScore.compute(
+        _inputs(age: 13, latest: 160, potential: 164),
+      ).factor(ScoreFactor.headroom).score,
       50,
+    );
+    expect(
+      BetallerScore.compute(
+        _inputs(age: 17, latest: 175, potential: 176.5),
+      ).factor(ScoreFactor.headroom).score,
+      60,
     );
     expect(
       BetallerScore.compute(

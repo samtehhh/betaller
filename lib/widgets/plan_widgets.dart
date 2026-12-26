@@ -11,6 +11,7 @@ import '../utils/free_tier.dart';
 import '../utils/haptics.dart';
 import '../utils/localized_data.dart';
 import '../utils/meal_plan.dart';
+import '../utils/num_format.dart';
 import 'exercise_media.dart';
 import 'free_tier_widgets.dart';
 import 'premium_paywall.dart';
@@ -20,14 +21,14 @@ import '../utils/text_case.dart';
 //  Labels
 // ═════════════════════════════════════════════════════════════════════════
 
-/// "3 x 12 reps", "3 x 30 s", "2 x 30 s each side", "10 min".
-String doseLabel(AppLocalizations l, MoveDose d) => switch (d.kind) {
+/// "3×12 reps", "3×30 s", "2×30 s each side", "10 min".
+String doseLabel(AppLocalizations l, MoveDose d) => (switch (d.kind) {
       DoseKind.reps => l.plDoseReps(d.sets, d.amount),
       DoseKind.hold || DoseKind.timed => d.perSide
           ? l.plDoseSecondsSide(d.sets, d.amount)
           : l.plDoseSeconds(d.sets, d.amount),
       DoseKind.session => l.plDoseMinutes(d.amount),
-    };
+    }).replaceAll(' x ', '×');
 
 String moveTitle(AppLocalizations l, String routineId) {
   final t = localizedRoutine(l, routineId)['title'];
@@ -82,8 +83,8 @@ String foodLabel(AppLocalizations l, String id) => switch (id) {
 
 /// "60 g", "250 ml", "2 pcs".
 String amountLabel(AppLocalizations l, MealItem i) => switch (i.food.unit) {
-      FoodUnit.grams => '${i.amount} g',
-      FoodUnit.millilitres => '${i.amount} ml',
+      FoodUnit.grams => '${i.amount} ${birimL('g')}',
+      FoodUnit.millilitres => '${i.amount} ${birimL('ml')}',
       FoodUnit.pieces => l.plPieces(i.amount),
     };
 

@@ -10,7 +10,8 @@ import '../utils/dev_tools.dart';
 /// What it answers: where people leave onboarding, how many reach the
 /// paywall, which plan they pick and whether the purchase goes through. It
 /// never identifies anyone: no name, email, birth date or heights are sent,
-/// person profiles stay off, and session replay masks every text and image.
+/// person profiles stay off, and session replay masks every text, image and
+/// custom painting (the ruler and the sky draw heights straight on canvas).
 ///
 /// Builds with the developer switches (debug, TestFlight, local APKs) send
 /// nothing, so test taps never pollute the numbers. Every call is a no-op
@@ -27,17 +28,22 @@ class Analytics {
   /// Whether events are being sent; false in dev builds and before [init].
   static bool get enabled => _ready;
 
+  /// maskAllTexts only sees Text widgets; what a CustomPainter writes needs
+  /// maskCustomPaint, which is off by default.
+  @visibleForTesting
+  static PostHogConfig config() => PostHogConfig(_token)
+    ..host = _host
+    ..captureApplicationLifecycleEvents = true
+    ..personProfiles = PostHogPersonProfiles.never
+    ..sessionReplay = true
+    ..sessionReplayConfig.maskAllTexts = true
+    ..sessionReplayConfig.maskAllImages = true
+    ..sessionReplayConfig.maskCustomPaint = true;
+
   static Future<void> init({required String appVersion}) async {
     if (kDevTools || _ready) return;
     try {
-      final config = PostHogConfig(_token)
-        ..host = _host
-        ..captureApplicationLifecycleEvents = true
-        ..personProfiles = PostHogPersonProfiles.never
-        ..sessionReplay = true
-        ..sessionReplayConfig.maskAllTexts = true
-        ..sessionReplayConfig.maskAllImages = true;
-      await Posthog().setup(config);
+      await Posthog().setup(config());
       _ready = true;
       await Posthog().register('app_version', appVersion);
       await Posthog().register('platform', Platform.operatingSystem);
@@ -46,8 +52,14 @@ class Analytics {
     }
   }
 
+  /// Tests listen here: debug builds send nothing, so this is the only way
+  /// to check which events a flow raises and in what order.
+  @visibleForTesting
+  static void Function(String event, Map<String, Object>? properties)? onTrack;
+
   /// One event. Property values must be plain strings, numbers or bools.
   static void track(String event, [Map<String, Object>? properties]) {
+    onTrack?.call(event, properties);
     if (!_ready) return;
     Posthog().capture(eventName: event, properties: properties).catchError(
       (Object e) => debugPrint('Analytics $event failed: $e'),

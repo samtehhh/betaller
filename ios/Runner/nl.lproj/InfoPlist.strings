@@ -1,1 +1,4 @@
 CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller gebruikt de camera om je voortgangs- en houdingsfoto's te maken.";
+NSPhotoLibraryUsageDescription = "BeTaller opent je bibliotheek zodat je een voortgangs- of houdingsfoto kunt kiezen.";
+NSPhotoLibraryAddUsageDescription = "BeTaller opent je bibliotheek zodat je een voortgangs- of houdingsfoto kunt kiezen.";

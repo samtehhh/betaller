@@ -130,7 +130,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get photosBenefit => '전후 사진을 나란히 비교해요. 글이 아니라 눈으로 변화를 확인해요.';
 
   @override
-  String get postureBenefit => '머리, 어깨, 허리를 체크해요. 바르게 서면 원래 키가 2-3 cm 더 드러나요.';
+  String get postureBenefit => '머리, 어깨, 허리를 체크해요. 바르게 서면 원래 키가 2~3 cm 더 드러나요.';
 
   @override
   String get reportBenefit => '한 주를 하루씩 점수 매기고 어디서 흐트러졌는지 확인해요.';
@@ -148,7 +148,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get toolStateReady => '준비됨';
 
   @override
-  String get photosSummaryEmpty => '첫 사진을 추가해 보세요';
+  String get photosSummaryEmpty => '첫 사진을 추가해 봐요';
 
   @override
   String photosSummaryCount(int count) {
@@ -575,7 +575,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String birthDate(String date) {
-    return '생일: $date';
+    return '생년월일: $date';
   }
 
   @override
@@ -671,7 +671,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get notificationsOff => '알림 꺼짐';
 
   @override
-  String get premium => '프리미엄으로 업그레이드';
+  String get premium => 'Pro로 업그레이드';
 
   @override
   String get premiumSubtitle => '모든 기능 잠금 해제';
@@ -680,7 +680,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get rateUs => '평가하기';
 
   @override
-  String get rateSubtitle => '앱이 마음에 드세요? 별 5개 부탁해요!';
+  String get rateSubtitle => '앱이 마음에 들어요? 별 5개 부탁해요!';
 
   @override
   String get share => '앱 공유';
@@ -714,10 +714,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get reset => '초기화';
 
   @override
-  String get premiumSoon => '프리미엄 곧 출시!';
+  String get premiumSoon => 'Pro 곧 출시!';
 
   @override
-  String get brandingSubtitle => '내 성장 가능성을 알아보세요';
+  String get brandingSubtitle => '내 성장 가능성을 알아봐요';
 
   @override
   String get statistics => '통계';
@@ -782,7 +782,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get onboardingTitle => 'BeTaller';
 
   @override
-  String get onboardingSubtitle => '내 성장 가능성을 알아보세요';
+  String get onboardingSubtitle => '내 성장 가능성을 알아봐요';
 
   @override
   String get onboardingMeetYou => '먼저 알아갈게요';
@@ -797,7 +797,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get birthDateLabel => '생년월일';
 
   @override
-  String get bodyMeasurements => '신체 치수';
+  String get bodyMeasurements => '키와 몸무게';
 
   @override
   String get bodyInfo => '분석에 현재 키와 몸무게가 필요해요.';
@@ -919,7 +919,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String heightRange(String min, String max, String unit) {
-    return '$min - $max $unit 범위';
+    return '$min~$max $unit 범위';
   }
 
   @override
@@ -947,7 +947,7 @@ class AppLocalizationsKo extends AppLocalizations {
       '매일 15분 햇볕을 쬐면 비타민 D가 더 만들어져요. 비타민 D는 칼슘 흡수에 꼭 필요해요.';
 
   @override
-  String get tipBarHanging => '철봉에 매달리면 어깨와 등이 늘어납니다. 매일 30초씩 3번 해보세요.';
+  String get tipBarHanging => '철봉에 매달리면 어깨와 등이 늘어나요. 매일 30초씩 3번 해 봐요.';
 
   @override
   String get tipSwimming => '수영은 전신 운동과 키 성장에 도움이 되는 최고의 운동이에요.';
@@ -966,7 +966,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineBarHanging => '철봉 매달리기';
 
   @override
-  String get routineBarHangingDesc => '철봉에 매달려 어깨와 등을 늘려 주세요. 3세트 x 30초.';
+  String get routineBarHangingDesc => '철봉에 매달려 어깨와 등을 늘려요. 3세트 x 30초.';
 
   @override
   String get routineCobraStretch => '코브라 스트레칭';
@@ -980,13 +980,13 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get routineJumpingDesc =>
-      '줄넘기나 스쿼트 점프. 뼈를 튼튼하게 하는 데 도움이 됩니다. 3세트 x 20회.';
+      '줄넘기나 스쿼트 점프. 뼈를 튼튼하게 하는 데 도움이 돼요. 3세트 x 20회.';
 
   @override
   String get routineSwimming => '수영 또는 농구';
 
   @override
-  String get routineSwimmingDesc => '체력과 근력을 위해 좋아하는 운동을 하세요. 최소 30분.';
+  String get routineSwimmingDesc => '체력과 근력을 위해 좋아하는 운동을 해요. 최소 30분.';
 
   @override
   String get routineYoga => '저녁 요가 & 스트레칭';
@@ -1010,7 +1010,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineWater => '물 섭취 목표';
 
   @override
-  String get routineWaterDesc => '하루 최소 2-3리터 물을 마셔요. 신진대사와 성장에 꼭 필요해요.';
+  String get routineWaterDesc => '하루 최소 2~3리터 물을 마셔요. 신진대사와 성장에 꼭 필요해요.';
 
   @override
   String get routineAvoidJunk => '정크푸드 피하기';
@@ -1019,7 +1019,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineAvoidJunkDesc => '패스트푸드, 단 음료, 가공식품을 멀리해요.';
 
   @override
-  String get routineSleep => '꿀잠 (8-10시간)';
+  String get routineSleep => '꿀잠 (8~10시간)';
 
   @override
   String get routineSleepDesc => '성장호르몬은 잘 때 나와요. 밤 10시~아침 6시가 골든타임이에요.';
@@ -1036,7 +1036,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get routinePostureDesc =>
-      '등은 곧게, 어깨는 뒤로. 한 시간마다 체크해요. 바른 자세 = 2-3 cm 차이.';
+      '등은 곧게, 어깨는 뒤로. 한 시간마다 체크해요. 바른 자세 = 2~3 cm 차이.';
 
   @override
   String get routineWallStand => '벽에 붙어 서기';
@@ -1048,19 +1048,19 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineSprintIntervals => '스프린트 인터벌';
 
   @override
-  String get routineSprintIntervalsDesc => '짧은 전력 질주와 회복 걷기는 체력과 다리 힘을 길러 줍니다.';
+  String get routineSprintIntervalsDesc => '짧은 전력 질주와 회복 걷기는 체력과 다리 힘을 길러 줘요.';
 
   @override
   String get routineHiitWorkout => 'HIIT 운동';
 
   @override
-  String get routineHiitWorkoutDesc => '고강도 인터벌 트레이닝은 체력과 근력을 길러 줍니다.';
+  String get routineHiitWorkoutDesc => '고강도 인터벌 트레이닝은 체력과 근력을 길러 줘요.';
 
   @override
   String get routineSquats => '맨몸 스쿼트';
 
   @override
-  String get routineSquatsDesc => '맨몸 스쿼트는 다리와 자세를 받쳐 주는 근육을 강화합니다.';
+  String get routineSquatsDesc => '맨몸 스쿼트는 다리와 자세를 받쳐 주는 근육을 강화해요.';
 
   @override
   String get routineDeadliftStretch => '데드리프트 스트레칭';
@@ -1072,14 +1072,14 @@ class AppLocalizationsKo extends AppLocalizations {
   String get routineOverheadPress => '오버헤드 프레스';
 
   @override
-  String get routineOverheadPressDesc => '오버헤드 프레스는 어깨와 자세 근육을 강화합니다.';
+  String get routineOverheadPressDesc => '오버헤드 프레스는 어깨와 자세 근육을 강화해요.';
 
   @override
   String get routineSkippingRope => '줄넘기';
 
   @override
   String get routineSkippingRopeDesc =>
-      '반복적인 줄넘기는 다리뼈에 자극을 주어 뼈를 튼튼하게 하는 데 도움이 됩니다.';
+      '반복적인 줄넘기는 다리뼈에 자극을 주어 뼈를 튼튼하게 하는 데 도움이 돼요.';
 
   @override
   String get routinePilatesCore => '필라테스 코어';
@@ -1092,7 +1092,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get routineInversionHangDesc =>
-      '거꾸로 매달리기는 등 근육을 풀어 줄 수 있습니다. 키의 변화는 일시적입니다.';
+      '거꾸로 매달리기는 등 근육을 풀어 줄 수 있어요. 키의 변화는 일시적이에요.';
 
   @override
   String get routineZincIntake => '아연이 많은 음식';
@@ -1143,7 +1143,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get routineShoulderRollsDesc =>
-      '어깨를 열면 굽은 자세가 펴져서 겉보기 키가 1-2cm 커질 수 있어요.';
+      '어깨를 열면 굽은 자세가 펴져서 겉보기 키가 1~2cm 커질 수 있어요.';
 
   @override
   String get achieveCommitment => '다짐';
@@ -1308,7 +1308,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get bmiObese => '비만';
 
   @override
-  String get velocityExcellent => '아주 좋음';
+  String get velocityExcellent => '아주 빠름';
 
   @override
   String get velocityNormal => '보통';
@@ -1317,7 +1317,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get velocitySlow => '느림';
 
   @override
-  String get velocityVeryLow => '매우 낮음';
+  String get velocityVeryLow => '매우 느림';
 
   @override
   String durationMinutes(String min) {
@@ -1360,7 +1360,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get emailSubject => 'BeTaller 의견';
 
   @override
-  String get pastHeightsTip => '모르는 나이는 비워 둬도 돼요. 예전 키 1-2개만 입력해도 충분해요.';
+  String get pastHeightsTip => '모르는 나이는 비워 둬도 돼요. 예전 키 1~2개만 입력해도 충분해요.';
 
   @override
   String get obPastHeightsTitle => '예전 키';
@@ -1552,7 +1552,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return '오늘의 식단 — $day';
+    return '오늘의 식단: $day';
   }
 
   @override
@@ -1595,7 +1595,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get categoryDairy => '유제품';
 
   @override
-  String get categoryMeatFish => '고기 & 생선';
+  String get categoryMeatFish => '고기와 생선';
 
   @override
   String get categoryVegetables => '채소';
@@ -1604,10 +1604,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get categoryFruits => '과일';
 
   @override
-  String get categoryGrains => '곡물 & 콩류';
+  String get categoryGrains => '곡물과 콩류';
 
   @override
-  String get categoryNutsSeeds => '견과류 & 씨앗';
+  String get categoryNutsSeeds => '견과류와 씨앗';
 
   @override
   String get weeklyReportTitle => '주간 리포트';
@@ -1683,7 +1683,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get shareComingSoon => '공유 기능 곧 출시!';
 
   @override
-  String get premiumTest => '프리미엄 (테스트)';
+  String get premiumTest => 'Pro (테스트)';
 
   @override
   String get premiumActive => '사용 중';
@@ -1728,7 +1728,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get bestValue => '가장 알뜰해요';
 
   @override
-  String get premiumLabel => '프리미엄';
+  String get premiumLabel => 'Pro';
 
   @override
   String lvl(String level) {
@@ -1742,25 +1742,25 @@ class AppLocalizationsKo extends AppLocalizations {
   String get levelStarter => '스타터';
 
   @override
-  String get levelCommitted => '다짐한';
+  String get levelCommitted => '결심';
 
   @override
-  String get levelDedicated => '열정적인';
+  String get levelDedicated => '열정파';
 
   @override
-  String get levelConsistent => '꾸준한';
+  String get levelConsistent => '꾸준파';
 
   @override
-  String get levelFocused => '집중하는';
+  String get levelFocused => '집중파';
 
   @override
-  String get levelDetermined => '단호한';
+  String get levelDetermined => '의지파';
 
   @override
-  String get levelDisciplined => '절제하는';
+  String get levelDisciplined => '실천가';
 
   @override
-  String get levelStrong => '강한';
+  String get levelStrong => '강자';
 
   @override
   String get levelAdvanced => '숙련자';
@@ -1882,7 +1882,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get premiumBadge => '프리미엄';
+  String get premiumBadge => 'Pro';
 
   @override
   String get manageRoutines => '루틴 관리';
@@ -2004,7 +2004,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get approachingLimit => '한도에 가까워요';
 
   @override
-  String get overLimit => '한도 초과, HGH에 영향을 줘요';
+  String get overLimit => '한도 초과, 성장호르몬에 영향을 줘요';
 
   @override
   String get resetToday => '오늘 기록 초기화';
@@ -2025,7 +2025,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get stressStressedLabel => '스트레스 받아요';
 
   @override
-  String get stressVeryStressedLabel => '스트레스 많아요, 코르티솔이 HGH를 막아요';
+  String get stressVeryStressedLabel => '스트레스 많아요, 코르티솔이 성장호르몬을 막아요';
 
   @override
   String get stressTapToLog => '눌러서 오늘 기분을 기록해요';
@@ -2065,13 +2065,14 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get wellnessInfoBody =>
-      '카페인은 깊은 잠을 방해하는데, 성장호르몬(HGH)은 대부분 깊은 잠 동안 나와요. 만성 스트레스는 코르티솔을 높여 HGH를 직접 억제해요. 일기를 쓰면 성장에 도움이 되는 습관을 꾸준히 지키기 쉬워져요.';
+      '카페인은 깊은 잠을 방해하는데, 성장호르몬(HGH)은 대부분 깊은 잠 동안 나와요. 만성 스트레스는 코르티솔을 높여 성장호르몬을 직접 억제해요. 일기를 쓰면 성장에 도움이 되는 습관을 꾸준히 지키기 쉬워져요.';
 
   @override
   String get wellnessInfoGotIt => '알겠어요';
 
   @override
-  String get insightCaffeineHigh => '이번 주 카페인이 많아요. 더 좋은 잠과 HGH를 위해 조금 줄여 봐요.';
+  String get insightCaffeineHigh =>
+      '이번 주 카페인이 많아요. 더 좋은 잠과 성장호르몬을 위해 조금 줄여 봐요.';
 
   @override
   String get insightStressHigh => '이번 주 스트레스가 높아요. 호흡 운동을 해 봐요. 코르티솔은 성장을 막아요.';
@@ -2235,7 +2236,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get postureChinTucks => '턱 당기기';
 
   @override
-  String get postureChinTucksDesc => '거북목을 바로잡아요 — 10회 x 3세트.';
+  String get postureChinTucksDesc => '거북목을 바로잡아요. 10회 x 3세트.';
 
   @override
   String get postureDeadbug => '데드버그';
@@ -2385,7 +2386,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get animHintIgf1 => 'IGF-1 최적화';
 
   @override
-  String get animHintHghAmino => 'HGH 아미노산 원료';
+  String get animHintHghAmino => '성장호르몬 아미노산 원료';
 
   @override
   String get animHintCalciumAbsorption => '칼슘 흡수';
@@ -2412,7 +2413,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get animHintHghSurge => '고강도 트레이닝';
 
   @override
-  String get animHintPeakHgh => 'HGH 최대 분비 시간';
+  String get animHintPeakHgh => '성장호르몬 최대 분비 시간';
 
   @override
   String get animHintMelatonin => '멜라토닌 최적화';
@@ -2428,11 +2429,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get formMorningStretch =>
-      '목 돌리기로 시작해서 전신 스트레칭으로 넘어가요. 반동 없이 동작마다 20-30초 유지해요.';
+      '목 돌리기로 시작해서 전신 스트레칭으로 넘어가요. 반동 없이 동작마다 20~30초 유지해요.';
 
   @override
   String get formBarHanging =>
-      '철봉을 어깨너비로 잡고 몸의 힘을 뺀 뒤 어깨와 등이 늘어나는 것을 느껴 보세요. 몸을 흔들지 마세요.';
+      '철봉을 어깨너비로 잡고 몸의 힘을 뺀 뒤 어깨와 등이 늘어나는 걸 느껴 봐요. 몸은 흔들지 마요.';
 
   @override
   String get formCobraStretch =>
@@ -2447,7 +2448,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get formEveningYoga =>
-      '고양이-소, 아기 자세, 다운독, 전굴 같은 부드러운 자세를 해요. 깊게 숨 쉬며 자세마다 30-60초 유지해요.';
+      '고양이-소, 아기 자세, 다운독, 전굴 같은 부드러운 자세를 해요. 깊게 숨 쉬며 자세마다 30~60초 유지해요.';
 
   @override
   String get formSprintIntervals =>
@@ -2482,7 +2483,7 @@ class AppLocalizationsKo extends AppLocalizations {
       '거꾸리 기구나 중력 부츠를 써요. 살짝 기울인 각도로 시작해서 조금씩 늘려요. 시간은 짧게 해요.';
 
   @override
-  String get formProtein => '단백질을 3-4끼에 나눠 먹어요. 달걀, 닭고기, 생선, 유제품, 콩류를 챙겨요.';
+  String get formProtein => '단백질을 3~4끼에 나눠 먹어요. 달걀, 닭고기, 생선, 유제품, 콩류를 챙겨요.';
 
   @override
   String get formCalciumVitaminD =>
@@ -2497,7 +2498,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get formZincIntake =>
-      '붉은 고기, 호박씨, 병아리콩, 캐슈너트, 굴을 식단에 넣어요. 하루 8-11mg이 목표예요.';
+      '붉은 고기, 호박씨, 병아리콩, 캐슈너트, 굴을 식단에 넣어요. 하루 8~11mg이 목표예요.';
 
   @override
   String get formVitaminDSunlight =>
@@ -2509,7 +2510,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get formDailyCalories =>
-      '칼로리를 3-5끼에 나눠 먹고 아침은 거르지 마요. 빈 칼로리보다 자연식품을 먼저 챙겨요.';
+      '칼로리를 3~5끼에 나눠 먹고 아침은 거르지 마요. 빈 칼로리보다 자연식품을 먼저 챙겨요.';
 
   @override
   String get formQualitySleep =>
@@ -2521,7 +2522,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get formSleepEnvironment =>
-      '암막 커튼을 쓰고 방 온도는 18-20°C로 맞춰요. 빛이 나오는 건 모두 치우고 편한 매트리스와 베개를 써요.';
+      '암막 커튼을 쓰고 방 온도는 18~20°C로 맞춰요. 빛이 나오는 건 모두 치우고 편한 매트리스와 베개를 써요.';
 
   @override
   String get formPreSleepRoutine =>
@@ -2544,47 +2545,47 @@ class AppLocalizationsKo extends AppLocalizations {
       '어깨를 앞으로 15번, 뒤로 15번 돌려요. 이어서 가슴 여는 스트레칭을 20초 유지해요.';
 
   @override
-  String get sciMorningStretch => '아침 스트레칭은 밤사이 뻣뻣해진 몸을 풀고 근육을 깨워 줍니다';
+  String get sciMorningStretch => '아침 스트레칭은 밤사이 뻣뻣해진 몸을 풀고 근육을 깨워 줘요';
 
   @override
-  String get sciBarHanging => '매달리기는 어깨와 등을 늘려 주고 악력을 길러 줍니다. 키의 변화는 일시적입니다';
+  String get sciBarHanging => '매달리기는 어깨와 등을 늘려 주고 악력을 길러 줘요. 키의 변화는 일시적이에요';
 
   @override
-  String get sciCobraStretch => '코브라 스트레칭은 가슴을 열고 오래 앉아 생긴 뻣뻣함을 풀어 줍니다';
+  String get sciCobraStretch => '코브라 스트레칭은 가슴을 열고 오래 앉아 생긴 뻣뻣함을 풀어 줘요';
 
   @override
-  String get sciJumping => '충격이 있는 점프는 뼈에 자극을 주어 청소년기에 뼈를 튼튼하게 하는 데 도움이 됩니다';
+  String get sciJumping => '충격이 있는 점프는 뼈에 자극을 주어 청소년기에 뼈를 튼튼하게 하는 데 도움이 돼요';
 
   @override
   String get sciSwimmingBasketball =>
-      '수영과 농구는 체력, 협응력, 근력을 길러 주며 농구의 점프는 뼈를 튼튼하게 하는 데 도움이 됩니다';
+      '수영과 농구는 체력, 협응력, 근력을 길러 주며 농구의 점프는 뼈를 튼튼하게 하는 데 도움이 돼요';
 
   @override
-  String get sciEveningYoga => '저녁 요가는 마음을 가라앉히고 잠들기 전 근육을 풀어 줍니다';
+  String get sciEveningYoga => '저녁 요가는 마음을 가라앉히고 잠들기 전 근육을 풀어 줘요';
 
   @override
-  String get sciSprintIntervals => '짧은 전력 질주와 회복 걷기는 체력과 다리 힘을 길러 줍니다';
+  String get sciSprintIntervals => '짧은 전력 질주와 회복 걷기는 체력과 다리 힘을 길러 줘요';
 
   @override
-  String get sciHiitWorkout => '고강도 인터벌 트레이닝은 체력과 근력을 길러 줍니다';
+  String get sciHiitWorkout => '고강도 인터벌 트레이닝은 체력과 근력을 길러 줘요';
 
   @override
-  String get sciSquats => '맨몸 스쿼트는 다리와 자세를 받쳐 주는 근육을 강화합니다';
+  String get sciSquats => '맨몸 스쿼트는 다리와 자세를 받쳐 주는 근육을 강화해요';
 
   @override
   String get sciDeadliftStretch => '유연한 햄스트링과 더 튼튼한 등을 위한 데드리프트 스트레칭';
 
   @override
-  String get sciOverheadPress => '오버헤드 프레스는 어깨와 자세 근육을 강화합니다';
+  String get sciOverheadPress => '오버헤드 프레스는 어깨와 자세 근육을 강화해요';
 
   @override
-  String get sciSkippingRope => '반복적인 줄넘기는 다리뼈에 자극을 주어 뼈를 튼튼하게 하는 데 도움이 됩니다';
+  String get sciSkippingRope => '반복적인 줄넘기는 다리뼈에 자극을 주어 뼈를 튼튼하게 하는 데 도움이 돼요';
 
   @override
   String get sciPilatesCore => '코어 근력은 척추 정렬과 자세를 받쳐 줘요';
 
   @override
-  String get sciInversionHang => '거꾸로 매달리기는 등 근육을 풀어 줄 수 있습니다. 키의 변화는 일시적입니다';
+  String get sciInversionHang => '거꾸로 매달리기는 등 근육을 풀어 줄 수 있어요. 키의 변화는 일시적이에요';
 
   @override
   String get sciProtein => '단백질은 뼈와 근육 성장에 꼭 필요한 아미노산을 줘요. 특히 급성장기에 중요해요';
@@ -2613,7 +2614,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get sciQualitySleep =>
-      '하루 성장호르몬의 70-80%는 깊은 잠 단계에서 나와요. 특히 밤 10시~새벽 2시 사이예요';
+      '하루 성장호르몬의 70~80%는 깊은 잠 단계에서 나와요. 특히 밤 10시~새벽 2시 사이예요';
 
   @override
   String get sciNoScreen =>
@@ -2626,7 +2627,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get sciPreSleepRoutine => '자기 전 루틴을 꾸준히 하면 깊은 잠의 질이 23% 좋아져요';
 
   @override
-  String get sciPostureCheck => '자세를 바로 잡으면 겉보기 키가 바로 2-3 cm 커지고 척추 압박도 막아 줘요';
+  String get sciPostureCheck => '자세를 바로 잡으면 겉보기 키가 바로 2~3 cm 커지고 척추 압박도 막아 줘요';
 
   @override
   String get sciWallStand =>
@@ -2636,7 +2637,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get sciNeckStretches => '목 스트레칭은 압박을 풀고 목뼈 정렬을 개선해요';
 
   @override
-  String get sciShoulderRolls => '어깨를 열면 굽은 자세가 펴져서 겉보기 키가 1-2cm 커질 수 있어요';
+  String get sciShoulderRolls => '어깨를 열면 굽은 자세가 펴져서 겉보기 키가 1~2cm 커질 수 있어요';
 
   @override
   String get muscleSpine => '척추';
@@ -2798,16 +2799,16 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get healthDisclaimerBody =>
-      'BeTaller는 일반적인 건강·운동 가이드를 제공해요. 결과는 나이, 유전, 개인 요인에 따라 달라요. 이 앱은 의학적 조언을 제공하지 않아요. 운동은 자연스러운 습관을 통한 자세 개선, 척추 건강, 성장호르몬 지원에 초점을 맞춰요. 새로운 운동이나 식단을 시작하기 전에 의료 전문가와 상담해요. 성장판이 닫힌 뒤(보통 18-25세)의 키 변화는 주로 자세 개선에서 와요.';
+      'BeTaller는 일반적인 건강·운동 가이드를 제공해요. 결과는 나이, 유전, 개인 요인에 따라 달라요. 이 앱은 의학적 조언을 제공하지 않아요. 운동은 자연스러운 습관을 통한 자세 개선, 척추 건강, 성장호르몬 지원에 초점을 맞춰요. 새로운 운동이나 식단을 시작하기 전에 의료 전문가와 상담해요. 성장판이 닫힌 뒤(보통 18~25세)의 키 변화는 주로 자세 개선에서 와요.';
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return '오늘 단백질을 최소 ${grams}g 먹어요 — 몸무게로 계산했어요.';
+    return '오늘 단백질을 최소 ${grams}g 먹어요. 몸무게로 계산했어요.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return '오늘 물을 최소 ${liters}L 마셔요 — 몸무게로 계산했어요.';
+    return '오늘 물을 최소 ${liters}L 마셔요. 몸무게로 계산했어요.';
   }
 
   @override
@@ -2817,7 +2818,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return '오늘 비타민 D를 $iu IU 챙겨요 — 햇볕, 음식, 영양제로요.';
+    return '오늘 비타민 D를 $iu IU 챙겨요. 햇볕, 음식, 영양제로요.';
   }
 
   @override
@@ -2845,7 +2846,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get supplementZincName => '아연';
 
   @override
-  String get supplementZincDose => '8-11mg';
+  String get supplementZincDose => '8~11mg';
 
   @override
   String get supplementZincBenefit => '성장호르몬 생성에 핵심인 미네랄이에요';
@@ -2854,7 +2855,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get supplementMagnesiumName => '마그네슘';
 
   @override
-  String get supplementMagnesiumDose => '300-400mg';
+  String get supplementMagnesiumDose => '300~400mg';
 
   @override
   String get supplementMagnesiumBenefit => '성장호르몬이 가장 많이 나오는 깊은 잠 단계를 도와요';
@@ -2863,7 +2864,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get supplementCalciumName => '칼슘';
 
   @override
-  String get supplementCalciumDose => '1,000-1,300mg';
+  String get supplementCalciumDose => '1,000~1,300mg';
 
   @override
   String get supplementCalciumBenefit => '뼈 밀도와 성장판의 핵심 재료예요';
@@ -3123,13 +3124,13 @@ class AppLocalizationsKo extends AppLocalizations {
   String get notifSleepTitle => '😴 잘 시간이에요!';
 
   @override
-  String get notifSleepBody => '성장호르몬은 밤 10시~새벽 2시에 가장 많이 나와요. 휴대폰 내려놓아요!';
+  String get notifSleepBody => '성장호르몬은 밤 10시~새벽 2시에 가장 많이 나와요. 휴대폰을 내려놔요!';
 
   @override
   String get notifPostureTitle => '🧍 자세 체크!';
 
   @override
-  String get notifPostureBody => '등은 곧게, 어깨는 뒤로. 바른 자세 = 2-3 cm 차이!';
+  String get notifPostureBody => '등은 곧게, 어깨는 뒤로. 바른 자세 = 2~3 cm 차이!';
 
   @override
   String get notifVitaminDTitle => '☀️ 비타민 D 시간!';
@@ -3153,7 +3154,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get notifJumpTitle => '🦘 점프 시간!';
 
   @override
-  String get notifJumpBody => '점프는 뼈를 튼튼하게 하는 데 도움이 됩니다. 3 x 20회 해보세요!';
+  String get notifJumpBody => '점프는 뼈를 튼튼하게 하는 데 도움이 돼요. 3 x 20회 해 봐요!';
 
   @override
   String get notifCalciumTitle => '🥛 칼슘 시간!';
@@ -3236,7 +3237,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'cm — 내 가능성이 잠겨 있어요';
+  String get paywallStat1 => 'cm, 내 가능성이 잠겨 있어요';
 
   @override
   String get paywallTitle1 => '몇 cm나\n더 클 수 있을까요?';
@@ -3257,10 +3258,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get paywallTitle2 => '내 플랜이\n준비됐어요';
 
   @override
-  String get paywallBullet2a => '매일 아침 8분 — 내 척추에 맞춘 루틴';
+  String get paywallBullet2a => '매일 아침 8분, 내 척추에 맞춘 루틴';
 
   @override
-  String get paywallBullet2b => '수면, 영양, 물 — 모두 기록';
+  String get paywallBullet2b => '수면, 영양, 물 모두 기록';
 
   @override
   String get paywallBullet2c => '매일 한 걸음 더 가까이, 연속 기록을 지켜요';
@@ -3272,28 +3273,28 @@ class AppLocalizationsKo extends AppLocalizations {
   String get paywallTitle3 => '내 성장을\n기록해요';
 
   @override
-  String get paywallBullet3a => '매달 측정 — 성장을 내 눈으로 확인해요';
+  String get paywallBullet3a => '매달 측정하고 성장을 내 눈으로 확인해요';
 
   @override
   String get paywallBullet3b => '자세 분석으로 지금 바로 2 cm 더';
 
   @override
-  String get paywallBullet3c => '변화 사진 — 차이가 보일 거예요';
+  String get paywallBullet3c => '변화 사진으로 차이가 보일 거예요';
 
   @override
-  String get paywallStat4 => '데일리 프로그램 — 레벨 업 중';
+  String get paywallStat4 => '데일리 프로그램, 레벨 업 중';
 
   @override
   String get paywallTitle4 => '매일 더\n강해져요';
 
   @override
-  String get paywallBullet4a => 'XP를 모으고 레벨을 열어요 — 습관이 게임이 돼요';
+  String get paywallBullet4a => 'XP를 모으고 레벨을 열어요. 습관이 게임이 돼요';
 
   @override
   String get paywallBullet4b => '목표에 닿은 사람들은 이 길을 거쳤어요';
 
   @override
-  String get paywallBullet4c => '지금 시작해요 — 첫 주 무료';
+  String get paywallBullet4c => '지금 시작해요. 첫 주 무료';
 
   @override
   String get paywallRestore => '이전 구매 내역이 없어요';
@@ -3434,7 +3435,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get tourHomeTrackDesc => '하루 물과 수면을 여기서 몇 초 만에 기록해요.';
 
   @override
-  String get tourPlanTabsTitle => '세 개의 탭: 오늘, 꾸준함, 영양';
+  String get tourPlanTabsTitle => '세 가지 보기: 오늘, 꾸준함, 영양';
 
   @override
   String get tourPlanTabsDesc => '데일리 루틴, 주간 프로그램, 영양 플랜이 모두 여기 있어요.';
@@ -3707,7 +3708,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String resultRange(String min, String max) {
-    return '예상 범위: $min ~ $max';
+    return '예상 범위: $min~$max';
   }
 
   @override
@@ -3827,7 +3828,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get heightPotentialFading => '내 키 가능성에 대한';
 
   @override
-  String get fadingAway => '사실들..';
+  String get fadingAway => '사실들';
 
   @override
   String get painHookDesc =>
@@ -3844,7 +3845,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get painGeneticTag => '분석';
 
   @override
-  String get painSleepTitle => '수면 루틴을 최적화해요';
+  String get painSleepTitle => '수면 습관을 바로잡아요';
 
   @override
   String get painSleepDesc =>
@@ -3854,11 +3855,11 @@ class AppLocalizationsKo extends AppLocalizations {
   String get painSleepTag => '기록';
 
   @override
-  String get painPostureTitle => '자세로 지금 바로 센티미터 얻기';
+  String get painPostureTitle => '자세로 지금 바로 몇 cm 더';
 
   @override
   String get painPostureDesc =>
-      '바른 자세만으로 바로 1.5-3 cm가 늘어 보일 수 있어요. BeTaller의 데일리 자세 루틴으로 몇 주 만에 몸에 익혀요.';
+      '바른 자세만으로 바로 1.5~3 cm가 늘어 보일 수 있어요. BeTaller의 데일리 자세 루틴으로 몇 주 만에 몸에 익혀요.';
 
   @override
   String get painPostureTag => '자세';
@@ -3868,7 +3869,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get painExerciseDesc =>
-      '아침 스트레칭, 매달리기, 척추 루틴: BeTaller가 준비하고 일정까지 짜 뒀어요. 하루 8-12분이면 돼요.';
+      '아침 스트레칭, 매달리기, 척추 루틴: BeTaller가 준비하고 일정까지 짜 뒀어요. 하루 8~12분이면 돼요.';
 
   @override
   String get painExerciseTag => '루틴';
@@ -3905,7 +3906,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get whenWereYouBorn => '언제 태어났어요?';
 
   @override
-  String get heightAndWeight => '키 & 몸무게';
+  String get heightAndWeight => '키와 몸무게';
 
   @override
   String get parentsHeight => '부모님 키';
@@ -3992,7 +3993,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get chartFact1Desc => '습관으로 바꿀 수 있는\n키의 비율';
 
   @override
-  String get chartFact2Pct => '9-10h';
+  String get chartFact2Pct => '9~10h';
 
   @override
   String get chartFact2Desc => '이상적인 수면이\n성장호르몬을 높여요';
@@ -4010,10 +4011,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get didYouKnowFact1 => '하루 습관이 키의 30%에 영향을 줘요';
 
   @override
-  String get didYouKnowFact2 => '척추 압박이 키를 1.5-3 cm 빼앗아요';
+  String get didYouKnowFact2 => '척추 압박이 키를 1.5~3 cm 빼앗아요';
 
   @override
-  String get didYouKnowFact3 => '잠이 부족하면 HGH가 70% 줄어요';
+  String get didYouKnowFact3 => '잠이 부족하면 성장호르몬이 70% 줄어요';
 
   @override
   String get transformJourneyBegins => '나의 변화 여정이\n시작돼요';
@@ -4046,7 +4047,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get month3Title => '3개월 차';
 
   @override
-  String get month3Desc => '평균 +1.5–2.5 cm, 근육 발달';
+  String get month3Desc => '평균 +1.5~2.5 cm, 근육 발달';
 
   @override
   String get month6Label => '6개월';
@@ -4143,7 +4144,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get tapLabel => '탭';
+  String get tapLabel => '누르기';
 
   @override
   String kcalPer100g(int calories) {
@@ -4322,7 +4323,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String chartPotential(String height) {
-    return '가능성 $height';
+    return '예측 $height';
   }
 
   @override
@@ -4653,12 +4654,12 @@ class AppLocalizationsKo extends AppLocalizations {
       other: '$days일',
       one: '$days일',
     );
-    return '벽 셀프 체크 $raw/90, $_temp0 전';
+    return '벽 셀프 체크 $raw/100, $_temp0 전';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return '벽 셀프 체크 $raw/90, 오늘';
+    return '벽 셀프 체크 $raw/100, 오늘';
   }
 
   @override
@@ -4687,7 +4688,7 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => '30일 이상 간격을 둔 측정 2개가 필요해요.';
+  String get anBGrowthNone => '6개월쯤 간격을 둔 측정 2번이 필요해요.';
 
   @override
   String get anBGrowthAdult => '성장판은 보통 21세쯤 닫혀서 성장 속도는 반영되지 않아요.';
@@ -4923,7 +4924,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get pgEmptyBody =>
-      '2주마다 한 장, 같은 자세, 같은 장소에서 키와 함께 찍어요. 몇 달 뒤엔 1일 차와 오늘을 슬라이드로 비교할 수 있어요.';
+      '2주마다 한 장, 같은 자세, 같은 장소에서 키와 함께 찍어요. 몇 달 뒤엔 1일차와 오늘을 슬라이드로 비교할 수 있어요.';
 
   @override
   String get pgTakeFirstPhoto => '첫 사진 찍기';
@@ -4938,7 +4939,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String pgDayN(int n) {
-    return '$n일 차';
+    return '$n일차';
   }
 
   @override
@@ -5137,7 +5138,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String pgWeekRange(String start, String end) {
-    return '$start ~ $end';
+    return '$start~$end';
   }
 
   @override
@@ -5216,16 +5217,16 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String pgPotentialAt(String height) {
-    return '가능성 $height';
+    return '예측 $height';
   }
 
   @override
   String pgToPotential(String cm) {
-    return '예상 가능성까지 $cm 남았어요.';
+    return '예상 키까지 $cm 남았어요.';
   }
 
   @override
-  String get pgPotentialReached => '예상 가능성에 도달했어요. 자세 운동으로 보이는 키를 더 늘릴 수 있어요.';
+  String get pgPotentialReached => '예상 키에 도달했어요. 자세 운동으로 보이는 키를 더 늘릴 수 있어요.';
 
   @override
   String get pgHabitsToday => '오늘 기록';
@@ -5304,7 +5305,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String plDeleteRoutineQ(String name) {
-    return '\"$name\"을(를) 삭제할까요?';
+    return '“$name” 루틴을 삭제할까요?';
   }
 
   @override
@@ -5365,7 +5366,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String plProgramDayOf(int day, int total) {
-    return '$total일 중 $day일 차';
+    return '$total일 중 $day일차';
   }
 
   @override
@@ -5376,7 +5377,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String plNextDayTomorrow(int day) {
-    return '$day일 차는 내일 열려요. 휴식도 성장의 일부예요.';
+    return '$day일차는 내일 열려요. 휴식도 성장의 일부예요.';
   }
 
   @override
@@ -5395,7 +5396,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String plDayCompleteToast(int day) {
-    return '$day일 차 완료';
+    return '$day일차 완료';
   }
 
   @override
@@ -5421,12 +5422,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String plDayLocked(int day) {
-    return '먼저 $day일 차를 끝내요';
+    return '먼저 $day일차를 끝내요';
   }
 
   @override
   String plCurrentDay(int day) {
-    return '$day일 차';
+    return '$day일차';
   }
 
   @override
@@ -5719,12 +5720,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String pwYouLine(String now, String potential) {
-    return '나: $now → 가능성 $potential';
+    return '나: $now → 예측 $potential';
   }
 
   @override
   String pwExampleLine(String now, String potential) {
-    return '예시: $now → 가능성 $potential';
+    return '예시: $now → 예측 $potential';
   }
 
   @override
@@ -5766,7 +5767,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get tv3ChartTitle => '내 곡선 지켜보기';
 
   @override
-  String get tv3ChartDesc => '1-2주마다 측정하고 선이 내 가능성을 향해 올라가는 걸 봐요.';
+  String get tv3ChartDesc => '1~2주마다 측정하고 선이 내 가능성을 향해 올라가는 걸 봐요.';
 
   @override
   String get tv3ScoreTitle => '나의 BeTaller 점수';
@@ -5928,7 +5929,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get obFixExercises => '영상으로 한 단계씩 따라 하는 동작';
 
   @override
-  String get obFixMotivation => '계속하게 만드는 연속 기록과 레벨';
+  String get obFixMotivation => '연속 기록과 레벨이 계속하게 도와줘요';
 
   @override
   String get obFixBedtime => '수면 목표와 취침 알림';
@@ -6428,11 +6429,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String nSleepHookTitle(String name) {
-    return '폰 내려놔요, $name';
+    return '휴대폰 내려놔요, $name';
   }
 
   @override
-  String get nSleepHookTitleNoName => '폰 내려놔요';
+  String get nSleepHookTitleNoName => '휴대폰 내려놔요';
 
   @override
   String get nMeasureHookTitle => '이번 주에 키 컸어요?';
@@ -6461,7 +6462,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String hkHabits(String gain) {
-    return '예측 중 $gain은(는) 습관에 달려 있어요';
+    return '예측 중 $gain는 습관에 달려 있어요';
   }
 
   @override
@@ -6470,10 +6471,10 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get hkPredictionUpdated => '예측이 방금 업데이트됐어요. 탭해서 확인하세요.';
+  String get hkPredictionUpdated => '예측이 방금 업데이트됐어요. 눌러서 확인해요.';
 
   @override
-  String get hkMeasureDue => '차트가 이번 주 수치를 기다리고 있어요';
+  String get hkMeasureDue => '그래프가 이번 주 숫자를 기다리고 있어요';
 
   @override
   String get hkLeaveTitle => '플랜이 준비됐어요. 열어 보지 않고 나갈까요?';
@@ -6605,7 +6606,7 @@ class AppLocalizationsKo extends AppLocalizations {
       '사진에서는 자세가 키를 가장 크게 바꿔요. 앱에서 전후 사진도 비교할 수 있어요.';
 
   @override
-  String get obReplyWhyPotential => '좋아요. 질문 몇 개만 더 하면 잠재력을 계산해 드릴게요.';
+  String get obReplyWhyPotential => '좋아요. 질문 몇 개만 더 하면 가능성을 계산해 드릴게요.';
 
   @override
   String get obReplyWorkoutLow => '괜찮아요. 플랜은 짧은 운동으로 시작하고, 대부분 15분 안팎이에요.';
@@ -6657,7 +6658,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get obParentsSub => '키의 대부분은 부모님에게서 물려받아요. 이 두 숫자가 예측의 기준이에요.';
 
   @override
-  String get obSleepSub => '성장 호르몬은 대부분 깊은 잠을 잘 때 나와요.';
+  String get obSleepSub => '성장호르몬은 대부분 깊은 잠을 잘 때 나와요.';
 
   @override
   String obDreamDelta(String delta) {
@@ -6669,21 +6670,21 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String obEthReplyHigh(String avg) {
-    return '이 배경의 성인 평균은 $avg로 세계 평균보다 높아요. 잠재력이 아주 높아요!';
+    return '이 배경의 성인 평균은 $avg로 세계 평균보다 높아요. 클 가능성이 아주 높아요!';
   }
 
   @override
   String obEthReplyMid(String avg) {
-    return '이 배경의 성인 평균은 약 $avg예요. 잠재력이 높고, 좋은 습관이면 평균을 넘을 수 있어요.';
+    return '이 배경의 성인 평균은 약 $avg예요. 가능성이 높고, 좋은 습관이면 평균을 넘을 수 있어요.';
   }
 
   @override
   String obEthReplyRising(String avg) {
-    return '이 배경의 성인 평균은 약 $avg이고, 최근 세대에서 빠르게 올라가고 있어요. 잠재력이 생각보다 높을 수 있어요.';
+    return '이 배경의 성인 평균은 약 $avg이고, 최근 세대에서 빠르게 올라가고 있어요. 가능성이 생각보다 높을 수 있어요.';
   }
 
   @override
-  String get obEthReplyNoAnswer => '괜찮아요. 부모님과 본인의 수치로 계산해요.';
+  String get obEthReplyNoAnswer => '괜찮아요. 부모님과 내 수치로 계산해요.';
 
   @override
   String obEthAbove(String avg, String you) {
@@ -6715,10 +6716,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get obUnknownPlanned => '괜찮아요, 저희가 대신 계획해 드릴게요. 언제든 바꿀 수 있어요.';
 
   @override
-  String get obReplyWeCalc => '걱정 마세요, 이건 이미 저희가 계산하고 있어요.';
+  String get obReplyWeCalc => '걱정 마요, 이건 이미 저희가 계산하고 있어요.';
 
   @override
-  String get obGoalDaysTitle => '정말 언제까지 키가 크고 싶어요?';
+  String get obGoalDaysTitle => '언제까지 키가 크고 싶어요?';
 
   @override
   String get obGoalDaysSub => '목표에 기한을 정해 봐요.';
@@ -6752,10 +6753,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get obReplyGoalOpen => '그게 가장 올바른 생각이에요. 몸이 허락하는 만큼, 저희가 매일 함께할게요.';
 
   @override
-  String get tv4TrackTitle => '물과 수면, 탭 한 번으로';
+  String get tv4TrackTitle => '물과 수면을 한 번에 기록';
 
   @override
-  String get tv4TrackDesc => '하루 목표량은 나이와 체중에 맞춰 정해져요. 할 때마다 체크해요.';
+  String get tv4TrackDesc => '하루 목표량은 나이와 몸무게에 맞춰 정해져요. 할 때마다 체크해요.';
 
   @override
   String get tv4PhotosTitle => '비포 애프터 사진';
@@ -6767,19 +6768,19 @@ class AppLocalizationsKo extends AppLocalizations {
   String get tv4PostureTitle => '카메라로 자세 체크';
 
   @override
-  String get tv4PostureDesc => '서 있는 자세에 점수를 매기고 무엇을 고칠지 알려줘요.';
+  String get tv4PostureDesc => '서 있는 자세에 점수를 매기고 무엇을 고칠지 알려 줘요.';
 
   @override
   String get tv4ReportTitle => '나의 주간 리포트';
 
   @override
-  String get tv4ReportDesc => '운동, 수면, 식단을 매주 한 페이지로 보여줘요.';
+  String get tv4ReportDesc => '운동, 수면, 식단을 매주 한 페이지로 보여 줘요.';
 
   @override
   String get tv4BreakdownTitle => '점수를 올리는 것';
 
   @override
-  String get tv4BreakdownDesc => '요소별 비중과 다음 단계를 보여줘요.';
+  String get tv4BreakdownDesc => '요소별 비중과 다음 단계를 보여 줘요.';
 
   @override
   String get reminderProTitle => '알림은 Pro에 포함돼요';
@@ -6788,7 +6789,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get reminderProDesc => '운동, 식사, 수면 시간에 맞춰 알려드려요.';
 
   @override
-  String get nFw1Title => '2일 차, 새로운 동작';
+  String get nFw1Title => '2일차, 새로운 동작';
 
   @override
   String get nFw1Body => '오늘 운동은 어제와 달라요. 몇 분이면 끝나요.';
@@ -6839,7 +6840,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get nPmFirstBody =>
-      '맞춤 식단이 준비됐어요. 내키지 않으면 매크로와 필요한 영양소도 준비돼 있어요. 첫 끼는 절대 거르지 마세요.';
+      '맞춤 식단이 준비됐어요. 내키지 않으면 매크로와 필요한 영양소도 준비돼 있어요. 첫 끼는 거르지 마요.';
 
   @override
   String nPmMealTitle(String name, int n) {
@@ -6853,7 +6854,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return '단백질 $protein g, 칼슘 $calcium mg. 이번 끼니는 절대 거르지 마세요.';
+    return '단백질 $protein g, 칼슘 $calcium mg. 이번 끼니는 거르지 마요.';
   }
 
   @override
@@ -6861,12 +6862,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String nPmWaterBody(String name, String liters) {
-    return '$name, 하루 동안 물 마시는 거 잊지 마세요. 하루 목표: $liters.';
+    return '$name, 하루 동안 물 마시는 거 잊지 마요. 하루 목표: $liters.';
   }
 
   @override
   String nPmWaterBodyNoName(String liters) {
-    return '하루 동안 물 마시는 거 잊지 마세요. 하루 목표: $liters.';
+    return '하루 동안 물 마시는 거 잊지 마요. 하루 목표: $liters.';
   }
 
   @override
@@ -6878,15 +6879,15 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get nPmHabitTitle => '틈틈이 줄넘기와 스트레칭을 조금 해 보세요';
+  String get nPmHabitTitle => '틈틈이 줄넘기와 스트레칭을 조금 해 봐요';
 
   @override
   String nPmHabitBody(String name) {
-    return '$name, 이 작은 습관들을 잊지 마세요.';
+    return '$name, 이 작은 습관들을 잊지 마요.';
   }
 
   @override
-  String get nPmHabitBodyNoName => '이 작은 습관들을 잊지 마세요.';
+  String get nPmHabitBodyNoName => '이 작은 습관들을 잊지 마요.';
 
   @override
   String nPmSleepTitle(String name) {
@@ -6926,7 +6927,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get libWeights => '웨이트';
 
   @override
-  String get libWeightsNote => '덤벨이나 밴드가 필요해요. 모든 횟수를 바른 자세로 끝낼 수 있는 무게를 고르세요.';
+  String get libWeightsNote => '덤벨이나 밴드가 필요해요. 모든 횟수를 바른 자세로 끝낼 수 있는 무게를 골라요.';
 
   @override
   String get plFoodTurkey => '칠면조 가슴살';
@@ -6973,7 +6974,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get mgTip2 => '정면을 보고 머리 위에 책을 평평하게 올려요.';
 
   @override
-  String get mgTip3 => '아침에 재세요. 키는 낮 동안 조금 줄어들어요.';
+  String get mgTip3 => '아침에 재요. 키는 낮 동안 조금 줄어들어요.';
 
   @override
   String get mgLater => '오늘은 잴 수 없어요';
@@ -7000,7 +7001,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get paWorkoutTime => '운동 시간';
 
   @override
-  String get restoreDone => '구매가 복원되었어요.';
+  String get restoreDone => '구매가 복원됐어요.';
 
   @override
   String get planPlaceTitle => '운동하는 곳';

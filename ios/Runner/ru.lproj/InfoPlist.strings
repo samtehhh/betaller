@@ -1,0 +1,4 @@
+CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller использует камеру, чтобы снимать фото прогресса и осанки.";
+NSPhotoLibraryUsageDescription = "BeTaller открывает медиатеку, чтобы вы могли выбрать фото прогресса или осанки.";
+NSPhotoLibraryAddUsageDescription = "BeTaller открывает медиатеку, чтобы вы могли выбрать фото прогресса или осанки.";

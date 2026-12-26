@@ -29,7 +29,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get disciplineCompleteDay => 'Hoàn thành ngày';
+  String get disciplineCompleteDay => 'Hoàn thành ngày này';
 
   @override
   String disciplineDayN(int n) {
@@ -327,17 +327,17 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String waterHalfNotReached(String amount) {
-    return 'Hôm nay bạn chưa uống được nửa mục tiêu. Uống thêm ${amount}L nhé.';
+    return 'Hôm nay bạn chưa uống được nửa mục tiêu. Uống thêm $amount L nhé.';
   }
 
   @override
   String waterAlmostDone(String amount) {
-    return 'Còn ${amount}L nữa là đạt mục tiêu nước. Sắp xong rồi!';
+    return 'Còn $amount L nữa là đạt mục tiêu nước. Sắp xong rồi!';
   }
 
   @override
   String bmiLow(String bmi) {
-    return 'BMI của bạn là $bmi — hơi thấp. Hãy ăn thêm protein và calo.';
+    return 'BMI của bạn là $bmi, hơi thấp. Hãy ăn thêm protein và calo.';
   }
 
   @override
@@ -348,7 +348,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String bmiHigh(String bmi) {
-    return 'BMI của bạn là $bmi — hơi cao. Tập trung ăn uống lành mạnh nhé.';
+    return 'BMI của bạn là $bmi, hơi cao. Tập trung ăn uống lành mạnh nhé.';
   }
 
   @override
@@ -362,7 +362,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String sleepInsufficient(String current, String missing) {
-    return 'Hôm nay bạn ngủ $current giờ — thiếu $missing giờ. Đi ngủ sớm hơn nhé!';
+    return 'Hôm nay bạn ngủ $current giờ, thiếu $missing giờ. Đi ngủ sớm hơn nhé!';
   }
 
   @override
@@ -566,7 +566,7 @@ class AppLocalizationsVi extends AppLocalizations {
       locale: localeName,
       other: '$days ngày',
     );
-    return 'Tốt nhất: $_temp0';
+    return 'Dài nhất: $_temp0';
   }
 
   @override
@@ -625,7 +625,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get reminderBuiltIn => 'Lời nhắc có sẵn';
 
   @override
-  String get reminderYourOwn => 'Lời nhắc của bạn';
+  String get reminderYourOwn => 'Lời nhắc của riêng bạn';
 
   @override
   String get reminderAdd => 'Thêm lời nhắc';
@@ -686,7 +686,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get rateUs => 'Đánh giá app';
 
   @override
-  String get rateSubtitle => 'Thích app không? Cho tụi mình 5 sao nhé!';
+  String get rateSubtitle => 'Thích app không? Cho bọn mình 5 sao nhé!';
 
   @override
   String get share => 'Chia sẻ app';
@@ -702,7 +702,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get feedback => 'Góp ý';
 
   @override
-  String get feedbackSubtitle => 'Liên hệ tụi mình';
+  String get feedbackSubtitle => 'Liên hệ với bọn mình';
 
   @override
   String get resetData => 'Đặt lại toàn bộ dữ liệu';
@@ -783,7 +783,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get language => 'Ngôn ngữ';
 
   @override
-  String get languageSubtitle => 'Đổi ngôn ngữ ứng dụng';
+  String get languageSubtitle => 'Đổi ngôn ngữ app';
 
   @override
   String get onboardingTitle => 'BeTaller';
@@ -1017,7 +1017,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get routineProteinDesc =>
-      'Trứng, gà, cá, sữa. Ít nhất 1,5g/kg protein mỗi ngày.';
+      'Trứng, gà, cá, sữa. Ít nhất 1,5 g/kg protein mỗi ngày.';
 
   @override
   String get routineCalcium => 'Canxi & vitamin D';
@@ -1178,7 +1178,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get routineShoulderRollsDesc =>
-      'Mở vai sửa dáng gù về trước, trông có thể cao hơn 1-2cm.';
+      'Mở vai sửa dáng gù về trước, trông có thể cao hơn 1-2 cm.';
 
   @override
   String get achieveCommitment => 'Cam kết';
@@ -1312,11 +1312,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get quote11 => 'Thay đổi thì khó, nhưng hối tiếc còn khó hơn.';
 
   @override
-  String get quote12 => 'Cơ thể là ngôi đền, hãy chăm sóc nó.';
+  String get quote12 => 'Cơ thể là tài sản quý, hãy chăm sóc nó.';
 
   @override
   String get quote13 =>
-      'Đối thủ của bạn là chính bạn hôm qua. Vượt qua nó hôm nay!';
+      'Đối thủ của bạn là chính bạn của hôm qua. Hôm nay hãy vượt qua!';
 
   @override
   String get quote14 => 'BeTaller = Kiên nhẫn + Kỷ luật + Niềm tin';
@@ -1430,12 +1430,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String personalizedProtein(String amount) {
-    return 'Trứng, gà, cá, sữa. Ăn ít nhất ${amount}g protein mỗi ngày.';
+    return 'Trứng, gà, cá, sữa. Ăn ít nhất $amount g protein mỗi ngày.';
   }
 
   @override
   String personalizedWater(String amount) {
-    return 'Uống ít nhất ${amount}L nước mỗi ngày. Cần thiết cho trao đổi chất và tăng trưởng.';
+    return 'Uống ít nhất $amount L nước mỗi ngày. Cần thiết cho trao đổi chất và tăng trưởng.';
   }
 
   @override
@@ -1594,7 +1594,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return 'Kế hoạch hôm nay — $day';
+    return 'Kế hoạch hôm nay, $day';
   }
 
   @override
@@ -1823,7 +1823,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get levelLegend => 'Huyền thoại';
 
   @override
-  String get levelTitan => 'Người khổng lồ';
+  String get levelTitan => 'Titan';
 
   @override
   String get levelMythic => 'Thần thoại';
@@ -1906,26 +1906,26 @@ class AppLocalizationsVi extends AppLocalizations {
   String get performanceDashboard => 'BẢNG HIỆU SUẤT';
 
   @override
-  String get tierA => 'HẠNG A';
+  String get tierA => 'CẤP A';
 
   @override
-  String get tierB => 'HẠNG B';
+  String get tierB => 'CẤP B';
 
   @override
-  String get tierC => 'HẠNG C';
+  String get tierC => 'CẤP C';
 
   @override
-  String get tierD => 'HẠNG D';
+  String get tierD => 'CẤP D';
 
   @override
-  String get tierE => 'HẠNG E';
+  String get tierE => 'CẤP E';
 
   @override
-  String get maxTierReached => 'ĐÃ ĐẠT HẠNG CAO NHẤT';
+  String get maxTierReached => 'ĐÃ ĐẠT CẤP CAO NHẤT';
 
   @override
   String nextTierHint(String tier, String pts) {
-    return 'Hạng tiếp: $tier · cần +$pts điểm';
+    return 'Cấp tiếp: $tier · cần +$pts điểm';
   }
 
   @override
@@ -2290,7 +2290,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get postureChinTucks => 'Thu cằm';
 
   @override
-  String get postureChinTucksDesc => 'Sửa tư thế đầu đưa ra trước — 3×10 lần.';
+  String get postureChinTucksDesc => 'Sửa tư thế đầu đưa ra trước, 3×10 lần.';
 
   @override
   String get postureDeadbug => 'Deadbug';
@@ -2380,7 +2380,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get recipesIngredients => 'Nguyên liệu';
 
   @override
-  String get recipesInstructions => 'Hướng dẫn';
+  String get recipesInstructions => 'Cách làm';
 
   @override
   String get recipesClose => 'ĐÓNG';
@@ -2405,7 +2405,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get animHintHighImpact => 'Tác động mạnh lên xương';
 
   @override
-  String get animHintMetabolicBurst => 'Tập bùng nổ trao đổi chất';
+  String get animHintMetabolicBurst => 'Tập tăng trao đổi chất';
 
   @override
   String get animHintFullBodyStretch => 'Giãn cơ toàn thân buổi sáng';
@@ -2435,7 +2435,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get animHintSpinalDisc => 'Cấp nước cho đĩa đệm';
 
   @override
-  String get animHintCleanNutrition => 'Ăn uống sạch';
+  String get animHintCleanNutrition => 'Ăn uống lành mạnh';
 
   @override
   String get animHintIgf1 => 'Tối ưu IGF-1';
@@ -2556,7 +2556,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get formZincIntake =>
-      'Thêm thịt đỏ, hạt bí, đậu gà, hạt điều và hàu vào bữa ăn. Hướng tới 8-11mg mỗi ngày.';
+      'Thêm thịt đỏ, hạt bí, đậu gà, hạt điều và hàu vào bữa ăn. Hướng tới 8-11 mg mỗi ngày.';
 
   @override
   String get formVitaminDSunlight =>
@@ -2718,7 +2718,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get sciShoulderRolls =>
-      'Mở vai sửa dáng gù về trước, trông có thể cao hơn 1-2cm';
+      'Mở vai sửa dáng gù về trước, trông có thể cao hơn 1-2 cm';
 
   @override
   String get muscleSpine => 'Cột sống';
@@ -2864,7 +2864,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get rateApp => 'Đánh giá BeTaller';
 
   @override
-  String get rateAppSubtitle => 'Đánh giá của bạn giúp tụi mình phát triển!';
+  String get rateAppSubtitle => 'Đánh giá của bạn giúp bọn mình phát triển!';
 
   @override
   String get unitSystem => 'Hệ đơn vị';
@@ -2884,12 +2884,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Hôm nay nạp ít nhất ${grams}g protein — tính theo cân nặng của bạn.';
+    return 'Hôm nay nạp ít nhất $grams g protein, tính theo cân nặng của bạn.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Hôm nay uống ít nhất ${liters}L nước — tính theo cân nặng của bạn.';
+    return 'Hôm nay uống ít nhất $liters L nước, tính theo cân nặng của bạn.';
   }
 
   @override
@@ -2899,12 +2899,12 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Hôm nay nạp $iu IU vitamin D — từ ánh nắng, thức ăn hoặc thực phẩm bổ sung.';
+    return 'Hôm nay nạp $iu IU vitamin D, từ ánh nắng, thức ăn hoặc thực phẩm bổ sung.';
   }
 
   @override
   String routineZincAmountDesc(int mg) {
-    return 'Hôm nay nạp ${mg}mg kẽm để hỗ trợ tạo hormone tăng trưởng.';
+    return 'Hôm nay nạp $mg mg kẽm để hỗ trợ tạo hormone tăng trưởng.';
   }
 
   @override
@@ -2928,7 +2928,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supplementZincName => 'Kẽm';
 
   @override
-  String get supplementZincDose => '8-11mg';
+  String get supplementZincDose => '8-11 mg';
 
   @override
   String get supplementZincBenefit =>
@@ -2938,7 +2938,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supplementMagnesiumName => 'Magie';
 
   @override
-  String get supplementMagnesiumDose => '300-400mg';
+  String get supplementMagnesiumDose => '300-400 mg';
 
   @override
   String get supplementMagnesiumBenefit =>
@@ -2948,7 +2948,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supplementCalciumName => 'Canxi';
 
   @override
-  String get supplementCalciumDose => '1.000-1.300mg';
+  String get supplementCalciumDose => '1.000-1.300 mg';
 
   @override
   String get supplementCalciumBenefit =>
@@ -2958,7 +2958,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supplementOmega3Name => 'Omega-3';
 
   @override
-  String get supplementOmega3Dose => '1.000mg';
+  String get supplementOmega3Dose => '1.000 mg';
 
   @override
   String get supplementOmega3Benefit =>
@@ -2968,7 +2968,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get supplementCollagenName => 'Collagen + Vitamin C';
 
   @override
-  String get supplementCollagenDose => '10g + 500mg';
+  String get supplementCollagenDose => '10 g + 500 mg';
 
   @override
   String get supplementCollagenBenefit =>
@@ -3350,7 +3350,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'cm — tiềm năng của bạn đang bị khóa';
+  String get paywallStat1 => 'cm, tiềm năng của bạn đang bị khóa';
 
   @override
   String get paywallTitle1 => 'Bạn có thể cao\nthêm bao nhiêu cm?';
@@ -3374,10 +3374,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get paywallBullet2a =>
-      '8 phút mỗi sáng — thiết kế cho cột sống của bạn';
+      '8 phút mỗi sáng, thiết kế cho cột sống của bạn';
 
   @override
-  String get paywallBullet2b => 'Ngủ, dinh dưỡng, nước — theo dõi tất cả';
+  String get paywallBullet2b => 'Ngủ, dinh dưỡng, nước: theo dõi tất cả';
 
   @override
   String get paywallBullet2c => 'Mỗi ngày gần thêm một bước, đừng đứt chuỗi';
@@ -3389,29 +3389,29 @@ class AppLocalizationsVi extends AppLocalizations {
   String get paywallTitle3 => 'Theo dõi\nchiều cao';
 
   @override
-  String get paywallBullet3a => 'Đo hằng tháng — tận mắt thấy mình cao lên';
+  String get paywallBullet3a => 'Đo hằng tháng, tận mắt thấy mình cao lên';
 
   @override
   String get paywallBullet3b => 'Lấy lại 2 cm ngay với phân tích tư thế';
 
   @override
-  String get paywallBullet3c => 'Ảnh tiến độ — bạn sẽ thấy sự khác biệt';
+  String get paywallBullet3c => 'Ảnh tiến độ: bạn sẽ thấy sự khác biệt';
 
   @override
-  String get paywallStat4 => 'chương trình hằng ngày — lên cấp liên tục';
+  String get paywallStat4 => 'chương trình hằng ngày, lên cấp liên tục';
 
   @override
   String get paywallTitle4 => 'Mạnh hơn\nmỗi ngày';
 
   @override
   String get paywallBullet4a =>
-      'Kiếm XP, mở khóa cấp độ — thói quen thành trò chơi';
+      'Kiếm XP, mở khóa cấp độ: thói quen thành trò chơi';
 
   @override
   String get paywallBullet4b => 'Ai đạt được mục tiêu cũng từng đi qua đây';
 
   @override
-  String get paywallBullet4c => 'Bắt đầu ngay — tuần đầu miễn phí';
+  String get paywallBullet4c => 'Bắt đầu ngay, tuần đầu miễn phí';
 
   @override
   String get paywallRestore => 'Không tìm thấy giao dịch trước đó';
@@ -3430,13 +3430,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get paywallHeightDesc =>
-      'Tụi mình phân tích cùng lúc di truyền, lối sống và tư thế của bạn, rồi vẽ dự đoán theo từng năm. Không gì là cố định: mỗi bước bạn đi đều cập nhật nó.';
+      'Bọn mình phân tích cùng lúc di truyền, lối sống và tư thế của bạn, rồi vẽ dự đoán theo từng năm. Không gì là cố định: mỗi bước bạn đi đều cập nhật nó.';
 
   @override
   String get paywallGrowthUnit => 'năm nay';
 
   @override
-  String get paywallGrowthTitle => 'Tụi mình theo dõi chiều cao cùng bạn';
+  String get paywallGrowthTitle => 'Bọn mình theo dõi chiều cao cùng bạn';
 
   @override
   String get paywallGrowthDesc =>
@@ -3456,7 +3456,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get paywallReportUnit => 'thói quen đã xong';
 
   @override
-  String get paywallReportTitle => 'Mỗi tuần tụi mình cùng bạn nhìn lại';
+  String get paywallReportTitle => 'Mỗi tuần bọn mình cùng bạn nhìn lại';
 
   @override
   String get paywallReportDesc =>
@@ -3507,10 +3507,10 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get journeyStep1Desc =>
-      'Tụi mình lấy chiều cao, tuổi và lối sống của bạn, rồi tính tiềm năng.';
+      'Bọn mình lấy chiều cao, tuổi và lối sống của bạn, rồi tính tiềm năng.';
 
   @override
-  String get journeyStep2Title => 'Tham quan ứng dụng';
+  String get journeyStep2Title => 'Xem hướng dẫn app';
 
   @override
   String get journeyStep2Desc =>
@@ -3521,7 +3521,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get journeyStep3Desc =>
-      'Bạn thực hiện thói quen hằng ngày, tụi mình theo dõi tiến độ.';
+      'Bạn thực hiện thói quen hằng ngày, bọn mình theo dõi tiến độ.';
 
   @override
   String get journeyNow => 'BÂY GIỜ';
@@ -3593,7 +3593,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tourPlanWeekGoalsDesc =>
-      'Ngày hoàn hảo, buổi tập và lần đo tuần này cần làm, kể cả lần đo bắt buộc.';
+      'Ngày trọn vẹn, buổi tập và lần đo tuần này cần làm, kể cả lần đo bắt buộc.';
 
   @override
   String get tourPlanMonthGoalsTitle => 'Tháng này';
@@ -3760,13 +3760,13 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get journeyDataDoneSubtitle =>
-      'Đã có dữ liệu và tiềm năng của bạn. Tiếp theo là tham quan ứng dụng.';
+      'Đã có dữ liệu và tiềm năng của bạn. Tiếp theo là hướng dẫn dùng app.';
 
   @override
   String get journeyContinue => 'Tiếp tục';
 
   @override
-  String get journeyEnterApp => 'Vào ứng dụng';
+  String get journeyEnterApp => 'Vào app';
 
   @override
   String get journeyProgressLabel => 'Bắt đầu';
@@ -3953,7 +3953,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get introSubtitle1 =>
-      'Để tụi mình tính toàn bộ tiềm năng của bạn\ndựa trên di truyền, tuổi và lối sống.';
+      'Để bọn mình tính toàn bộ tiềm năng của bạn\ndựa trên di truyền, tuổi và lối sống.';
 
   @override
   String get introTitle2 => 'Mỗi ngày\ncao thêm một bước';
@@ -3990,7 +3990,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get heightPotentialFading => 'Sự thật về';
 
   @override
-  String get fadingAway => 'tiềm năng chiều cao..';
+  String get fadingAway => 'tiềm năng chiều cao';
 
   @override
   String get painHookDesc =>
@@ -4114,7 +4114,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get dreamHeightCalcSubtitle =>
-      'Dựa trên thông tin bạn nhập, tụi mình sẽ tính khả năng đạt được chiều cao này.';
+      'Dựa trên thông tin bạn nhập, bọn mình sẽ tính khả năng đạt được chiều cao này.';
 
   @override
   String get dreamHeightLabel => 'Chiều cao mơ ước';
@@ -4278,7 +4278,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get levelDesc3 => 'Vượt giới hạn';
 
   @override
-  String get levelDesc4 => 'Không đau, không tiến';
+  String get levelDesc4 => 'Có khổ mới có thành';
 
   @override
   String get levelDesc5 => 'Tư duy nhà vô địch';
@@ -4315,7 +4315,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String kcalPer100g(int calories) {
-    return '$calories kcal / 100g';
+    return '$calories kcal / 100 g';
   }
 
   @override
@@ -4395,7 +4395,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Mỗi lần đo hiện ngay trên đường cong.';
 
   @override
-  String get paywallSlideAnalysisTitle => 'Năm chỉ số, một hình';
+  String get paywallSlideAnalysisTitle => 'Năm tín hiệu, một hình';
 
   @override
   String get paywallSlideAnalysisCaption =>
@@ -4477,14 +4477,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obProteinSubtitle =>
-      'Con số ước chừng là đủ. Tụi mình sẽ lên kế hoạch dựa vào đó.';
+      'Con số ước chừng là đủ. Bọn mình sẽ lên kế hoạch dựa vào đó.';
 
   @override
   String get obCaloriesTitle => 'Trung bình mỗi ngày bạn nạp bao nhiêu calo?';
 
   @override
   String get obCaloriesSubtitle =>
-      'Ước tính là được; sau này mình cùng chỉnh cho chuẩn.';
+      'Ước tính là được; sau này bọn mình cùng bạn chỉnh cho chuẩn.';
 
   @override
   String get obNotSure => 'Mình không chắc';
@@ -4708,11 +4708,11 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get anTopTier => 'Hạng cao nhất. Giữ vững nhé';
+  String get anTopTier => 'Cấp cao nhất. Giữ vững nhé';
 
   @override
   String anCoverage(int n, int total) {
-    return 'Dựa trên $n/$total chỉ số';
+    return 'Dựa trên $n/$total tín hiệu';
   }
 
   @override
@@ -4730,7 +4730,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get anBreakdownHint =>
-      'Mỗi chỉ số được chấm 0 đến 100 từ dữ liệu của bạn. Phần trăm là mức độ nó được tính.';
+      'Mỗi tín hiệu được chấm 0 đến 100 từ dữ liệu của bạn. Phần trăm là tỷ trọng của nó.';
 
   @override
   String anWeight(int n) {
@@ -4762,7 +4762,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get anFPosture => 'Tư thế';
 
   @override
-  String get anFMeasuring => 'Đo đạc';
+  String get anFMeasuring => 'Lần đo';
 
   @override
   String get anFGrowth => 'Tốc độ tăng trưởng';
@@ -4834,12 +4834,12 @@ class AppLocalizationsVi extends AppLocalizations {
       locale: localeName,
       other: '$days ngày',
     );
-    return 'Tự kiểm tra áp tường $raw/90, $_temp0 trước';
+    return 'Tự kiểm tra áp tường $raw/100, $_temp0 trước';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Tự kiểm tra áp tường $raw/90, hôm nay';
+    return 'Tự kiểm tra áp tường $raw/100, hôm nay';
   }
 
   @override
@@ -4867,7 +4867,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'Cần hai lần đo cách nhau ít nhất 30 ngày.';
+  String get anBGrowthNone => 'Cần hai lần đo cách nhau khoảng sáu tháng.';
 
   @override
   String get anBGrowthAdult =>
@@ -5016,7 +5016,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get anUnlockScoreBody =>
-      'Điểm số, cả chín chỉ số đằng sau và việc cần làm tiếp theo.';
+      'Điểm số, cả chín tín hiệu đằng sau và việc cần làm tiếp theo.';
 
   @override
   String get anUnlockSourcesTitle => 'Xem số centimet đến từ đâu';
@@ -5085,7 +5085,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get pgModeSlider => 'Thanh trượt';
+  String get pgModeSlider => 'Trượt';
 
   @override
   String get pgModeSideBySide => 'Cạnh nhau';
@@ -5605,7 +5605,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get plProgressionTitle => 'Độ khó tăng thế nào';
 
   @override
-  String get plNow => 'Hiện tại';
+  String get plNow => 'Bây giờ';
 
   @override
   String plLevelN(int n) {
@@ -5691,7 +5691,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get plMealPlanSub =>
-      'Thực phẩm thật, gam thật, vừa với mục tiêu của bạn';
+      'Món quen thuộc, định lượng rõ, vừa với mục tiêu của bạn';
 
   @override
   String get plSnack => 'Bữa phụ';
@@ -5965,7 +5965,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get tv3ProgramDesc =>
-      'Mỗi ngày một bước qua 10 cấp. Ngày sau xây trên ngày trước.';
+      'Mỗi ngày một bước qua 10 cấp. Ngày sau nối tiếp ngày trước.';
 
   @override
   String get tv3NutritionTitle => 'Mục tiêu hằng ngày';
@@ -6027,7 +6027,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obTriedSubtitle =>
-      'Không có câu sai. Nó giúp tụi mình cho bạn thấy điểm khác biệt ở đây.';
+      'Không có câu sai. Nó giúp bọn mình cho bạn thấy điểm khác biệt ở đây.';
 
   @override
   String get obTriedStopped => 'Rồi, nhưng mình đã bỏ';
@@ -6372,7 +6372,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String obBedtimeUnknownHint(String time) {
-    return 'Tụi mình gợi ý $time, dựa trên lượng ngủ cần ở tuổi bạn. Đổi lúc nào cũng được.';
+    return 'Bọn mình gợi ý $time, dựa trên lượng ngủ cần ở tuổi bạn. Đổi lúc nào cũng được.';
   }
 
   @override
@@ -6488,7 +6488,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obParentUnknownHint =>
-      'Tụi mình sẽ dùng chiều cao trung bình của người trưởng thành. Kém chính xác hơn, bạn có thể thêm trong hồ sơ bất cứ lúc nào.';
+      'Bọn mình sẽ dùng chiều cao trung bình của người trưởng thành. Kém chính xác hơn, bạn có thể thêm trong hồ sơ bất cứ lúc nào.';
 
   @override
   String get obEthnicityWhy =>
@@ -6548,7 +6548,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obRateDesc =>
-      'Nếu bạn thích sự quan tâm riêng và sự thẳng thắn của tụi mình, tụi mình sẽ rất vui nếu bạn đánh giá app.';
+      'Nếu bạn thích sự quan tâm riêng và sự thẳng thắn của bọn mình, bọn mình sẽ rất vui nếu bạn đánh giá app.';
 
   @override
   String get obRateCta => 'Đánh giá BeTaller';
@@ -6567,7 +6567,7 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get obNameTitle => 'Bọn mình gọi bạn là gì nhỉ?';
+  String get obNameTitle => 'Gọi bạn là gì nhỉ?';
 
   @override
   String get obNameSubtitle =>
@@ -6719,11 +6719,11 @@ class AppLocalizationsVi extends AppLocalizations {
       'Kế hoạch của bạn đã sẵn sàng. Rời đi mà không mở sao?';
 
   @override
-  String get hkLeaveOpen => 'Xem kế hoạch của tôi';
+  String get hkLeaveOpen => 'Xem kế hoạch của mình';
 
   @override
   String get rsLockedSubtitle =>
-      'Chúng tôi đã tính bạn có thể cao đến đâu. Con số của bạn đang bị khóa bên dưới.';
+      'Bọn mình đã tính bạn có thể cao đến đâu. Con số của bạn đang bị khóa bên dưới.';
 
   @override
   String get rsUnlock => 'Mở khóa kết quả';
@@ -6772,7 +6772,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obBirthSub =>
-      'Chỉ cần tháng và năm. Nhờ đó chúng tôi biết bạn đang ở đâu trong giai đoạn phát triển.';
+      'Chỉ cần tháng và năm. Nhờ đó bọn mình biết bạn đang ở đâu trong giai đoạn phát triển.';
 
   @override
   String obAgeLine(int age) {
@@ -6785,7 +6785,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obAgeReplyLate =>
-      'Ở tuổi này tốc độ phát triển chậm lại, nhưng không dừng cùng lúc ở mọi người. Lát nữa chúng tôi sẽ tính cho bạn.';
+      'Ở tuổi này tốc độ phát triển chậm lại, nhưng không dừng cùng lúc ở mọi người. Lát nữa bọn mình sẽ tính cho bạn.';
 
   @override
   String get obAgeReplyAdult =>
@@ -6805,7 +6805,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obWorkoutSub =>
-      'Chúng tôi dựa vào đây để đặt mục tiêu protein và calo cho bạn.';
+      'Bọn mình dựa vào đây để đặt mục tiêu protein và calo cho bạn.';
 
   @override
   String obNameNotif(String name) {
@@ -6823,7 +6823,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obReplyTriedStopped =>
-      'Vậy thì chúng tôi dám hứa bạn sẽ không bỏ BeTaller!';
+      'Vậy thì bọn mình dám hứa bạn sẽ không bỏ BeTaller!';
 
   @override
   String get obReplyTriedStill =>
@@ -6855,7 +6855,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obReplyWhyPotential =>
-      'Được thôi. Thêm vài câu hỏi nữa là chúng tôi tính ra tiềm năng của bạn.';
+      'Được thôi. Thêm vài câu hỏi nữa là bọn mình tính ra tiềm năng của bạn.';
 
   @override
   String get obReplyWorkoutLow =>
@@ -6867,7 +6867,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obReplyWorkoutHigh =>
-      'Bạn tập khá nhiều. Chúng tôi sẽ tăng mục tiêu protein cho phù hợp.';
+      'Bạn tập khá nhiều. Bọn mình sẽ tăng mục tiêu protein cho phù hợp.';
 
   @override
   String get obReplyFirstWardrobe =>
@@ -6883,7 +6883,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obReplyFirstTeam =>
-      'Chúng tôi sẽ đặt lời nhắc để bạn giữ đều đặn cho đến buổi tuyển chọn.';
+      'Bọn mình sẽ đặt lời nhắc để bạn giữ đều đặn cho đến buổi tuyển chọn.';
 
   @override
   String get obReplyFirstFeelGood => 'Đó là lý do vững chắc nhất.';
@@ -6945,7 +6945,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obEthReplyNoAnswer =>
-      'Không sao. Chúng tôi tính từ bố mẹ và số đo của chính bạn.';
+      'Không sao. Bọn mình tính từ bố mẹ và số đo của chính bạn.';
 
   @override
   String obEthAbove(String avg, String you) {
@@ -6972,15 +6972,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obMealsUnknownReply =>
-      'Không sao, chúng tôi đã lập kế hoạch theo giờ dành riêng cho bạn.';
+      'Không sao, bọn mình đã lập kế hoạch theo giờ dành riêng cho bạn.';
 
   @override
   String get obUnknownPlanned =>
-      'Không sao, chúng tôi sẽ lên kế hoạch phần này cho bạn. Bạn có thể đổi bất cứ lúc nào.';
+      'Không sao, bọn mình sẽ lên kế hoạch phần này cho bạn. Bạn có thể đổi bất cứ lúc nào.';
 
   @override
-  String get obReplyWeCalc =>
-      'Đừng lo, chúng tôi đã tính sẵn phần này cho bạn.';
+  String get obReplyWeCalc => 'Đừng lo, bọn mình đã tính sẵn phần này cho bạn.';
 
   @override
   String get obGoalDaysTitle => 'Bạn thật sự muốn cao lên trong bao lâu?';
@@ -7013,11 +7012,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get obReplyGoal365 =>
-      'Một năm là kế hoạch vững nhất. Cao lên cần kiên nhẫn, và chúng tôi ở bên bạn mỗi ngày.';
+      'Một năm là kế hoạch vững nhất. Cao lên cần kiên nhẫn, và bọn mình ở bên bạn mỗi ngày.';
 
   @override
   String get obReplyGoalOpen =>
-      'Nghĩ vậy là đúng nhất. Cao đến mức cơ thể bạn cho phép, và chúng tôi ở bên bạn mỗi ngày.';
+      'Nghĩ vậy là đúng nhất. Cao đến mức cơ thể bạn cho phép, và bọn mình ở bên bạn mỗi ngày.';
 
   @override
   String get tv4TrackTitle => 'Nước và giấc ngủ, chỉ một chạm';
@@ -7059,7 +7058,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get reminderProDesc =>
-      'Chúng tôi sẽ nhắc bạn vào giờ tập, giờ ăn và giờ ngủ.';
+      'Bọn mình sẽ nhắc bạn vào giờ tập, giờ ăn và giờ ngủ.';
 
   @override
   String get nFw1Title => 'Ngày thứ hai, động tác mới';
@@ -7089,7 +7088,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Kiểm tra tư thế bằng camera chỉ mất một phút. Xem điểm của bạn.';
 
   @override
-  String get nFw5Title => 'Chụp tấm ảnh đầu tiên';
+  String get nFw5Title => 'Chụp ảnh đầu tiên';
 
   @override
   String get nFw5Body =>
@@ -7260,7 +7259,7 @@ class AppLocalizationsVi extends AppLocalizations {
       'Hãy đo vào buổi sáng. Chiều cao giảm một chút trong ngày.';
 
   @override
-  String get mgLater => 'Hôm nay tôi chưa đo được';
+  String get mgLater => 'Hôm nay mình chưa đo được';
 
   @override
   String get paTitle => 'Câu trả lời cho kế hoạch';

@@ -1,3 +1,4 @@
+import 'dart:async' show scheduleMicrotask;
 import 'dart:convert';
 import 'dart:ui' show PlatformDispatcher;
 import 'dart:io';
@@ -74,9 +75,14 @@ class AppProvider extends ChangeNotifier {
   Locale? _locale;
   bool _isPremium = false;
 
-  /// The highest predicted adult height this user has been shown. The one
-  /// number every screen shows as "potential"; it only ever moves up.
+  /// The predicted adult height this user was last shown. The number on
+  /// screen holds to it while the prediction is within [_potentialHold] below.
   double? _potentialAnchor;
+  static const double _potentialHold = 1.0;
+
+  /// The height of a measurement just added for a past day. The add sheet
+  /// goes on to write it into the profile, where it does not belong.
+  double? _backdatedHeight;
 
   /// Answers from the onboarding the profile model has no field for:
   /// dreamHeight (cm), weeklyWorkout ('0-2' | '3-5' | '6+'), sleepHours,
@@ -210,6 +216,7 @@ class AppProvider extends ChangeNotifier {
     _saveData();
     notifyListeners();
   }
+
   int get bestStreak => _bestStreak;
   double get todayWater => _todayWater;
   double get todaySleep => _todaySleep;
@@ -282,34 +289,33 @@ class AppProvider extends ChangeNotifier {
       : Calculations.predictFinalHeight(_profile!, _heightRecords);
 
   /// The predicted adult height shown everywhere. Never below the latest
-  /// measurement and never below what the user has already been shown: an
-  /// evening measurement half a centimetre short must not take a
-  /// centimetre off their future.
+  /// measurement. It goes up with the prediction, and holds when that slips
+  /// by less than [_potentialHold]: an evening measurement half a centimetre
+  /// short must not take a centimetre off anyone's future. Past that it
+  /// follows down, so a mistyped height, or the higher number an older
+  /// version worked out, does not stay on screen for good.
   double get potentialHeight {
     final p = prediction;
     if (p == null) return latestHeight;
-    return [
-      p.finalHeight,
-      _potentialAnchor ?? 0.0,
-      latestHeight,
-    ].reduce(max);
+    final v = p.finalHeight;
+    final held = (_potentialAnchor ?? v).clamp(v, v + _potentialHold);
+    return max(_round1(held.toDouble()), latestHeight);
   }
 
-  /// Month-by-month path from today's height up to [potentialHeight].
-  List<MapEntry<DateTime, double>> get potentialCurve =>
-      _profile == null
-          ? const []
-          : Calculations.projectPotential(
-              from: DateTime.now(),
-              startHeight: latestHeight,
-              potential: potentialHeight,
-              age: _profile!.age,
-            );
+  static double _round1(double v) => double.parse(v.toStringAsFixed(1));
 
-  void _raisePotentialAnchor() {
-    if (_profile == null) return;
-    final v = potentialHeight;
-    if (_potentialAnchor == null || v > _potentialAnchor!) _potentialAnchor = v;
+  /// Month-by-month path from today's height up to [potentialHeight].
+  List<MapEntry<DateTime, double>> get potentialCurve => _profile == null
+      ? const []
+      : Calculations.projectPotential(
+          from: DateTime.now(),
+          startHeight: latestHeight,
+          potential: potentialHeight,
+          age: _profile!.age,
+        );
+
+  void _keepPotential() {
+    if (_profile != null) _potentialAnchor = potentialHeight;
   }
 
   /// Personal facts for reminder copy, or null before onboarding.
@@ -332,6 +338,7 @@ class AppProvider extends ChangeNotifier {
     _saveData();
     notifyListeners();
   }
+
   bool get hasPaidPremium => _isPremium; // Check if paid to remove ads
   /// Imperial height (ft-in). Kept for the many height call sites; display
   /// goes through [formatHeight] and the other formatters below.
@@ -474,10 +481,10 @@ class AppProvider extends ChangeNotifier {
   /// This user's week, the single source for today's training block and
   /// the 70-day program.
   WeeklyPlan get weeklyPlan => WeeklyPlan.forAnswers(
-        weeklyWorkout: weeklyWorkout,
-        age: _profile?.age ?? 16,
-        trainPlace: trainPlace,
-      );
+    weeklyWorkout: weeklyWorkout,
+    age: _profile?.age ?? 16,
+    trainPlace: trainPlace,
+  );
 
   /// Today's plan ids. Today follows the 70-day program, so the Today tab
   /// and the Discipline tab are one workout; other dates keep the weekday
@@ -486,7 +493,8 @@ class AppProvider extends ChangeNotifier {
     if (date != null && _dateKey(date) != _today) {
       return dailyPlanIds(date, weeklyWorkout, trainPlace);
     }
-    if (_todayOnWeekdayPlan) return dailyPlanIds(null, weeklyWorkout, trainPlace);
+    if (_todayOnWeekdayPlan)
+      return dailyPlanIds(null, weeklyWorkout, trainPlace);
     final ids = <String>[];
     for (final id in [...todayPlanDay.routineIds, ...kDailyCoreRoutineIds]) {
       if (!ids.contains(id)) ids.add(id);
@@ -528,6 +536,26 @@ class AppProvider extends ChangeNotifier {
       ? weeklyPlan.today.movesAt(currentProgramLevel(_completedProgramDays))
       : weeklyPlan.programDay(todayProgramDay).moves;
 
+  /// Today's and tomorrow's workout as Pro opens them, also while still on the
+  /// free tier: the paywall must show what the purchase really unlocks.
+  ({PlanDay day, List<MoveDose> moves, PlanDay? next}) get proToday {
+    final d = todayProgramDay;
+    if (_todayOnWeekdayPlan) {
+      return (
+        day: weeklyPlan.today,
+        moves: weeklyPlan.today.movesAt(
+          currentProgramLevel(_completedProgramDays),
+        ),
+        next: weeklyPlan.programDay(d).template,
+      );
+    }
+    return (
+      day: weeklyPlan.programDay(d).template,
+      moves: weeklyPlan.programDay(d).moves,
+      next: d + 1 < kProgramDays ? weeklyPlan.programDay(d + 1).template : null,
+    );
+  }
+
   /// Someone who cannot tick a program day off (the free tier) would stay
   /// on its first day for good and see the same five moves every morning.
   /// Their Today follows the calendar instead: a different day of the week
@@ -565,7 +593,10 @@ class AppProvider extends ChangeNotifier {
         _completedProgramDays.contains(day)) {
       return;
     }
-    if (!weeklyPlan.programDay(day).moves.any((m) => m.routineId == routineId)) {
+    if (!weeklyPlan
+        .programDay(day)
+        .moves
+        .any((m) => m.routineId == routineId)) {
       return;
     }
     final ticked = programChecksFor(day);
@@ -709,8 +740,8 @@ class AppProvider extends ChangeNotifier {
   Map<String, int> get scoreHistory => Map.unmodifiable(_scoreHistory);
 
   /// The score saved for last week, or null in the first week.
-  int? get lastWeekScore => _scoreHistory[
-      weekKey(DateTime.now().subtract(const Duration(days: 7)))];
+  int? get lastWeekScore =>
+      _scoreHistory[weekKey(DateTime.now().subtract(const Duration(days: 7)))];
 
   /// Today's targets for this user, or null before onboarding.
   DailyTargets? get dailyTargets => _profile == null
@@ -726,8 +757,7 @@ class AppProvider extends ChangeNotifier {
   /// home, the plan, nutrition and the water sheet.
   /// The daily water goal in litres, as the user reads it: in fl oz it is
   /// the rounded target on screen, so "84 / 84 fl oz" counts as reached.
-  double get waterGoal =>
-      _units.snapWaterTarget(dailyTargets?.waterL ?? 2.5);
+  double get waterGoal => _units.snapWaterTarget(dailyTargets?.waterL ?? 2.5);
 
   /// Logged amounts are kept to the millilitre; a sum of fl oz cups can land
   /// a millilitre under the goal it visibly meets.
@@ -744,6 +774,7 @@ class AppProvider extends ChangeNotifier {
         now: DateTime.now(),
         accountCreated: p.createdAt,
         age: p.age,
+        ageMonths: p.ageInMonths,
         gender: p.gender,
         latestHeight: latestHeight,
         potentialHeight: potentialHeight,
@@ -992,6 +1023,14 @@ class AppProvider extends ChangeNotifier {
           )
           .whereType<HeightRecord>()
           .toList();
+      // Up to 1.7.7 a measurement added for a past day became the profile's
+      // current height. That one is some older record's; put today's back.
+      final cm = _profile?.currentHeight;
+      if (_heightRecords.isNotEmpty &&
+          cm != _heightRecords.last.height &&
+          _heightRecords.any((r) => r.height == cm)) {
+        _syncCurrentHeight();
+      }
 
       int asInt(Object? v, [int d = 0]) => v is num ? v.toInt() : d;
       double asDouble(Object? v) => v is num ? v.toDouble() : 0;
@@ -1117,6 +1156,7 @@ class AppProvider extends ChangeNotifier {
       // Missing means this blob predates the v3 tour: anyone with a profile
       // has not seen it yet.
       _seenV3Tour = asBool(json['seenV3Tour']);
+      _seenV4Tour = asBool(json['seenV4Tour']);
       _lastAutoPaywallDate = json['lastAutoPaywallDate'] is String
           ? json['lastAutoPaywallDate'] as String
           : null;
@@ -1187,7 +1227,7 @@ class AppProvider extends ChangeNotifier {
       }
     }
 
-    _raisePotentialAnchor();
+    _keepPotential();
     _initRoutines();
     _checkDailyReset();
     checkNewAchievements();
@@ -1203,34 +1243,45 @@ class AppProvider extends ChangeNotifier {
 
   /// Brings the stored premium flag in line with RevenueCat. Call after
   /// [PurchaseService.init]; before it the SDK answers nothing.
-  Future<void> syncPremiumStatus() async {
+  Future<void> syncPremiumStatus({bool fresh = false}) async {
     // On Android we don't have a valid RevenueCat key, so skip the
     // entitlement sync — the value stored in SharedPreferences is the
     // source of truth (e.g. tester bypass sets it to true and it stays).
     if (!Platform.isIOS) return;
 
-    final info = await PurchaseService().customerInfo();
+    final info = await PurchaseService().customerInfo(fresh: fresh);
     // Unreachable — keep whatever is in SharedPreferences.
     if (info != null) applyCustomerInfo(info);
   }
+
+  bool? _renews;
+
+  /// Whether the running subscription renews; null while the store has not
+  /// answered or nothing is running.
+  bool? get subscriptionRenews => _renews;
 
   /// Upgrades on any sign of premium; downgrades only when RevenueCat says the
   /// entitlement existed and has run out. A missing entitlement proves
   /// nothing (network, sandbox, cache miss), but an expired one does — and
   /// without this a trial cancelled on day two stayed premium for good.
   void applyCustomerInfo(CustomerInfo info) {
+    final renews = _renews;
     // A trial whose renewal was switched off will not be charged, so the
     // "your trial ends tomorrow, then it costs X" notice no longer applies.
     final e = info.entitlements.all[PurchaseService.entitlementId];
     if (e != null && e.isActive && !e.willRenew) {
       NotificationService().cancelTrialNotices();
     }
+    _renews = e != null && e.isActive ? e.willRenew : null;
     final next = PurchaseService.hasPremium(info)
         ? true
         : PurchaseService.hasLapsed(info)
         ? false
         : _isPremium;
-    if (next == _isPremium) return;
+    if (next == _isPremium) {
+      if (_renews != renews) notifyListeners();
+      return;
+    }
     _isPremium = next;
     NotificationService.personalNumbers = next;
     _saveData();
@@ -1326,6 +1377,7 @@ class AppProvider extends ChangeNotifier {
       'lastReviewRequestVersion': _lastReviewRequestVersion,
       'reviewMoments': _reviewMoments.toList(),
       'seenV3Tour': _seenV3Tour,
+      'seenV4Tour': _seenV4Tour,
       'lastAutoPaywallDate': _lastAutoPaywallDate,
       'announcedAchievements': _announcedAchievements.toList(),
       'reminders': _reminders.map((r) => r.toJson()).toList(),
@@ -1396,7 +1448,11 @@ class AppProvider extends ChangeNotifier {
     _profile = profile;
     if (isNew) {
       _heightRecords.add(
-        HeightRecord(date: _today, height: profile.currentHeight),
+        HeightRecord(
+          date: _today,
+          height: profile.currentHeight,
+          time: _clockNow,
+        ),
       );
       // First time through: the onboarding just asked when this person sleeps,
       // trains and eats, so the suggested reminders are built around those
@@ -1408,7 +1464,7 @@ class AppProvider extends ChangeNotifier {
       if (_installDate.isEmpty) _installDate = _today;
       if (_freeTierStart.isEmpty) _freeTierStart = _today;
     }
-    _raisePotentialAnchor();
+    _keepPotential();
     _saveData();
     notifyListeners();
   }
@@ -1438,16 +1494,81 @@ class AppProvider extends ChangeNotifier {
   }
 
   void updateProfile(UserProfile profile) {
+    final old = _profile;
     _profile = profile;
+    final cm = profile.currentHeight;
+    if (_heightRecords.isNotEmpty &&
+        old != null &&
+        cm != old.currentHeight &&
+        cm != latestHeight) {
+      // The add sheet writes the height it just added, whatever its day; a
+      // height edited on the profile page is today's measurement.
+      if (cm != _backdatedHeight) {
+        _putRecord(HeightRecord(date: _today, height: cm, time: _clockNow));
+      }
+      _syncCurrentHeight();
+    }
+    _backdatedHeight = null;
+    // With another birth date or other parents it is a new question, and the
+    // number shown for the old one is no guide.
+    if (old != null &&
+        (old.gender != profile.gender ||
+            old.birthDate != profile.birthDate ||
+            old.ethnicity != profile.ethnicity ||
+            old.fatherHeight != profile.fatherHeight ||
+            old.motherHeight != profile.motherHeight ||
+            old.fatherHeightUnknown != profile.fatherHeightUnknown ||
+            old.motherHeightUnknown != profile.motherHeightUnknown)) {
+      _potentialAnchor = null;
+    }
+    _keepPotential();
     _saveData();
     notifyListeners();
   }
 
+  static String get _clockNow {
+    final n = DateTime.now();
+    return '${n.hour.toString().padLeft(2, '0')}:'
+        '${n.minute.toString().padLeft(2, '0')}';
+  }
+
+  /// The profile's own height is the latest day's, not the last one typed.
+  void _syncCurrentHeight() {
+    if (_profile != null && _heightRecords.isNotEmpty) {
+      _profile = _profile!.copyWith(currentHeight: _heightRecords.last.height);
+    }
+  }
+
+  /// Writes [record] into its day, next to the readings already there.
+  void _putRecord(HeightRecord record) {
+    final i = _heightRecords.indexWhere((r) => r.date == record.date);
+    if (i >= 0) {
+      _heightRecords[i] = _heightRecords[i].merge(record);
+    } else {
+      _heightRecords.add(record);
+      _heightRecords.sort((a, b) => a.date.compareTo(b.date));
+    }
+  }
+
+  /// Adds a measurement. One without a time gets the current hour when it is
+  /// today's; for a past day it corrects that day's height.
   void addHeightRecord(HeightRecord record) {
     Haptics.success();
-    _heightRecords.removeWhere((r) => r.date == record.date);
-    _heightRecords.add(record);
-    _heightRecords.sort((a, b) => a.date.compareTo(b.date));
+    _putRecord(
+      record.time == null && record.date == _today
+          ? HeightRecord(
+              date: record.date,
+              height: record.height,
+              time: _clockNow,
+            )
+          : record,
+    );
+    _syncCurrentHeight();
+    _backdatedHeight = record.date == _heightRecords.last.date
+        ? null
+        : record.height;
+    // The sheet writes it in the same breath; later the same number is an edit.
+    scheduleMicrotask(() => _backdatedHeight = null);
     _measurePostponedOn = '';
     addXP(xpRewards['height_logged'] ?? 50);
     updateChallengeProgress('weekly_measure', 1);
@@ -1457,21 +1578,19 @@ class AppProvider extends ChangeNotifier {
     }
     // a measurement can unlock both counting and growth badges
     checkNewAchievements();
-    _raisePotentialAnchor();
+    _keepPotential();
     _saveData();
     notifyListeners();
   }
 
-  void deleteHeightRecord(String date) {
-    _heightRecords.removeWhere((r) => r.date == date);
-    // Adding a measurement syncs the profile's own currentHeight to it (see
-    // the add-measurement sheet); deleting one has to undo that the same
-    // way, or the profile is left pointing at a height that no longer has
-    // a record behind it — showing stale numbers everywhere that reads
-    // currentHeight instead of the height history directly.
-    if (_profile != null && _heightRecords.isNotEmpty) {
-      _profile = _profile!.copyWith(currentHeight: _heightRecords.last.height);
-    }
+  /// Deletes the day [date], or only its reading made at [time].
+  void deleteHeightRecord(String date, {String? time}) {
+    final i = _heightRecords.indexWhere((r) => r.date == date);
+    if (i < 0) return;
+    final left = time == null ? null : _heightRecords[i].without(time);
+    left == null ? _heightRecords.removeAt(i) : _heightRecords[i] = left;
+    _syncCurrentHeight();
+    _keepPotential();
     _saveData();
     notifyListeners();
   }
@@ -1481,8 +1600,8 @@ class AppProvider extends ChangeNotifier {
     routine.completed = !routine.completed;
     if (routine.completed) {
       // The last item of the day gets the bigger moment.
-      final dayDone = todayRoutines.isNotEmpty &&
-          todayRoutines.every((r) => r.completed);
+      final dayDone =
+          todayRoutines.isNotEmpty && todayRoutines.every((r) => r.completed);
       dayDone ? Haptics.celebrate() : Haptics.success();
     } else {
       Haptics.select();
@@ -1697,18 +1816,19 @@ class AppProvider extends ChangeNotifier {
 
   /// The earliest date anything was saved on, or '' when there is nothing.
   String _earliestDataDate() {
-    final dates = <String>[
-      if (_profile != null) freeDateKey(_profile!.createdAt),
-      for (final r in _heightRecords) r.date,
-      ..._routineHistory.keys,
-      ..._sleepLog.keys,
-      ..._waterLog.keys,
-      ..._journalByDate.keys,
-      for (final p in _progressPhotos) p['date'] as String? ?? '',
-      for (final p in _postureAnalyses) p['date'] as String? ?? '',
-    ].where((d) => d.length >= 10 && DateTime.tryParse(d) != null).map(
-      (d) => d.substring(0, 10),
-    );
+    final dates =
+        <String>[
+              if (_profile != null) freeDateKey(_profile!.createdAt),
+              for (final r in _heightRecords) r.date,
+              ..._routineHistory.keys,
+              ..._sleepLog.keys,
+              ..._waterLog.keys,
+              ..._journalByDate.keys,
+              for (final p in _progressPhotos) p['date'] as String? ?? '',
+              for (final p in _postureAnalyses) p['date'] as String? ?? '',
+            ]
+            .where((d) => d.length >= 10 && DateTime.tryParse(d) != null)
+            .map((d) => d.substring(0, 10));
     if (dates.isEmpty) return '';
     return dates.reduce((a, b) => a.compareTo(b) <= 0 ? a : b);
   }
@@ -1722,7 +1842,9 @@ class AppProvider extends ChangeNotifier {
     _freeOutSeen = {};
     _freeSession.clear();
     _freeTierStart = freeDateKey(
-      dayTwo ? DateTime.now().subtract(const Duration(days: 1)) : DateTime.now(),
+      dayTwo
+          ? DateTime.now().subtract(const Duration(days: 1))
+          : DateTime.now(),
     );
     _saveData();
     notifyListeners();
@@ -1777,7 +1899,8 @@ class AppProvider extends ChangeNotifier {
   set firstSessionForTest(bool value) => _firstSession = value;
 
   /// The paywall calls this as it opens.
-  void notePaywallShown([DateTime? at]) => _paywallShownAt = at ?? DateTime.now();
+  void notePaywallShown([DateTime? at]) =>
+      _paywallShownAt = at ?? DateTime.now();
 
   /// The rate limits, as a pure function so they can be tested on their own.
   static bool reviewAllowed({
@@ -1847,19 +1970,23 @@ class AppProvider extends ChangeNotifier {
   bool _seenV3Tour = false;
   bool get seenV3Tour => _seenV3Tour;
 
+  /// The 1.8 redesign moved every screen, so whoever saw the v3 tour is
+  /// walked through once more.
+  bool _seenV4Tour = false;
+
   /// This launch read a blob an older build wrote (1.6.x has no
   /// schemaVersion): the tour opens with its "what's new" card.
   bool _updatedThisLaunch = false;
   bool get updatedThisLaunch => _updatedThisLaunch;
 
-  /// Has a profile, has never seen the v3 tour and is not on the first-run
+  /// Has a profile, has never seen the current tour and is not on the first-run
   /// path (which shows the same tour itself).
   bool get shouldShowWhatsNewTour =>
-      _profile != null && !_seenV3Tour && _journeyProgress != 1;
+      _profile != null && !_seenV4Tour && _journeyProgress != 1;
 
   void markV3TourSeen() {
-    if (_seenV3Tour) return;
-    _seenV3Tour = true;
+    if (_seenV3Tour && _seenV4Tour) return;
+    _seenV3Tour = _seenV4Tour = true;
     _saveData();
   }
 
@@ -1958,6 +2085,8 @@ class AppProvider extends ChangeNotifier {
   }
 
   /// Training routines finished in [key]'s week.
+  /// Haftada antrenman yapılan gün. Hareket sayılırsa haftalık hedef tek
+  /// antrenmanda dolar.
   int workoutsInWeek([String? key]) {
     final target = key ?? weekKey();
     final exerciseIds = _routines
@@ -1968,7 +2097,7 @@ class AppProvider extends ChangeNotifier {
     _routineHistory.forEach((date, ids) {
       final d = DateTime.tryParse(date);
       if (d == null || weekKey(d) != target) return;
-      count += ids.where(exerciseIds.contains).length;
+      if (ids.any(exerciseIds.contains)) count++;
     });
     return count;
   }
@@ -2310,7 +2439,7 @@ class AppProvider extends ChangeNotifier {
     // The rating limits stay: they track what Apple has already shown. So
     // does the free tier: a reset is not a second round of free uses.
     _reviewMoments = {};
-    _seenV3Tour = false;
+    _seenV3Tour = _seenV4Tour = false;
     _announcedAchievements = {};
     _pendingAchievementNotices = [];
     _routineHistory = {};
@@ -2478,12 +2607,16 @@ class AppProvider extends ChangeNotifier {
       _sleepLog[key] = back == 0 ? 8.2 : 7.0 + (back * 7) % 15 / 10;
       _waterLog[key] = back == 0
           ? _todayWater
-          : double.parse((waterGoal * (0.7 + (back * 3) % 4 / 10)).toStringAsFixed(1));
+          : double.parse(
+              (waterGoal * (0.7 + (back * 3) % 4 / 10)).toStringAsFixed(1),
+            );
     }
 
     // Breakfast and lunch ticked on the nutrition checklist, so the
     // protein and calcium rows show grams eaten rather than zero.
-    _nutritionChecks = {_today: ['meal0', 'meal1']};
+    _nutritionChecks = {
+      _today: ['meal0', 'meal1'],
+    };
 
     // ── Level 9 of 20 — earned-looking without maxing the bar out ──
     _totalXP = 4200;
@@ -2492,7 +2625,7 @@ class AppProvider extends ChangeNotifier {
     _journeyProgress = 3;
     _reviewShownOnce = true;
     // A demo neither replays the tour nor asks for a rating.
-    _seenV3Tour = true;
+    _seenV3Tour = _seenV4Tour = true;
     _reviewMoments = {for (final m in ReviewMoment.values) m.name};
 
     // Badges the history already earned are marked as seen, so seeding does

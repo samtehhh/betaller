@@ -157,6 +157,28 @@ class NotificationService {
   }
 
   Future<bool> requestPermission() async {
+    final granted = await _askSystem();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_deniedKey, !granted);
+    return granted;
+  }
+
+  static const _deniedKey = 'notifications_denied';
+
+  /// The system said no the last time it was asked.
+  Future<bool> wasDenied() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool(_deniedKey) ?? false;
+  }
+
+  /// Turned off inside the app by the user, not by a system refusal. Asking
+  /// for one notice must not bring all the others back.
+  Future<bool> switchedOff() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool(_prefsKey) == false && !await wasDenied();
+  }
+
+  Future<bool> _askSystem() async {
     final android = _plugin
         .resolvePlatformSpecificImplementation<
           AndroidFlutterLocalNotificationsPlugin
@@ -223,6 +245,7 @@ class NotificationService {
           continue;
         }
         for (var day = DateTime.monday; day <= DateTime.sunday; day++) {
+          if (!r.isDaily && !r.weekdays.contains(day)) continue;
           final c = _personalCopy(r.category, day, context, l);
           _scheduleWeekly(
             id: base + day,
@@ -535,6 +558,76 @@ class NotificationService {
   Future<void> cancelTrialNotices() async {
     await _plugin.cancel(id: 7001);
     await _plugin.cancel(id: 7002);
+    await _plugin.cancel(id: _trialEndId);
+  }
+
+  static const _trialEndId = 7003;
+  static const _firstEveningId = 7004;
+  static const _firstMorningId = 7005;
+
+  /// The notice someone asked for on the Pro page, before the first payment.
+  /// The caller writes the text, since only it knows the price and the date.
+  /// [evenWhenOff] sends it to someone who switched every other notification
+  /// off but asked for this one. Returns false when nothing was scheduled.
+  Future<bool> scheduleTrialEnd({
+    required DateTime at,
+    required String title,
+    required String body,
+    bool evenWhenOff = false,
+  }) => _scheduleOnce(
+    _trialEndId,
+    at,
+    title,
+    body,
+    'tab:4',
+    evenWhenOff: evenWhenOff,
+  );
+
+  Future<void> cancelTrialEnd() => _plugin.cancel(id: _trialEndId);
+
+  /// The two readings of the first day: tonight and tomorrow morning. A null
+  /// time cancels that one.
+  Future<void> scheduleFirstDay({
+    DateTime? evening,
+    DateTime? morning,
+    required (String, String) eveningText,
+    required (String, String) morningText,
+  }) async {
+    await _plugin.cancel(id: _firstEveningId);
+    await _plugin.cancel(id: _firstMorningId);
+    if (evening != null) {
+      final (t, b) = eveningText;
+      await _scheduleOnce(_firstEveningId, evening, t, b, 'measure');
+    }
+    if (morning != null) {
+      // The morning reading says it better than the general day-one notice.
+      await _plugin.cancel(id: 7001);
+      final (t, b) = morningText;
+      await _scheduleOnce(_firstMorningId, morning, t, b, 'measure');
+    }
+  }
+
+  Future<bool> _scheduleOnce(
+    int id,
+    DateTime at,
+    String title,
+    String body,
+    String payload, {
+    bool evenWhenOff = false,
+  }) async {
+    await _plugin.cancel(id: id);
+    if (!at.isAfter(DateTime.now())) return false;
+    if (!evenWhenOff && !await isEnabled()) return false;
+    await _plugin.zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledDate: tz.TZDateTime.from(at, tz.local),
+      notificationDetails: _notifDetails('trial', title, body),
+      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      payload: payload,
+    );
+    return true;
   }
 
   /// Title and body for a reminder. Custom ones speak in the user's own words.

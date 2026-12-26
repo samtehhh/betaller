@@ -5,6 +5,8 @@
 /// back to English, and adding one later means adding one map.
 library;
 
+import '../gokyuzu/dil/ceviri.dart';
+
 class Recipe {
   final String id;
 
@@ -159,6 +161,9 @@ const Map<String, Map<String, RecipeCopy>> kRecipeCopy = {
 };
 
 RecipeCopy recipeCopy(String languageCode, String id) {
-  final table = kRecipeCopy[languageCode] ?? kRecipeCopy['en']!;
-  return table[id] ?? kRecipeCopy['en']![id]!;
+  final own = kRecipeCopy[languageCode]?[id];
+  if (own != null) return own;
+  final en = kRecipeCopy['en']![id]!;
+  String t(String s) => veriCevir(languageCode, s);
+  return RecipeCopy(t(en.name), [for (final i in en.ingredients) t(i)], t(en.steps));
 }

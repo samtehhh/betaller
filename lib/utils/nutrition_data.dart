@@ -1,13 +1,19 @@
 // Nutrition data for the BeTaller app — 11-language support.
 // en, tr, de, fr, es, pt, it, hi, nl, pl, sv
+// The other languages read the English text through veriCevir.
+
+import '../gokyuzu/dil/ceviri.dart';
+
+List<String> _own(Map<String, List<String>> table, String lang) =>
+    table[lang] ?? [for (final s in table['en']!) veriCevir(lang, s)];
 
 // ══════════════════════════════════════════════════════════════════════
 // A) Growth-Critical Nutrients
 // ══════════════════════════════════════════════════════════════════════
 
 List<Map<String, dynamic>> getGrowthNutrients(String languageCode) {
-  final names = _nutrientNames[languageCode] ?? _nutrientNames['en']!;
-  final roles = _nutrientRoles[languageCode] ?? _nutrientRoles['en']!;
+  final names = _own(_nutrientNames, languageCode);
+  final roles = _own(_nutrientRoles, languageCode);
   return List.generate(_nutrientIds.length, (i) => {
     'id': _nutrientIds[i],
     'name': names[i],
@@ -186,7 +192,13 @@ const _topFoodNames = <String, List<List<String>>>{
 
 /// Returns top food sources for a nutrient at [nutrientIndex] in the given language.
 List<Map<String, dynamic>> getTopFoodsForNutrient(int nutrientIndex, String languageCode) {
-  final names = (_topFoodNames[languageCode] ?? _topFoodNames['en']!)[nutrientIndex];
+  final own = _topFoodNames[languageCode];
+  final names = own != null
+      ? own[nutrientIndex]
+      : [
+          for (final s in _topFoodNames['en']![nutrientIndex])
+            veriCevir(languageCode, s),
+        ];
   final amounts = _topFoodAmounts[nutrientIndex];
   return List.generate(names.length, (i) => {'name': names[i], 'amount': amounts[i]});
 }
@@ -514,7 +526,7 @@ const _foodNames = <String, List<String>>{
 
 /// Returns the localized display name for a food item by its index in [foodDatabase].
 String localizedFoodName(int index, String languageCode) {
-  final names = _foodNames[languageCode] ?? _foodNames['en']!;
+  final names = _own(_foodNames, languageCode);
   if (index < 0 || index >= names.length) return foodDatabase[index]['nameKey'] as String;
   return names[index];
 }

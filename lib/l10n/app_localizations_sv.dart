@@ -58,7 +58,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get disciplineWeek => 'Den här veckan';
 
   @override
-  String get disciplineMonth => 'Den här månaden';
+  String get disciplineMonth => 'Denna månad';
 
   @override
   String get disciplineLevel => 'Disciplinnivå';
@@ -128,7 +128,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get photosBenefit =>
-      'Före och efter, sida vid sida. Se förändringen i stället för att läsa om den.';
+      'Före och efter, sida vid sida. Se förändringen istället för att läsa om den.';
 
   @override
   String get postureBenefit =>
@@ -338,7 +338,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String bmiLow(String bmi) {
-    return 'Ditt BMI är $bmi – lite lågt. Öka intaget av protein och kalorier.';
+    return 'Ditt BMI är $bmi, lite lågt. Ät mer protein och kalorier.';
   }
 
   @override
@@ -349,7 +349,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String bmiHigh(String bmi) {
-    return 'Ditt BMI är $bmi – lite högt. Fokusera på hälsosam mat.';
+    return 'Ditt BMI är $bmi, lite högt. Fokusera på hälsosam mat.';
   }
 
   @override
@@ -362,7 +362,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String sleepInsufficient(String current, String missing) {
-    return 'Du sov $current timmar idag – $missing timmar för lite. Gå och lägg dig tidigare!';
+    return 'Du sov $current timmar idag, $missing timmar för lite. Gå och lägg dig tidigare!';
   }
 
   @override
@@ -568,7 +568,7 @@ class AppLocalizationsSv extends AppLocalizations {
       other: '$days dagar',
       one: '$days dag',
     );
-    return 'Bästa: $_temp0';
+    return 'Rekord: $_temp0';
   }
 
   @override
@@ -643,7 +643,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get reminderEmptyHint =>
-      'Lägg till egna: träning, vitaminer, stretching – vad du än behöver.';
+      'Lägg till egna: träning, vitaminer, stretching, vad du än behöver.';
 
   @override
   String get reminderCustom => 'Påminnelse';
@@ -761,13 +761,13 @@ class AppLocalizationsSv extends AppLocalizations {
   String get bestStreakLabel => 'Bästa svit';
 
   @override
-  String get achievementLabel => 'Utmärkelse';
+  String get achievementLabel => 'Märke';
 
   @override
-  String get achievements => 'Utmärkelser';
+  String get achievements => 'Märken';
 
   @override
-  String get achievementUnlockedTitle => '🏆 Utmärkelse upplåst!';
+  String get achievementUnlockedTitle => '🏆 Nytt märke!';
 
   @override
   String get reminderTapHint => 'Tryck på en för att ändra tid och dagar';
@@ -949,7 +949,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get tipProteinSpread =>
-      'Fördela proteinet över dagens måltider. Ät inte allt på en gång – få i dig protein till varje måltid.';
+      'Fördela proteinet över dagen. Ät inte allt på en gång, utan få i dig protein till varje måltid.';
 
   @override
   String get tipGrowthHormone =>
@@ -1042,7 +1042,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Håll dig borta från snabbmat, söta drycker och processad mat.';
 
   @override
-  String get routineSleep => 'Bra sömn (8–10 tim)';
+  String get routineSleep => 'Bra sömn (8–10 h)';
 
   @override
   String get routineSleepDesc =>
@@ -1123,7 +1123,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get routineInversionHangDesc =>
-      'Inversion kan slappna av ryggmusklerna. Eventuell längdförändring är tillfällig.';
+      'Att hänga upp och ner kan få ryggmusklerna att slappna av. Eventuell längdförändring är tillfällig.';
 
   @override
   String get routineZincIntake => 'Zinkrik mat';
@@ -1182,7 +1182,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Att öppna upp axlarna rättar till framåtlutad hållning och kan se ut som 1–2 cm extra.';
 
   @override
-  String get achieveCommitment => 'Engagemang';
+  String get achieveCommitment => 'Full satsning';
 
   @override
   String get achieveCommitmentDesc =>
@@ -1286,7 +1286,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Tillväxt sker inte över en natt, men varje natt tar dig närmare.';
 
   @override
-  String get quote3 => 'Tillväxt kräver tålamod – fortsätt!';
+  String get quote3 => 'Tillväxt kräver tålamod, fortsätt!';
 
   @override
   String get quote4 => 'Steget du tar idag bygger grunden för imorgon.';
@@ -1295,7 +1295,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get quote5 => 'Disciplin börjar där motivationen tar slut.';
 
   @override
-  String get quote6 => 'Din kropp kommer att tacka dig – fortsätt!';
+  String get quote6 => 'Din kropp kommer att tacka dig, fortsätt!';
 
   @override
   String get quote7 => 'Det är du som sätter gränserna för din potential.';
@@ -1313,7 +1313,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get quote11 => 'Förändring är svårt, men ånger är svårare.';
 
   @override
-  String get quote12 => 'Din kropp är ett tempel – ta hand om den.';
+  String get quote12 => 'Din kropp är ett tempel, ta hand om den.';
 
   @override
   String get quote13 => 'Din rival är gårdagens du. Slå den idag!';
@@ -1322,7 +1322,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get quote14 => 'BeTaller = Tålamod + Disciplin + Tro';
 
   @override
-  String get quote15 => 'Tro på dig själv – processen formar dig.';
+  String get quote15 => 'Tro på dig själv, vägen formar dig.';
 
   @override
   String get quote16 =>
@@ -1332,7 +1332,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get quote17 => 'Visa framsteg varje dag, även om det bara är 1 %.';
 
   @override
-  String get quote18 => 'Spegeln kommer att visa dina framsteg – ha tålamod.';
+  String get quote18 => 'Spegeln kommer att visa dina framsteg, ha tålamod.';
 
   @override
   String get bmiNormal => 'Normal';
@@ -1387,7 +1387,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get onboardingStep4 => 'Se din prognos och poäng';
 
   @override
-  String get hoursShort => 'tim';
+  String get hoursShort => 'h';
 
   @override
   String get selectLanguage => 'Välj språk';
@@ -1520,13 +1520,13 @@ class AppLocalizationsSv extends AppLocalizations {
   String get start => 'Starta';
 
   @override
-  String get pause => 'Paus';
+  String get pause => 'Pausa';
 
   @override
   String get resetTimer => 'Nollställ';
 
   @override
-  String get skipRest => 'Hoppa över vila';
+  String get skipRest => 'Hoppa över vilan';
 
   @override
   String get restart => 'Börja om';
@@ -1589,14 +1589,14 @@ class AppLocalizationsSv extends AppLocalizations {
   String get sectionNutrients => 'Näringsämnen';
 
   @override
-  String get sectionFoods => 'Livsmedel';
+  String get sectionFoods => 'Mat';
 
   @override
   String get sectionSupplements => 'Kosttillskott';
 
   @override
   String todaysPlan(String day) {
-    return 'Dagens plan – $day';
+    return 'Dagens plan: $day';
   }
 
   @override
@@ -1629,7 +1629,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String agePrefix(String range) {
-    return 'Ålder $range';
+    return '$range år';
   }
 
   @override
@@ -1819,7 +1819,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get levelElite => 'Elit';
 
   @override
-  String get levelChampion => 'Mästarklass';
+  String get levelChampion => 'Champion';
 
   @override
   String get levelLegend => 'Legend';
@@ -2117,7 +2117,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Koffein stör den djupa sömnen, och det är då det mesta tillväxthormonet (HGH) frisätts. Långvarig stress höjer kortisolet, som direkt hämmar HGH. En dagbok hjälper dig att hålla fast vid vanor som stödjer tillväxten.';
 
   @override
-  String get wellnessInfoGotIt => 'Uppfattat';
+  String get wellnessInfoGotIt => 'Okej';
 
   @override
   String get insightCaffeineHigh =>
@@ -2125,7 +2125,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get insightStressHigh =>
-      'Stressen är förhöjd den här veckan. Testa några andningsövningar: kortisol blockerar tillväxten.';
+      'Du är mer stressad den här veckan. Testa några andningsövningar: kortisol bromsar tillväxten.';
 
   @override
   String get insightMoodLow =>
@@ -2150,7 +2150,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get progressPhotosHeader => 'FRAMSTEGSFOTON';
 
   @override
-  String get progressPhotosSubtitle => 'Följ din resa i bilder';
+  String get progressPhotosSubtitle => 'Följ din resa i foton';
 
   @override
   String get addProgressPhoto => 'Lägg till foto';
@@ -2235,7 +2235,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get postureCoachHeader => 'HÅLLNINGSCOACH';
 
   @override
-  String get postureCoachSubtitle => 'Självtest med ett foto från sidan';
+  String get postureCoachSubtitle => 'Hållningskoll med ett foto från sidan';
 
   @override
   String get latestScore => 'SENASTE POÄNG';
@@ -2294,7 +2294,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get postureChinTucks => 'Hakindrag';
 
   @override
-  String get postureChinTucksDesc => 'Motverka framskjutet huvud – 3×10 reps.';
+  String get postureChinTucksDesc => 'Motverkar framskjutet huvud. 3×10 reps.';
 
   @override
   String get postureDeadbug => 'Dead bug';
@@ -2580,7 +2580,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get formNoScreen =>
-      'Ställ ett alarm 1 timme före läggdags. Lägg undan alla skärmar. Läs en bok eller stretcha lugnt i stället.';
+      'Ställ ett alarm 1 timme före läggdags. Lägg undan alla skärmar. Läs en bok eller stretcha lugnt istället.';
 
   @override
   String get formSleepEnvironment =>
@@ -2628,7 +2628,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get sciEveningYoga =>
-      'Kvällsyoga hjälper dig att varva ner och slappnar av musklerna före sömnen';
+      'Kvällsyoga hjälper dig att varva ner och får musklerna att slappna av före sömnen';
 
   @override
   String get sciSprintIntervals =>
@@ -2660,7 +2660,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get sciInversionHang =>
-      'Inversion kan slappna av ryggmusklerna. Eventuell längdförändring är tillfällig';
+      'Att hänga upp och ner kan få ryggmusklerna att slappna av. Eventuell längdförändring är tillfällig';
 
   @override
   String get sciProtein =>
@@ -2890,12 +2890,12 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Få i dig minst $grams g protein idag – beräknat utifrån din vikt.';
+    return 'Få i dig minst $grams g protein idag, beräknat utifrån din vikt.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Drick minst $liters L vatten idag – beräknat utifrån din vikt.';
+    return 'Drick minst $liters L vatten idag, beräknat utifrån din vikt.';
   }
 
   @override
@@ -2905,7 +2905,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Få i dig $iu IU D-vitamin idag – från sol, mat eller tillskott.';
+    return 'Få i dig $iu IE D-vitamin idag, från sol, mat eller tillskott.';
   }
 
   @override
@@ -2924,7 +2924,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get supplementVitaminDName => 'D3-vitamin';
 
   @override
-  String get supplementVitaminDDose => '3 000 IU';
+  String get supplementVitaminDDose => '3 000 IE';
 
   @override
   String get supplementVitaminDBenefit =>
@@ -3032,7 +3032,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get testimonial5 =>
-      'Jag skulle ljuga om jag sa att jag inte testat BeTaller. Jag märkte snabbt en verklig skillnad – rekommenderas varmt.';
+      'Jag skulle ljuga om jag sa att jag inte testat BeTaller. Jag märkte snabbt en verklig skillnad. Rekommenderas varmt.';
 
   @override
   String get testimonialDuration5 => '4 månader';
@@ -3139,11 +3139,11 @@ class AppLocalizationsSv extends AppLocalizations {
   String get exploreLabel => 'UTFORSKA';
 
   @override
-  String get explorePosture => 'Hållningsanalys';
+  String get explorePosture => 'Hållningskoll';
 
   @override
   String get explorePostureSub =>
-      'Hållningsanalys och tips för att rätta till den';
+      'Hållningskoll och tips för att rätta till den';
 
   @override
   String get explorePhotos => 'Framstegsfoton';
@@ -3354,14 +3354,14 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'cm – din potential är låst';
+  String get paywallStat1 => 'cm, din potential är låst';
 
   @override
   String get paywallTitle1 => 'Hur många cm\nkan du växa?';
 
   @override
   String get paywallBullet1a =>
-      'Ditt genetiska tak är uträknat – vill du se det?';
+      'Ditt genetiska tak är uträknat, vill du se det?';
 
   @override
   String get paywallBullet1b => 'Hur påverkar din livsstil din tillväxt?';
@@ -3376,14 +3376,13 @@ class AppLocalizationsSv extends AppLocalizations {
   String get paywallTitle2 => 'Din plan\när klar';
 
   @override
-  String get paywallBullet2a =>
-      '8 minuter varje morgon – anpassat för din ryggrad';
+  String get paywallBullet2a => '8 minuter varje morgon för din ryggrad';
 
   @override
-  String get paywallBullet2b => 'Sömn, kost, vatten – allt följs upp';
+  String get paywallBullet2b => 'Sömn, kost, vatten: allt följs upp';
 
   @override
-  String get paywallBullet2c => 'Ett steg närmare varje dag – bryt inte sviten';
+  String get paywallBullet2c => 'Ett steg närmare varje dag, bryt inte sviten';
 
   @override
   String get paywallStat3 => 'framstegsdiagram i realtid';
@@ -3393,29 +3392,29 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get paywallBullet3a =>
-      'Månadsvisa mätningar – se din tillväxt med egna ögon';
+      'Mät varje månad och se din tillväxt med egna ögon';
 
   @override
-  String get paywallBullet3b => 'Vinn 2 cm direkt med hållningsanalysen';
+  String get paywallBullet3b => 'Vinn 2 cm direkt med hållningskollen';
 
   @override
-  String get paywallBullet3c => 'Framstegsfoton – du kommer att se skillnaden';
+  String get paywallBullet3c => 'Framstegsfoton: du kommer att se skillnaden';
 
   @override
-  String get paywallStat4 => 'dagligt program – nivå upp';
+  String get paywallStat4 => 'dagligt program, nivå för nivå';
 
   @override
   String get paywallTitle4 => 'Starkare\nvarje dag';
 
   @override
   String get paywallBullet4a =>
-      'Tjäna XP, lås upp nivåer – vanorna blir ett spel';
+      'Tjäna XP, lås upp nivåer: vanorna blir ett spel';
 
   @override
   String get paywallBullet4b => 'De som nådde sitt mål började här';
 
   @override
-  String get paywallBullet4c => 'Börja nu – första veckan gratis';
+  String get paywallBullet4c => 'Börja nu, första veckan gratis';
 
   @override
   String get paywallRestore => 'Inget tidigare köp hittades';
@@ -3474,7 +3473,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get paywallNutritionDesc =>
-      'Från frukost till middag – en hel dagsplan där protein, kalcium, zink och D-vitamin redan är uträknade.';
+      'Från frukost till middag: en hel dagsplan där protein, kalcium, zink och D-vitamin redan är uträknade.';
 
   @override
   String get paywallScoreUnit => 'BeTaller-poäng';
@@ -3621,11 +3620,11 @@ class AppLocalizationsSv extends AppLocalizations {
       'Följ din förvandling visuellt med foton som du tar regelbundet.';
 
   @override
-  String get tourProgressPostureTitle => 'Hållningsanalys';
+  String get tourProgressPostureTitle => 'Hållningskoll';
 
   @override
   String get tourProgressPostureDesc =>
-      'Få din hållning analyserad från ett foto och se vad du ska jobba på.';
+      'Kolla din hållning med ett foto och se vad du ska jobba på.';
 
   @override
   String get tourAnalysisScoreTitle => 'Din BeTaller-poäng';
@@ -3815,10 +3814,10 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get paywallMonthly => 'Månadsvis';
+  String get paywallMonthly => 'Varje månad';
 
   @override
-  String get paywallWeekly => 'Veckovis';
+  String get paywallWeekly => 'Varje vecka';
 
   @override
   String get paywallFreeTrial => '3 dagar gratis';
@@ -3932,7 +3931,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get postureCheckSave => 'Visa min poäng';
 
   @override
-  String get postureCheckNote => 'Ett självtest, inte en medicinsk bedömning.';
+  String get postureCheckNote => 'En egen koll, inte en medicinsk bedömning.';
 
   @override
   String get paywallTester => 'Testare';
@@ -3994,7 +3993,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get heightPotentialFading => 'Fakta om din';
 
   @override
-  String get fadingAway => 'längdpotential..';
+  String get fadingAway => 'längdpotential';
 
   @override
   String get painHookDesc =>
@@ -4015,7 +4014,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get painSleepDesc =>
-      'Rätt sömn varje natt kan öka produktionen av tillväxthormon med 70 %. BeTaller sköter sömnloggen åt dig – du bara sover.';
+      'Rätt sömn varje natt kan öka produktionen av tillväxthormon med 70 %. BeTaller sköter sömnloggen, du behöver bara sova.';
 
   @override
   String get painSleepTag => 'Uppföljning';
@@ -4430,7 +4429,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get paywallSlidePostureCaption =>
-      'Ett foto från sidan, ett snabbt självtest, en tydlig rutin.';
+      'Ett foto från sidan, en snabb koll, en tydlig rutin.';
 
   @override
   String paywallTrialHeadline(String days) {
@@ -4650,7 +4649,7 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get trophyContinue => 'Fortsätt så';
+  String get trophyContinue => 'Fortsätt';
 
   @override
   String get guideSteps => 'Steg för steg';
@@ -4844,16 +4843,16 @@ class AppLocalizationsSv extends AppLocalizations {
       other: '$days dagar',
       one: '$days dag',
     );
-    return 'Självtest mot vägg $raw/90, för $_temp0 sedan';
+    return 'Koll mot vägg $raw/100, för $_temp0 sedan';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Självtest mot vägg $raw/90, idag';
+    return 'Koll mot vägg $raw/100, idag';
   }
 
   @override
-  String get anBPostureNone => 'Inget hållningstest än.';
+  String get anBPostureNone => 'Ingen hållningskoll än.';
 
   @override
   String anBMeasuring(int days) {
@@ -4879,7 +4878,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get anBGrowthNone =>
-      'Kräver två mätningar med minst 30 dagars mellanrum.';
+      'Kräver två mätningar med ungefär sex månaders mellanrum.';
 
   @override
   String get anBGrowthAdult =>
@@ -4919,10 +4918,10 @@ class AppLocalizationsSv extends AppLocalizations {
   String get anANutrition => 'Bocka av dagens kostvanor';
 
   @override
-  String get anAPostureFirst => 'Gör ett hållningstest på 1 minut';
+  String get anAPostureFirst => 'Gör en hållningskoll på 1 minut';
 
   @override
-  String get anAPostureRedo => 'Gör om hållningstestet';
+  String get anAPostureRedo => 'Gör om hållningskollen';
 
   @override
   String get anAPostureKeep => 'Håll fast vid den dagliga hållningsrutinen';
@@ -5198,7 +5197,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get pgHeadMeaning0 =>
-      'Ditt huvud sitter rakt över axlarna. Behåll det så med en kort daglig återställning.';
+      'Ditt huvud sitter rakt över axlarna. Behåll det så med en kort daglig övning.';
 
   @override
   String get pgHeadMeaning1 =>
@@ -5234,10 +5233,10 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get pgLegacyMeaning =>
-      'Sparat av en äldre version utan de här frågorna. Gör om testet för råd om det här området.';
+      'Sparat av en äldre version utan de här frågorna. Gör om kollen för råd om det här området.';
 
   @override
-  String get pgHowItWorks => 'Så fungerar testet';
+  String get pgHowItWorks => 'Så funkar kollen';
 
   @override
   String get pgYourPosture => 'Din hållning';
@@ -5260,7 +5259,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String pgVsLastCheck(String delta) {
-    return '$delta mot förra testet';
+    return '$delta mot förra kollen';
   }
 
   @override
@@ -5279,30 +5278,30 @@ class AppLocalizationsSv extends AppLocalizations {
   String get pgFixItWith => 'Fixa det med';
 
   @override
-  String get pgRetakeNow => 'Dags för veckans test';
+  String get pgRetakeNow => 'Dags för veckans koll';
 
   @override
   String pgRetakeIn(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
       locale: localeName,
-      other: 'Nästa test om $n dagar',
-      one: 'Nästa test imorgon',
+      other: 'Nästa koll om $n dagar',
+      one: 'Nästa koll imorgon',
     );
     return '$_temp0';
   }
 
   @override
   String get pgRetakeBodyDue =>
-      'Samma vägg, samma tre frågor. Testen varje vecka visar om övningarna fungerar.';
+      'Samma vägg, samma tre frågor. En koll varje vecka visar om övningarna fungerar.';
 
   @override
   String pgRetakeBodyWait(String date) {
-    return 'Gör övningarna ovan fram till $date och gör sedan om testet för att se om de fungerade.';
+    return 'Gör övningarna ovan fram till $date och gör sedan om kollen för att se om de fungerade.';
   }
 
   @override
-  String get pgRetakeCheck => 'Gör om testet';
+  String get pgRetakeCheck => 'Gör om kollen';
 
   @override
   String get pgRetakeAnyway => 'Gör om nu';
@@ -5317,7 +5316,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get pgHistoryOne =>
-      'Det här är ditt första test. Gör om det om 7 dagar så börjar din trend här.';
+      'Det här är din första koll. Gör om den om 7 dagar så börjar din trend här.';
 
   @override
   String get pgPostureIntroTitle => 'Hur rakt står du?';
@@ -5343,7 +5342,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Gör om det en gång i veckan, vid samma tid på dagen.';
 
   @override
-  String get pgStartCheck => 'Starta hållningstest';
+  String get pgStartCheck => 'Starta hållningskollen';
 
   @override
   String pgWeekRange(String start, String end) {
@@ -5540,7 +5539,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get plSetDone => 'Set klart';
 
   @override
-  String get plSkipRest => 'Hoppa över vila';
+  String get plSkipRest => 'Hoppa över vilan';
 
   @override
   String get plNextMove => 'Nästa övning';
@@ -5626,7 +5625,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String plLevelN(int n) {
-    return 'Nv $n';
+    return 'Niv. $n';
   }
 
   @override
@@ -5681,7 +5680,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String plCheckVitaminD(String iu) {
-    return 'D-vitamin $iu IU';
+    return 'D-vitamin $iu IE';
   }
 
   @override
@@ -6034,7 +6033,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get obWhyClothes => 'Kläderna sitter bättre';
 
   @override
-  String get obWhyPhotos => 'Se bättre ut på bild';
+  String get obWhyPhotos => 'Se bättre ut på foton';
 
   @override
   String get obWhyPotential => 'Vill bara veta min potential';
@@ -6126,7 +6125,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get obFirstMuscle => 'Bygga muskler';
 
   @override
-  String get obFirstPhotos => 'Lägga upp fler bilder';
+  String get obFirstPhotos => 'Lägga upp fler foton';
 
   @override
   String get obFirstTeam => 'Provspela för ett lag';
@@ -6243,11 +6242,11 @@ class AppLocalizationsSv extends AppLocalizations {
       'Din plan, dina mål och dina framsteg finns kvar att läsa. Behåll din svit med Pro: bocka av planen och logga vatten och sömn varje dag.';
 
   @override
-  String get ftOutPostureTitle => 'Du har använt ditt gratis hållningstest';
+  String get ftOutPostureTitle => 'Du har använt din gratis hållningskoll';
 
   @override
   String get ftOutPostureBody =>
-      'Ditt resultat finns kvar här. Testa igen varje vecka med Pro och se din hållning bli bättre.';
+      'Ditt resultat finns kvar här. Gör en ny koll varje vecka med Pro och se din hållning bli bättre.';
 
   @override
   String get ftOutPhotosTitle => 'Du har använt din gratis fotojämförelse';
@@ -6296,7 +6295,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get ftWhyNutrition => 'Din dagliga kostplan ingår i Pro';
 
   @override
-  String get ftWhyPosture => 'Hållningstest varje vecka ingår i Pro';
+  String get ftWhyPosture => 'Hållningskoll varje vecka ingår i Pro';
 
   @override
   String get ftWhyPhotos => 'Fotojämförelser ingår i Pro';
@@ -6322,7 +6321,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get ftPreviewTag => 'Smakprov';
 
   @override
-  String get ftPreviewTitle => 'Det var din förhandsvisning';
+  String get ftPreviewTitle => 'Det var ditt smakprov';
 
   @override
   String get ftPreviewBody =>
@@ -6385,7 +6384,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get obTriedFeatStreaks => 'Sviter och nivåer';
 
   @override
-  String get obBedtimeUnknown => 'Vet inte, det varierar';
+  String get obBedtimeUnknown => 'Jag vet inte, det varierar';
 
   @override
   String obBedtimeUnknownHint(String time) {
@@ -6393,7 +6392,7 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get obWorkoutTimeUnknown => 'Vet inte, jag har ingen fast tid';
+  String get obWorkoutTimeUnknown => 'Jag vet inte, jag har ingen fast tid';
 
   @override
   String obWorkoutTimeUnknownHint(String time) {
@@ -6501,7 +6500,7 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get obParentUnknown => 'Vet inte';
+  String get obParentUnknown => 'Jag vet inte';
 
   @override
   String get obParentUnknownHint =>
@@ -6509,7 +6508,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get obEthnicityWhy =>
-      'Används bara för att uppskatta längden på den förälder du inte vet.';
+      'Används bara för att uppskatta den längd du saknar för din förälder.';
 
   @override
   String get resultNoParentNote =>
@@ -6554,7 +6553,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Ingen stor betalning i förväg. Avsluta när du vill i inställningarna för ditt Apple-ID.';
 
   @override
-  String get obBudgetAllTitle => 'Allt i en plan';
+  String get obBudgetAllTitle => 'Allt i ett paket';
 
   @override
   String get obBudgetAllDesc =>
@@ -6631,7 +6630,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get nWb7Body =>
-      'Dina kompisar slutade inte växa den här veckan. Gjorde du?';
+      'Dina kompisar har fortsatt att växa den här veckan. Och du?';
 
   @override
   String get nWb10Title => 'Din prognos kan ha ändrats';
@@ -6699,7 +6698,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String nStreakHookTitle(int streak) {
-    return 'Din svit på $streak dagar dör ikväll';
+    return 'Din svit på $streak dagar tar slut ikväll';
   }
 
   @override
@@ -6765,7 +6764,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get rsProgressTitle => 'Dina set och framsteg';
 
   @override
-  String get rsStageStart => 'Start';
+  String get rsStageStart => 'Början';
 
   @override
   String get rsStageNow => 'Starkare';
@@ -6777,10 +6776,10 @@ class AppLocalizationsSv extends AppLocalizations {
   String get rsLevelLine => 'Set, framsteg och styrka';
 
   @override
-  String get pwBuyWeekly => 'Starta veckoplan';
+  String get pwBuyWeekly => 'Starta veckopaketet';
 
   @override
-  String get pwBuyMonthly => 'Starta månadsplan';
+  String get pwBuyMonthly => 'Starta månadspaketet';
 
   @override
   String get pwBuyLifetime => 'Köp livstidsåtkomst';
@@ -6810,7 +6809,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'I den här åldern blir skelettet sällan längre. Din plan bygger på hållningen, där centimetrarna du tappar på att kuta kommer tillbaka.';
 
   @override
-  String get obHwSub => 'Uppskattningen utgår från din längd i dag.';
+  String get obHwSub => 'Prognosen utgår från din längd idag.';
 
   @override
   String get obFootSub =>
@@ -6869,7 +6868,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get obReplyWhyPhotos =>
-      'På bild är det hållningen som ändrar din längd mest. I appen kan du också jämföra före- och efterbilder.';
+      'På foton är det hållningen som ändrar din längd mest. I appen kan du också jämföra före- och efterfoton.';
 
   @override
   String get obReplyWhyPotential =>
@@ -6897,7 +6896,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get obReplyFirstPhotos =>
-      'Ta en bild dag ett. Senare kommer du att gilla att lägga dem sida vid sida.';
+      'Ta ett foto dag ett. Senare kommer du att gilla att lägga dem sida vid sida.';
 
   @override
   String get obReplyFirstTeam =>
@@ -6927,11 +6926,11 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get obDaySleepSub => 'Påminnelsen som håller ditt äventyr igång';
+  String get obDaySleepSub => 'Så att du orkar imorgon';
 
   @override
   String get obParentsSub =>
-      'Det mesta av din längd kommer från dina föräldrar. De här två talen är grunden för uppskattningen.';
+      'Det mesta av din längd kommer från dina föräldrar. De här två talen är grunden för din prognos.';
 
   @override
   String get obSleepSub =>
@@ -6939,7 +6938,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String obDreamDelta(String delta) {
-    return '$delta över din längd i dag';
+    return '$delta över din längd idag';
   }
 
   @override
@@ -7044,7 +7043,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Dina dagliga mål utgår från din ålder och vikt. Bocka av dem efter hand.';
 
   @override
-  String get tv4PhotosTitle => 'Före- och efterbilder';
+  String get tv4PhotosTitle => 'Före- och efterfoton';
 
   @override
   String get tv4PhotosDesc =>
@@ -7085,18 +7084,18 @@ class AppLocalizationsSv extends AppLocalizations {
       'Dagens pass är annorlunda än gårdagens. Det tar bara några minuter.';
 
   @override
-  String get nFw2Title => 'Din första medalj för dagar i rad är nära';
+  String get nFw2Title => 'Ditt första märke för dagar i rad är nära';
 
   @override
   String get nFw2Body =>
-      'Klara tre dagar i rad så låses medaljen för 3 dagar i rad upp.';
+      'Klara tre dagar i rad så låser du upp märket för 3 dagar i rad.';
 
   @override
   String get nFw3Title => 'Mätdag';
 
   @override
   String get nFw3Body =>
-      'Mät din längd och spara den. Ditt diagram får sin nästa punkt i dag.';
+      'Mät din längd och spara den. Ditt diagram får sin nästa punkt idag.';
 
   @override
   String get nFw4Title => 'Vi kollar din hållning';
@@ -7106,17 +7105,17 @@ class AppLocalizationsSv extends AppLocalizations {
       'Hållningskollen med kameran tar en minut. Se din poäng.';
 
   @override
-  String get nFw5Title => 'Ta din första bild';
+  String get nFw5Title => 'Ta ditt första foto';
 
   @override
   String get nFw5Body =>
-      'Ta en bild i dag. Om några veckor lägger du dem sida vid sida.';
+      'Ta ett foto idag. Om några veckor lägger du dem sida vid sida.';
 
   @override
-  String get nFw6Title => 'Din första vecka är slut i morgon';
+  String get nFw6Title => 'Din första vecka är slut imorgon';
 
   @override
-  String get nFw6Body => 'Klara av i dag så är din veckorapport klar i morgon.';
+  String get nFw6Body => 'Klara av idag så är din veckorapport klar imorgon.';
 
   @override
   String get nFw7Title => 'Din första vecka är klar';
@@ -7274,7 +7273,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get mgTip3 => 'Mät på morgonen. Längden minskar lite under dagen.';
 
   @override
-  String get mgLater => 'Jag kan inte mäta i dag';
+  String get mgLater => 'Jag kan inte mäta idag';
 
   @override
   String get paTitle => 'Dina plansvar';

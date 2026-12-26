@@ -42,11 +42,7 @@ class UnitPrefs {
         return const UnitPrefs(HeightUnit.ftIn, WeightUnit.lb, VolumeUnit.ml);
       case 'GB':
       case 'IE':
-        return const UnitPrefs(
-          HeightUnit.ftIn,
-          WeightUnit.stLb,
-          VolumeUnit.ml,
-        );
+        return const UnitPrefs(HeightUnit.ftIn, WeightUnit.stLb, VolumeUnit.ml);
       default:
         return metric;
     }
@@ -54,8 +50,7 @@ class UnitPrefs {
 
   /// Saves from before the three settings had one useImperial flag.
   /// Imperial meant ft-in and lb; water follows the US only.
-  factory UnitPrefs.fromLegacy(bool useImperial, String? country) =>
-      useImperial
+  factory UnitPrefs.fromLegacy(bool useImperial, String? country) => useImperial
       ? UnitPrefs(
           HeightUnit.ftIn,
           WeightUnit.lb,
@@ -99,7 +94,7 @@ class UnitPrefs {
   // ── Height ────────────────────────────────────────────────────────────
 
   /// Short unit for a bare height number: "cm" or "in".
-  String get heightLabel => imperialHeight ? 'in' : 'cm';
+  String get heightLabel => birimL(imperialHeight ? 'in' : 'cm');
 
   /// A stored cm value in the unit the user reads (cm or total inches).
   double heightNumber(double cm) => imperialHeight ? cm / cmPerInch : cm;
@@ -111,11 +106,11 @@ class UnitPrefs {
   /// A height where growth matters: "173.4 cm" or 5'8½". Half inches,
   /// because a whole-inch display hides months of real growth.
   String formatHeight(double cm) =>
-      imperialHeight ? feetInches(cm) : '${cm.fixedL(1)} cm';
+      imperialHeight ? feetInches(cm) : '${cm.fixedL(1)} $heightLabel';
 
   /// A height where space is tight: "173 cm" or 5'8".
   String formatHeightCompact(double cm) =>
-      imperialHeight ? feetInches(cm, half: false) : '${cm.round()} cm';
+      imperialHeight ? feetInches(cm, half: false) : '${cm.round()} $heightLabel';
 
   /// A chart or scale label: "173" or 5'8".
   String formatHeightAxis(double cm) =>
@@ -143,7 +138,7 @@ class UnitPrefs {
 
   /// "52.4 kg", "115.5 lb" or "8 st 3 lb".
   String formatWeight(double kg) => switch (weight) {
-    WeightUnit.kg => '${kg.fixedL(1)} kg',
+    WeightUnit.kg => '${kg.fixedL(1)} ${birimL('kg')}',
     WeightUnit.lb => '${(kg * lbPerKg).fixedL(1)} lb',
     WeightUnit.stLb => stonesPounds(kg),
   };
@@ -169,10 +164,10 @@ class UnitPrefs {
       (litresToFlOz(litres) / 4).round() * 4;
 
   /// Short water unit: "L" or "fl oz".
-  String get waterUnit => flOz ? 'fl oz' : 'L';
+  String get waterUnit => flOz ? 'fl oz' : birimL('L');
 
   /// The unit glued to a number where space is tight: "2.5L", "84 fl oz".
-  String get waterUnitTight => flOz ? ' fl oz' : 'L';
+  String get waterUnitTight => flOz ? ' fl oz' : birimL('L');
 
   /// Logged against target in one short label: "1.2/2.5L", "40/84 fl oz".
   String waterProgress(double litres, double target) =>
@@ -201,7 +196,9 @@ class UnitPrefs {
   /// The quick amounts in the water sheet, in litres: 0.2/0.3/0.5/1 L, or a
   /// cup, a can, a bottle and a quart in fl oz.
   List<double> get waterQuickAmounts => flOz
-      ? [for (final oz in const [8, 12, 16, 32]) flOzToLitres(oz.toDouble())]
+      ? [
+          for (final oz in const [8, 12, 16, 32]) flOzToLitres(oz.toDouble()),
+        ]
       : const [0.2, 0.3, 0.5, 1.0];
 
   // ── Rates ─────────────────────────────────────────────────────────────

@@ -10,6 +10,7 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:in_app_review/in_app_review.dart';
 
+import '../gokyuzu/baglanti.dart';
 import '../l10n/app_localizations.dart';
 import '../models/onboarding_answers.dart';
 import '../models/reminder.dart';
@@ -7653,7 +7654,8 @@ class _WelcomeScreenState extends State<_WelcomeScreen>
     Navigator.of(context).pushReplacement(
       PageRouteBuilder(
         transitionDuration: const Duration(milliseconds: 500),
-        pageBuilder: (_, _, _) => const MainScreen(),
+        pageBuilder: (_, _, _) =>
+            YeniArayuz.kabuk?.call() ?? const MainScreen(),
         transitionsBuilder: (_, anim, _, child) =>
             FadeTransition(opacity: anim, child: child),
       ),

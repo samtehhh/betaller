@@ -85,7 +85,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     final messenger = ScaffoldMessenger.of(context);
     final provider = context.read<AppProvider>();
     setState(() => _restoring = true);
-    final ok = await PurchaseService().restore();
+    final ok = await PurchaseService().restore() == RestoreOutcome.found;
     if (!mounted) return;
     setState(() => _restoring = false);
     if (ok) {

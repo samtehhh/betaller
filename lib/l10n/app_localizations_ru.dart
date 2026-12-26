@@ -128,11 +128,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get photosBenefit =>
-      'До и после — рядом. Смотри на изменения, а не читай о них.';
+      'До и после, рядом. Смотри на изменения, а не читай о них.';
 
   @override
   String get postureBenefit =>
-      'Голова, плечи и поясница. Ровная осанка показывает до 2–3 см твоего настоящего роста.';
+      'Голова, плечи и поясница. Если стоять ровно, видно до 2–3 см твоего настоящего роста больше.';
 
   @override
   String get reportBenefit =>
@@ -297,7 +297,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get nutritionCritical => 'Питание: всё плохо!';
+  String get nutritionCritical => 'Питание хромает!';
 
   @override
   String get nutritionStrengthen => 'Улучши питание';
@@ -340,7 +340,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String bmiLow(String bmi) {
-    return 'Твой ИМТ — $bmi, это немного мало. Добавь больше белка и калорий.';
+    return 'Твой ИМТ $bmi, это маловато. Добавь больше белка и калорий.';
   }
 
   @override
@@ -351,7 +351,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String bmiHigh(String bmi) {
-    return 'Твой ИМТ — $bmi, это немного много. Сделай упор на здоровую еду.';
+    return 'Твой ИМТ $bmi, это многовато. Сделай упор на здоровую еду.';
   }
 
   @override
@@ -365,7 +365,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String sleepInsufficient(String current, String missing) {
-    return 'Сегодня сна: $current ч — на $missing ч меньше нормы. Ложись пораньше!';
+    return 'Сегодня сна: $current ч, на $missing ч меньше нормы. Ложись пораньше!';
   }
 
   @override
@@ -378,7 +378,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String noRoutinesDone(int total) {
-    return 'Сегодня пока ничего не выполнено. Начни с одного задания — всего их $total!';
+    return 'Сегодня пока ничего не выполнено. Начни с одного задания, всего их $total!';
   }
 
   @override
@@ -388,12 +388,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String streakBuilding(int needed) {
-    return 'Отличный день! Ещё $needed дн. — и начнётся серия.';
+    return 'Отличный день! Ещё $needed дн., и начнётся серия.';
   }
 
   @override
   String streakContinue(int days) {
-    return 'Серия: $days дн.! Чем дольше держишь, тем выше оценка.';
+    return 'Серия: $days дн. Чем дольше держишь, тем выше оценка.';
   }
 
   @override
@@ -402,7 +402,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String fewMeasurements(int count) {
-    return 'Нужно ещё замеров: $count — и мы рассчитаем скорость роста.';
+    return 'Нужно ещё замеров: $count. Тогда мы рассчитаем скорость роста.';
   }
 
   @override
@@ -425,7 +425,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Рассчитано по генетике (рост родителей), скорости роста, ИМТ и возрасту.';
 
   @override
-  String get growthStatus => 'Статус роста';
+  String get growthStatus => 'Как идёт рост';
 
   @override
   String get growthRemaining => 'Ещё впереди';
@@ -498,7 +498,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get progressTitle => 'Отслеживание прогресса';
+  String get progressTitle => 'Прогресс';
 
   @override
   String get totalGrowth => 'Всего';
@@ -648,13 +648,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get reminderEmptyHint =>
-      'Добавь своё: тренировка, витамины, растяжка — что угодно.';
+      'Добавь своё: тренировка, витамины, растяжка, что угодно.';
 
   @override
   String get reminderCustom => 'Напоминание';
 
   @override
-  String get reminderCustomBody => 'Пора — наступило заданное время.';
+  String get reminderCustomBody => 'Заданное время наступило.';
 
   @override
   String get reminderExercise => 'Упражнения';
@@ -746,7 +746,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get profileGroupApp => 'Приложение';
 
   @override
-  String get profileGroupDanger => 'Опасная зона';
+  String get profileGroupDanger => 'Осторожно';
 
   @override
   String profileMemberSince(String date) {
@@ -766,13 +766,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String get bestStreakLabel => 'Лучшая серия';
 
   @override
-  String get achievementLabel => 'Достижение';
+  String get achievementLabel => 'Значок';
 
   @override
-  String get achievements => 'Достижения';
+  String get achievements => 'Значки';
 
   @override
-  String get achievementUnlockedTitle => '🏆 Новое достижение!';
+  String get achievementUnlockedTitle => '🏆 Новый значок!';
 
   @override
   String get reminderTapHint => 'Нажми, чтобы изменить время и дни';
@@ -824,11 +824,11 @@ class AppLocalizationsRu extends AppLocalizations {
       'Рост родителей определяет твой генетический потенциал.';
 
   @override
-  String get pastHeights => 'Прошлый рост';
+  String get pastHeights => 'Прошлые замеры';
 
   @override
   String get pastHeightsInfo =>
-      'Укажи, какой у тебя был рост в разном возрасте. Что не помнишь — оставь пустым.';
+      'Укажи, какой у тебя был рост в разном возрасте. Что не помнишь, оставь пустым.';
 
   @override
   String get heightHint => 'Введи рост...';
@@ -852,7 +852,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get nutritionQuality => 'КАЧЕСТВО ПИТАНИЯ';
 
   @override
-  String get nutritionDesc => 'Белок, молочка, овощи, фрукты';
+  String get nutritionDesc => 'Белок, молочное, овощи, фрукты';
 
   @override
   String get nutritionBad => 'Плохо';
@@ -950,11 +950,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tipMorningMeasure =>
-      'Измеряй рост утром. За день диски позвоночника сжимаются, и ты становишься чуть ниже, поэтому утренний замер самый точный.';
+      'Измеряй рост утром. За день диски позвоночника сжимаются, и рост чуть уменьшается, поэтому утренний замер самый точный.';
 
   @override
   String get tipProteinSpread =>
-      'Распределяй белок по приёмам пищи. Не ешь всё сразу — добавляй белок в каждый приём.';
+      'Распределяй белок по приёмам пищи. Не ешь всё сразу, добавляй белок в каждый приём.';
 
   @override
   String get tipGrowthHormone =>
@@ -970,7 +970,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tipSwimming =>
-      'Плавание — лучший спорт, чтобы нагрузить всё тело и поддержать рост.';
+      'Плавание нагружает всё тело и лучше других видов спорта поддерживает рост.';
 
   @override
   String get tipStress =>
@@ -1019,11 +1019,11 @@ class AppLocalizationsRu extends AppLocalizations {
       'Йога и растяжка перед сном. Снимают стресс и расслабляют мышцы.';
 
   @override
-  String get routineProtein => 'Белок';
+  String get routineProtein => 'Белок в еде';
 
   @override
   String get routineProteinDesc =>
-      'Яйца, курица, рыба, молочка. Минимум 1,5 г белка на кг веса в день.';
+      'Яйца, курица, рыба, молочные продукты. Минимум 1,5 г белка на кг веса в день.';
 
   @override
   String get routineCalcium => 'Кальций и витамин D';
@@ -1051,7 +1051,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get routineSleepDesc =>
-      'Гормон роста выделяется во сне. С 22:00 до 6:00 — золотые часы.';
+      'Гормон роста выделяется во сне. Самые ценные часы с 22:00 до 6:00.';
 
   @override
   String get routineNoScreen => 'Без экранов перед сном';
@@ -1100,7 +1100,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get routineDeadliftStretchDesc =>
-      'Растяжка в стиле становой тяги для гибких задних мышц бедра и более сильной спины.';
+      'Наклон с прямой спиной для гибкой задней поверхности бёдер и более сильной спины.';
 
   @override
   String get routineOverheadPress => 'Жим над головой';
@@ -1117,39 +1117,39 @@ class AppLocalizationsRu extends AppLocalizations {
       'Многократные прыжки на скакалке нагружают кости ног и помогают их укреплять.';
 
   @override
-  String get routinePilatesCore => 'Пилатес на кор';
+  String get routinePilatesCore => 'Пилатес для кора';
 
   @override
   String get routinePilatesCoreDesc =>
-      'Упражнения пилатеса на кор помогают держать позвоночник ровно и улучшают осанку.';
+      'Упражнения пилатеса для кора помогают держать позвоночник ровно и улучшают осанку.';
 
   @override
   String get routineInversionHang => 'Вис вниз головой';
 
   @override
   String get routineInversionHangDesc =>
-      'Перевёрнутый вис может расслабить мышцы спины. Любое изменение роста временно.';
+      'Вис вниз головой может расслабить мышцы спины. Любое изменение роста временно.';
 
   @override
   String get routineZincIntake => 'Продукты с цинком';
 
   @override
   String get routineZincIntakeDesc =>
-      'Ешь продукты с цинком в течение дня — он нужен для выработки гормона роста.';
+      'Ешь продукты с цинком в течение дня: он нужен для выработки гормона роста.';
 
   @override
   String get routineVitaminDSunlight => 'Витамин D и солнце';
 
   @override
   String get routineVitaminDSunlightDesc =>
-      'Бывай на прямом солнце минимум 15 минут — для витамина D и роста костей.';
+      'Бывай на прямом солнце минимум 15 минут: это нужно для витамина D и роста костей.';
 
   @override
   String get routineArginineFoods => 'Продукты с аргинином';
 
   @override
   String get routineArginineFoodsDesc =>
-      'Ешь продукты с аргинином — он стимулирует выработку гормона роста.';
+      'Ешь продукты с аргинином: он стимулирует выработку гормона роста.';
 
   @override
   String get routineDailyCalories => 'Норма калорий';
@@ -1163,7 +1163,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get routineSleepEnvironmentDesc =>
-      'Сделай в спальне темно и прохладно — так выделяется больше мелатонина и гормона роста.';
+      'Сделай в спальне темно и прохладно: так выделяется больше мелатонина и гормона роста.';
 
   @override
   String get routinePreSleepRoutine => 'Спокойный вечер';
@@ -1263,46 +1263,46 @@ class AppLocalizationsRu extends AppLocalizations {
   String get achieveFirstCm => 'Первый сантиметр';
 
   @override
-  String get achieveFirstCmDesc => 'Зафиксируй общий прирост 1 см';
+  String get achieveFirstCmDesc => 'Вырасти на 1 см';
 
   @override
-  String get achieveThreeCm => '+3 см';
+  String get achieveThreeCm => 'Прирост 3 см';
 
   @override
-  String get achieveThreeCmDesc => 'Зафиксируй общий прирост 3 см';
+  String get achieveThreeCmDesc => 'Вырасти на 3 см';
 
   @override
-  String get achieveFiveCm => '+5 см';
+  String get achieveFiveCm => 'Прирост 5 см';
 
   @override
-  String get achieveFiveCmDesc => 'Зафиксируй общий прирост 5 см';
+  String get achieveFiveCmDesc => 'Вырасти на 5 см';
 
   @override
-  String get achieveTenCm => '+10 см';
+  String get achieveTenCm => 'Прирост 10 см';
 
   @override
-  String get achieveTenCmDesc => 'Зафиксируй общий прирост 10 см';
+  String get achieveTenCmDesc => 'Вырасти на 10 см';
 
   @override
   String get quote1 => 'Будь лучше, чем вчера. Каждый день.';
 
   @override
   String get quote2 =>
-      'Рост не случается за одну ночь, но каждая ночь приближает тебя к цели.';
+      'За одну ночь не вырастают, но каждая ночь приближает тебя к цели.';
 
   @override
-  String get quote3 => 'Рост требует терпения — не сдавайся!';
+  String get quote3 => 'Рост требует терпения, не сдавайся!';
 
   @override
   String get quote4 =>
-      'Шаг, который ты делаешь сегодня, — фундамент завтрашнего дня.';
+      'Шаг, который ты делаешь сегодня, станет фундаментом завтрашнего дня.';
 
   @override
   String get quote5 =>
       'Дисциплина начинается там, где заканчивается мотивация.';
 
   @override
-  String get quote6 => 'Твоё тело скажет тебе спасибо — продолжай!';
+  String get quote6 => 'Твоё тело скажет тебе спасибо, продолжай!';
 
   @override
   String get quote7 => 'Границы своего потенциала задаёшь только ты.';
@@ -1311,7 +1311,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get quote8 => 'Маленькие шаги приводят к большим переменам.';
 
   @override
-  String get quote9 => 'Лучшая инвестиция — в себя.';
+  String get quote9 => 'Лучше всего вкладываться в себя.';
 
   @override
   String get quote10 => 'С каждым днём ты всё ближе к цели.';
@@ -1320,27 +1320,26 @@ class AppLocalizationsRu extends AppLocalizations {
   String get quote11 => 'Меняться трудно, но жалеть ещё труднее.';
 
   @override
-  String get quote12 => 'Твоё тело — твой храм. Береги его.';
+  String get quote12 => 'Тело у тебя одно, береги его.';
 
   @override
-  String get quote13 =>
-      'Твой соперник — твоё вчерашнее «я». Обгони его сегодня!';
+  String get quote13 => 'Твой соперник сегодня: вчерашний ты. Обгони его!';
 
   @override
-  String get quote14 => 'BeTaller = Терпение + Дисциплина + Вера';
+  String get quote14 => 'BeTaller = терпение + дисциплина + вера';
 
   @override
-  String get quote15 => 'Верь в себя — путь сам тебя изменит.';
+  String get quote15 => 'Верь в себя, и путь сам тебя изменит.';
 
   @override
   String get quote16 =>
-      'Не говори сегодня «не могу» — не придётся жалеть завтра.';
+      'Не говори сегодня «не могу», и завтра не придётся жалеть.';
 
   @override
   String get quote17 => 'Становись лучше каждый день, пусть даже на 1%.';
 
   @override
-  String get quote18 => 'Зеркало покажет твой прогресс — наберись терпения.';
+  String get quote18 => 'Зеркало покажет твой прогресс, наберись терпения.';
 
   @override
   String get bmiNormal => 'Норма';
@@ -1364,7 +1363,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get velocitySlow => 'Медленно';
 
   @override
-  String get velocityVeryLow => 'Очень низко';
+  String get velocityVeryLow => 'Очень медленно';
 
   @override
   String durationMinutes(String min) {
@@ -1386,7 +1385,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get onboardingStep1 => 'Введи личные данные';
 
   @override
-  String get onboardingStep2 => 'Укажи свой прошлый рост';
+  String get onboardingStep2 => 'Укажи прошлые замеры';
 
   @override
   String get onboardingStep3 => 'Оцени свои привычки';
@@ -1408,14 +1407,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pastHeightsTip =>
-      'Если не помнишь рост в каком-то возрасте — оставь пустым. Хватит 1–2 значений.';
+      'Если не помнишь рост в каком-то возрасте, оставь пустым. Хватит 1–2 значений.';
 
   @override
-  String get obPastHeightsTitle => 'Прошлый рост';
+  String get obPastHeightsTitle => 'Прошлые замеры';
 
   @override
   String get obPastHeightsSubPart1 =>
-      'Твой прошлый рост делает прогноз точнее.';
+      'Прошлые замеры делают твой прогноз точнее.';
 
   @override
   String get obPastHeightsSubPart2 => ' ';
@@ -1439,7 +1438,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String personalizedProtein(String amount) {
-    return 'Яйца, курица, рыба, молочка. Минимум $amount г белка в день.';
+    return 'Яйца, курица, рыба, молочные продукты. Минимум $amount г белка в день.';
   }
 
   @override
@@ -1449,7 +1448,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String personalizedSleep(String hours) {
-    return 'Гормон роста выделяется во сне. Спи минимум $hours ч. С 22:00 до 6:00 — золотые часы.';
+    return 'Гормон роста выделяется во сне. Спи минимум $hours ч. Самые ценные часы с 22:00 до 6:00.';
   }
 
   @override
@@ -1461,7 +1460,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get scoreS => 'Отлично! Ты выходишь на пик своего потенциала.';
 
   @override
-  String get scoreA => 'Всё идёт отлично! Немного улучшений — и ты на вершине.';
+  String get scoreA => 'Всё идёт отлично! Ещё немного, и ты на вершине.';
 
   @override
   String get scoreB =>
@@ -1475,7 +1474,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get scoreF =>
-      'Начни прямо сейчас! Маленький шаг каждый день — большая разница.';
+      'Начни прямо сейчас! Маленький шаг каждый день даёт большую разницу.';
 
   @override
   String get cmPerYear => 'см/год';
@@ -1524,7 +1523,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get doneExclamation => 'Готово!';
 
   @override
-  String get start => 'Старт';
+  String get start => 'Начать';
 
   @override
   String get pause => 'Пауза';
@@ -1584,7 +1583,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get scientificReferences => 'Научные источники';
 
   @override
-  String get relatedRoutines => 'Похожие задания';
+  String get relatedRoutines => 'Связанные задания';
 
   @override
   String get nutritionTitle => 'Питание';
@@ -1603,7 +1602,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return 'План на сегодня — $day';
+    return 'План на сегодня, $day';
   }
 
   @override
@@ -1767,7 +1766,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get featureProgress => 'Прогресс и замеры';
 
   @override
-  String get featureAchievements => 'Достижения и серии';
+  String get featureAchievements => 'Значки и серии';
 
   @override
   String get planMonthly => 'Месяц';
@@ -1974,10 +1973,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get standingBelowAverage => 'Ниже среднего';
 
   @override
-  String get standingShort => 'Ниже сверстников';
+  String get standingShort => 'Ниже ровесников';
 
   @override
-  String get yourHeightStanding => 'ТВОЙ РОСТ СРЕДИ СВЕРСТНИКОВ';
+  String get yourHeightStanding => 'ТВОЙ РОСТ СРЕДИ РОВЕСНИКОВ';
 
   @override
   String get bellCurveCaption => 'Как распределяется рост в твоём возрасте';
@@ -2067,7 +2066,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get stressToday => 'Стресс сегодня';
 
   @override
-  String get stressVeryCalmLabel => 'Полное спокойствие — лучшее для роста';
+  String get stressVeryCalmLabel => 'Полное спокойствие, лучшее для роста';
 
   @override
   String get stressCalmLabel => 'Спокойно';
@@ -2080,7 +2079,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get stressVeryStressedLabel =>
-      'Сильный стресс — кортизол блокирует гормон роста';
+      'Сильный стресс: кортизол блокирует гормон роста';
 
   @override
   String get stressTapToLog => 'Нажми и отметь, как ты сегодня';
@@ -2120,14 +2119,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get wellnessInfoBody =>
-      'Кофеин мешает глубокому сну, а именно в нём выделяется больше всего гормона роста (СТГ). Постоянный стресс повышает кортизол, который напрямую подавляет СТГ. Дневник помогает не бросать привычки, которые поддерживают рост.';
+      'Кофеин мешает глубокому сну, а именно в нём выделяется больше всего гормона роста. Постоянный стресс повышает кортизол, который напрямую подавляет гормон роста. Дневник помогает не бросать привычки, которые поддерживают рост.';
 
   @override
   String get wellnessInfoGotIt => 'Понятно';
 
   @override
   String get insightCaffeineHigh =>
-      'На этой неделе много кофеина. Попробуй пить меньше — будет лучше сон и больше СТГ.';
+      'На этой неделе много кофеина. Попробуй пить меньше: улучшится сон и будет больше гормона роста.';
 
   @override
   String get insightStressHigh =>
@@ -2135,7 +2134,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get insightMoodLow =>
-      'В последнее время настроение на нуле. Помогут солнце, сон и лёгкая активность.';
+      'В последнее время настроение низкое. Помогут солнце, сон и лёгкая активность.';
 
   @override
   String get insightGreat =>
@@ -2143,7 +2142,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get insightDefault =>
-      'С самочувствием всё в порядке. Продолжай отмечать — выводы будут точнее.';
+      'С самочувствием всё в порядке. Продолжай отмечать, и выводы станут точнее.';
 
   @override
   String get insightNeedMoreData =>
@@ -2268,7 +2267,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get howToTakePhoto => 'КАК СДЕЛАТЬ ФОТО';
 
   @override
-  String get takePosturePhoto => 'Сфоткать осанку';
+  String get takePosturePhoto => 'Сфотографировать осанку';
 
   @override
   String get postureExcellent => 'Отлично';
@@ -2304,7 +2303,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get postureChinTucksDesc =>
-      'Исправляет голову, выдвинутую вперёд — 3×10 повторов.';
+      'Исправляет голову, выдвинутую вперёд: 3×10 повторов.';
 
   @override
   String get postureDeadbug => 'Мёртвый жук';
@@ -2404,7 +2403,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get recipesAboutBody =>
-      'Подобранные рецепты, которые дают энергию для роста. Фильтруй по типу блюда или по нутриенту, чтобы найти то, что подходит твоему плану.';
+      'Рецепты, которые помогают расти. Фильтруй по приёму пищи или нутриенту и находи то, что подходит твоему плану.';
 
   @override
   String get animHintSpinalDecomp => 'Растяжка плеч и спины';
@@ -2419,7 +2418,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get animHintHighImpact => 'Сильная ударная нагрузка на кости';
 
   @override
-  String get animHintMetabolicBurst => 'Взрывная метаболическая тренировка';
+  String get animHintMetabolicBurst => 'Взрывная тренировка';
 
   @override
   String get animHintFullBodyStretch => 'Бодрящая растяжка всего тела';
@@ -2437,7 +2436,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get animHintFullBodyMotion => 'Движение всего тела';
 
   @override
-  String get animHintPosteriorChain => 'Растяжка задней цепи';
+  String get animHintPosteriorChain => 'Растяжка задней поверхности тела';
 
   @override
   String get animHintMuscleGrowth => 'Топливо для мышц';
@@ -2455,7 +2454,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get animHintIgf1 => 'Поддержка IGF-1';
 
   @override
-  String get animHintHghAmino => 'Аминокислота для СТГ';
+  String get animHintHghAmino => 'Аминокислоты для гормона роста';
 
   @override
   String get animHintCalciumAbsorption => 'Усвоение кальция';
@@ -2467,7 +2466,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get animHintPostureCorrection => 'Коррекция осанки';
 
   @override
-  String get animHintMindBody => 'Баланс тела и разума';
+  String get animHintMindBody => 'Баланс тела и ума';
 
   @override
   String get animHintCoreStability => 'Стабильность кора';
@@ -2482,7 +2481,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get animHintHghSurge => 'Высокоинтенсивная тренировка';
 
   @override
-  String get animHintPeakHgh => 'Окно пика СТГ';
+  String get animHintPeakHgh => 'Пик гормона роста';
 
   @override
   String get animHintMelatonin => 'Больше мелатонина';
@@ -2534,7 +2533,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get formDeadliftStretch =>
-      'Встань, ноги на ширине таза. Наклонись от бёдер с ровной спиной. Тянись к носкам — почувствуй растяжение в задней поверхности бёдер и спине.';
+      'Ноги на ширине таза. Наклонись от бёдер с ровной спиной. Тянись к носкам и почувствуй растяжение в задней поверхности бёдер и спине.';
 
   @override
   String get formOverheadPress =>
@@ -2554,7 +2553,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get formProtein =>
-      'Распредели белок на 3–4 приёма пищи. Ешь яйца, курицу, рыбу, молочку и бобовые.';
+      'Распредели белок на 3–4 приёма пищи. Ешь яйца, курицу, рыбу, молочные продукты и бобовые.';
 
   @override
   String get formCalciumVitaminD =>
@@ -2566,11 +2565,11 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get formAvoidJunk =>
-      'Меняй фастфуд на нормальную еду, а сладкие напитки — на воду. Читай состав и избегай переработанных продуктов.';
+      'Меняй фастфуд на нормальную еду, а сладкие напитки на воду. Читай состав и избегай переработанных продуктов.';
 
   @override
   String get formZincIntake =>
-      'Добавь в рацион красное мясо, тыквенные семечки, нут, кешью и устрицы. Цель — 8–11 мг в день.';
+      'Добавь в рацион красное мясо, тыквенные семечки, нут, кешью и устрицы. Цель: 8–11 мг в день.';
 
   @override
   String get formVitaminDSunlight =>
@@ -2578,7 +2577,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get formArginineFoods =>
-      'Добавляй в еду орехи, семечки, индейку, курицу, сою и молочку. Лучше всего — перед сном.';
+      'Добавляй в еду орехи, семечки, индейку, курицу, сою и молочные продукты. Лучше всего перед сном.';
 
   @override
   String get formDailyCalories =>
@@ -2586,7 +2585,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get formQualitySleep =>
-      'Ложись спать до 22:00. В комнате должно быть темно и прохладно. После 14:00 — без кофеина.';
+      'Ложись спать до 22:00. В комнате должно быть темно и прохладно. После 14:00 никакого кофеина.';
 
   @override
   String get formNoScreen =>
@@ -2654,7 +2653,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get sciDeadliftStretch =>
-      'Растяжка в стиле становой тяги для гибких задних мышц бедра и более сильной спины';
+      'Наклон с прямой спиной для гибкой задней поверхности бёдер и более сильной спины';
 
   @override
   String get sciOverheadPress =>
@@ -2670,7 +2669,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get sciInversionHang =>
-      'Перевёрнутый вис может расслабить мышцы спины. Любое изменение роста временно';
+      'Вис вниз головой может расслабить мышцы спины. Любое изменение роста временно';
 
   @override
   String get sciProtein =>
@@ -2678,7 +2677,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get sciCalciumVitaminD =>
-      'Кальций и витамин D — главный строительный материал для плотности и роста костей в длину';
+      'Кальций и витамин D нужны, чтобы кости были плотными и росли в длину';
 
   @override
   String get sciWater =>
@@ -2900,22 +2899,22 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Съешь сегодня минимум $grams г белка — рассчитано по твоему весу.';
+    return 'Съешь сегодня минимум $grams г белка, рассчитано по твоему весу.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Выпей сегодня минимум $liters л воды — рассчитано по твоему весу.';
+    return 'Выпей сегодня минимум $liters л воды, рассчитано по твоему весу.';
   }
 
   @override
   String routineCalorieAmountDesc(int kcal) {
-    return 'Сегодня старайся набрать около $kcal ккал — это энергия для роста.';
+    return 'Сегодня старайся набрать около $kcal ккал: это энергия для роста.';
   }
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Получи сегодня $iu МЕ витамина D — от солнца, из еды или добавки.';
+    return 'Получи сегодня $iu МЕ витамина D: от солнца, из еды или добавки.';
   }
 
   @override
@@ -3043,7 +3042,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get testimonial5 =>
-      'Не буду врать — без BeTaller тут не обошлось. Разница заметна быстро, очень советую.';
+      'Не буду врать, без BeTaller тут не обошлось. Разница заметна быстро, очень советую.';
 
   @override
   String get testimonialDuration5 => '4 месяца';
@@ -3053,7 +3052,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get designedForYouDesc =>
-      'BeTaller создан специально, чтобы помочь тебе дойти до своего генетического предела и даже превзойти его. Каждая функция — для тебя.';
+      'BeTaller создан, чтобы помочь тебе дойти до своего генетического предела и даже превзойти его. Каждая функция для тебя.';
 
   @override
   String get greetingAllDone => 'Отлично! 🎯';
@@ -3073,17 +3072,17 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String greetingStreak3(int streak) {
-    return 'Дней подряд: $streak. Большинство сдаются. А ты — нет.';
+    return 'Дней подряд: $streak. Большинство сдаются. А ты нет.';
   }
 
   @override
-  String get greetingMorning => 'Доброе утро. Новый день — новый шанс.';
+  String get greetingMorning => 'Доброе утро. Новый день, новый шанс.';
 
   @override
   String get greetingAfternoon => 'Сегодня отличный день, чтобы начать серию.';
 
   @override
-  String get greetingEvening => 'Выполни задачи — начни серию.';
+  String get greetingEvening => 'Выполни задачи и начни серию.';
 
   @override
   String get todayCompleted => 'Сегодня выполнено ✓';
@@ -3140,7 +3139,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get analysisComparison => 'Сравнение';
 
   @override
-  String get analysisGrowth => 'Статус роста';
+  String get analysisGrowth => 'Как идёт рост';
 
   @override
   String get analysisWeakestHint => 'Здесь оценку поднять проще всего.';
@@ -3191,11 +3190,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get aiAnalysisLabel => 'АНАЛИЗ РОСТА';
 
   @override
-  String get peerCompareLabel => 'СРАВНЕНИЕ СО СВЕРСТНИКАМИ';
+  String get peerCompareLabel => 'СРАВНЕНИЕ С РОВЕСНИКАМИ';
 
   @override
   String peerCompareText(int topPct) {
-    return 'Ты в топ-$topPct% среди сверстников';
+    return 'Ты в топ-$topPct% среди ровесников';
   }
 
   @override
@@ -3224,21 +3223,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get notifProteinBody =>
-      'Начни неделю мощно! Белок — в каждый приём пищи.';
+      'Начни неделю мощно! Белок в каждый приём пищи.';
 
   @override
-  String get notifNewWeekTitle => '✨ Новая неделя — новые цели!';
+  String get notifNewWeekTitle => '✨ Новая неделя, новые цели!';
 
   @override
   String get notifNewWeekBody =>
-      'Не пропускай задания на этой неделе. Маленькие шаги — большая разница!';
+      'Не пропускай задания на этой неделе. Маленькие шаги, большая разница!';
 
   @override
   String get notifSleepTitle => '😴 Пора спать!';
 
   @override
   String get notifSleepBody =>
-      'Пик гормона роста — с 22:00 до 2:00. Отложи телефон!';
+      'Пик гормона роста с 22:00 до 2:00. Отложи телефон!';
 
   @override
   String get notifPostureTitle => '🧍 Проверь осанку!';
@@ -3287,7 +3286,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get notifPostureCheckBody =>
-      'Не склоняй шею к телефону! Сиди и ходи прямо.';
+      'Не наклоняй шею к телефону! Сиди и ходи прямо.';
 
   @override
   String get notifWeekendTitle => '✨ Мотивация на выходные';
@@ -3315,7 +3314,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get notifEarlySleepBody =>
-      'Завтра понедельник! Начни неделю бодро — выспись.';
+      'Завтра понедельник! Выспись и начни неделю бодро.';
 
   @override
   String get notifStreak3Title => '🔥 3 дня подряд!';
@@ -3364,14 +3363,14 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'см — твой потенциал пока закрыт';
+  String get paywallStat1 => 'см, твой потенциал пока закрыт';
 
   @override
   String get paywallTitle1 => 'На сколько см\nты можешь вырасти?';
 
   @override
   String get paywallBullet1a =>
-      'Твой генетический потолок уже рассчитан — хочешь посмотреть?';
+      'Твой генетический потолок уже рассчитан. Хочешь посмотреть?';
 
   @override
   String get paywallBullet1b => 'Как образ жизни влияет на твой рост?';
@@ -3386,14 +3385,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paywallTitle2 => 'Твой план\nготов';
 
   @override
-  String get paywallBullet2a =>
-      '8 минут каждое утро — специально для твоего позвоночника';
+  String get paywallBullet2a => '8 минут каждое утро для твоего позвоночника';
 
   @override
-  String get paywallBullet2b => 'Сон, питание, вода — всё под контролем';
+  String get paywallBullet2b => 'Сон, питание, вода: всё под контролем';
 
   @override
-  String get paywallBullet2c => 'Каждый день на шаг ближе — не прерывай серию';
+  String get paywallBullet2c => 'Каждый день на шаг ближе, не прерывай серию';
 
   @override
   String get paywallStat3 => 'графики прогресса в реальном времени';
@@ -3403,29 +3401,29 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get paywallBullet3a =>
-      'Замеры каждый месяц — увидь свой рост своими глазами';
+      'Замеры каждый месяц: увидь свой рост своими глазами';
 
   @override
   String get paywallBullet3b => 'Плюс 2 см прямо сейчас с анализом осанки';
 
   @override
-  String get paywallBullet3c => 'Фото прогресса — ты увидишь разницу';
+  String get paywallBullet3c => 'Фото прогресса: ты увидишь разницу';
 
   @override
-  String get paywallStat4 => 'программа на каждый день — растёшь в уровнях';
+  String get paywallStat4 => 'программа на каждый день, уровень за уровнем';
 
   @override
   String get paywallTitle4 => 'Сильнее\nс каждым днём';
 
   @override
   String get paywallBullet4a =>
-      'Получай XP, открывай уровни — привычки превращаются в игру';
+      'Получай XP, открывай уровни: привычки превращаются в игру';
 
   @override
   String get paywallBullet4b => 'Все, кто дошёл до цели, начинали здесь';
 
   @override
-  String get paywallBullet4c => 'Начни сейчас — первая неделя бесплатно';
+  String get paywallBullet4c => 'Начни сейчас, первая неделя бесплатно';
 
   @override
   String get paywallRestore => 'Прошлых покупок не найдено';
@@ -3440,11 +3438,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paywallHeightUnit => 'целевой рост';
 
   @override
-  String get paywallHeightTitle => 'На сколько ты можешь вырасти?';
+  String get paywallHeightTitle => 'На сколько ты ещё можешь вырасти?';
 
   @override
   String get paywallHeightDesc =>
-      'Мы вместе учитываем генетику, образ жизни и осанку и строим прогноз по годам. Ничего не высечено в камне: каждый твой шаг его обновляет.';
+      'Мы учитываем вместе генетику, образ жизни и осанку и строим прогноз по годам. Ничего не решено раз и навсегда: каждый твой шаг его обновляет.';
 
   @override
   String get paywallGrowthUnit => 'за этот год';
@@ -3460,11 +3458,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paywallPostureUnit => 'оценка осанки';
 
   @override
-  String get paywallPostureTitle => 'Осанка — ключ к твоим заданиям';
+  String get paywallPostureTitle => 'Осанка: ключ к твоим заданиям';
 
   @override
   String get paywallPostureDesc =>
-      'Быстрая проверка из 3 вопросов: голова, плечи и поясница — и точные упражнения, чтобы исправить каждое.';
+      'Быстрая проверка из 3 вопросов: голова, плечи и поясница. И точные упражнения, чтобы исправить каждое.';
 
   @override
   String get paywallReportUnit => 'заданий выполнено';
@@ -3484,7 +3482,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get paywallNutritionDesc =>
-      'От завтрака до ужина — полный план на день, где белок, кальций, цинк и витамин D уже посчитаны.';
+      'Полный план на день от завтрака до ужина: белок, кальций, цинк и витамин D уже посчитаны.';
 
   @override
   String get paywallScoreUnit => 'Оценка BeTaller';
@@ -3500,7 +3498,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paywallPhotosUnit => 'видимая разница';
 
   @override
-  String get paywallPhotosTitle => 'Докажи перемены фотками';
+  String get paywallPhotosTitle => 'Докажи перемены на фото';
 
   @override
   String get paywallPhotosDesc =>
@@ -3517,11 +3515,11 @@ class AppLocalizationsRu extends AppLocalizations {
       'Настроим BeTaller вместе. Твой следующий шаг уже ждёт.';
 
   @override
-  String get journeyStep1Title => 'Собираем данные';
+  String get journeyStep1Title => 'Твои данные';
 
   @override
   String get journeyStep1Desc =>
-      'Узнаём твой рост, возраст и образ жизни и рассчитываем потенциал.';
+      'Узнаём твой рост, возраст и образ жизни и считаем, до какого роста ты можешь дорасти.';
 
   @override
   String get journeyStep2Title => 'Знакомство с приложением';
@@ -3531,11 +3529,11 @@ class AppLocalizationsRu extends AppLocalizations {
       'Пройдёмся по всем функциям: что они делают и как ими пользоваться.';
 
   @override
-  String get journeyStep3Title => 'Дальше — ты';
+  String get journeyStep3Title => 'Дальше всё в твоих руках';
 
   @override
   String get journeyStep3Desc =>
-      'Ты выполняешь свои ежедневные задания, а мы следим за прогрессом.';
+      'Ты выполняешь задания на день, а мы следим за прогрессом.';
 
   @override
   String get journeyNow => 'СЕЙЧАС';
@@ -3551,7 +3549,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourHomeStreakDesc =>
-      'Растёт, пока ты держишь дисциплину. Пропустишь день — начнётся заново.';
+      'Растёт, пока ты держишь дисциплину. Пропустишь день, и она начнётся заново.';
 
   @override
   String get tourHomeXpTitle => 'Твой уровень';
@@ -3565,14 +3563,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourHomeGoalsDesc =>
-      'Задания, задачи и цель по воде на день — всё одним взглядом, чтобы ничего не упустить.';
+      'Задания, задачи и цель по воде на день одним взглядом, чтобы ничего не упустить.';
 
   @override
   String get tourHomeTrackTitle => 'Учёт воды и сна';
 
   @override
   String get tourHomeTrackDesc =>
-      'Отмечай воду и сон прямо здесь — за пару секунд.';
+      'Отмечай воду и сон прямо здесь за пару секунд.';
 
   @override
   String get tourPlanTabsTitle => 'Три вкладки: Сегодня, Дисциплина, Питание';
@@ -3614,7 +3612,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourPlanMonthGoalsDesc =>
-      'Фото прогресса, проверка осанки и замеры за месяц — то, что не стоит пропускать.';
+      'Фото прогресса, проверка осанки и замеры за месяц: их не стоит пропускать.';
 
   @override
   String get tourProgressHeightTitle => 'Твой текущий рост';
@@ -3652,7 +3650,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Показывает прогноз твоего итогового роста и как он меняется по годам.';
 
   @override
-  String get tourAnalysisPeerTitle => 'Сравнение со сверстниками';
+  String get tourAnalysisPeerTitle => 'Сравнение с ровесниками';
 
   @override
   String get tourAnalysisPeerDesc =>
@@ -3684,7 +3682,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourHomeReminderDesc =>
-      'Когда придёт следующее напоминание — и его можно изменить прямо отсюда.';
+      'Когда придёт следующее напоминание. Его можно изменить прямо отсюда.';
 
   @override
   String get tourHomeChallengesTitle => 'Твои челленджи';
@@ -3694,7 +3692,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Выполняй активные челленджи и получай дополнительные XP.';
 
   @override
-  String get tourHomeGrowthTitle => 'Статус роста';
+  String get tourHomeGrowthTitle => 'Как идёт твой рост';
 
   @override
   String get tourHomeGrowthDesc =>
@@ -3712,7 +3710,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourPlanProgramHeaderDesc =>
-      'В этом кольце — общий прогресс, текущий уровень и день.';
+      'В этом кольце общий прогресс, текущий уровень и день.';
 
   @override
   String get tourPlanProgramLevelsTitle => 'Уровни';
@@ -3740,7 +3738,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourProgressChartDesc =>
-      'Прошлые замеры на графике — и куда ты движешься.';
+      'Смотри прошлые замеры на графике и понимай, куда ты движешься.';
 
   @override
   String get tourProgressReportTitle => 'Отчёт за неделю';
@@ -3759,21 +3757,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tourAnalysisRadarDesc =>
-      'Генетика, скорость роста, питание, сон и дисциплина на радарной диаграмме — и твоё самое слабое место.';
+      'Генетика, скорость роста, питание, сон и дисциплина на одной диаграмме. Видно твоё самое слабое место.';
 
   @override
   String get tourAnalysisDailyNeedsTitle => 'Твои нормы на день';
 
   @override
   String get tourAnalysisDailyNeedsDesc =>
-      'Сколько тебе нужно белка, калорий, сна и воды в день — с учётом роста и веса.';
+      'Сколько тебе нужно белка, калорий, сна и воды в день с учётом роста и веса.';
 
   @override
   String get journeyDataDoneTitle => 'Первый шаг пройден';
 
   @override
   String get journeyDataDoneSubtitle =>
-      'Данные и потенциал у нас. Дальше — знакомство с приложением.';
+      'Данные и потенциал у нас есть. Теперь знакомство с приложением.';
 
   @override
   String get journeyContinue => 'Далее';
@@ -3837,7 +3835,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Не удалось загрузить варианты покупки, попробуй ещё раз';
 
   @override
-  String get paywallCtaAlt => 'Продолжить';
+  String get paywallCtaAlt => 'Далее';
 
   @override
   String get paywallTrialDisclaimer =>
@@ -3890,7 +3888,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get resultFootnote =>
-      'Это оценка по росту родителей и данным графиков роста. Не медицинская рекомендация.';
+      'Прогноз по росту родителей и данным графиков роста. Не медицинская рекомендация.';
 
   @override
   String get postureCheckTitle => 'Быстрая проверка осанки';
@@ -3970,7 +3968,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Мы рассчитаем твой потенциал\nпо генетике, возрасту и образу жизни.';
 
   @override
-  String get introTitle2 => 'Каждый день —\nна шаг выше';
+  String get introTitle2 => 'Каждый день\nна шаг выше';
 
   @override
   String get introSubtitle2 =>
@@ -4004,14 +4002,14 @@ class AppLocalizationsRu extends AppLocalizations {
   String get heightPotentialFading => 'Факты о твоём';
 
   @override
-  String get fadingAway => 'потенциале роста..';
+  String get fadingAway => 'потенциале роста';
 
   @override
   String get painHookDesc =>
       'Без правильных привычек каждый день навсегда уносит сантиметры. Но это ещё можно изменить.';
 
   @override
-  String get painGeneticTitle => 'Генетика — это не всё';
+  String get painGeneticTitle => 'Генетика решает не всё';
 
   @override
   String get painGeneticDesc =>
@@ -4025,13 +4023,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get painSleepDesc =>
-      'Правильный сон каждую ночь может повысить выработку гормона роста на 70%. BeTaller сам ведёт учёт сна — тебе остаётся только спать.';
+      'Правильный сон каждую ночь может повысить выработку гормона роста на 70%. BeTaller сам ведёт учёт, тебе остаётся только спать.';
 
   @override
   String get painSleepTag => 'Учёт';
 
   @override
-  String get painPostureTitle => 'Плюс сантиметры уже сейчас — с осанкой';
+  String get painPostureTitle => 'Осанка даёт сантиметры уже сейчас';
 
   @override
   String get painPostureDesc =>
@@ -4045,7 +4043,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get painExerciseDesc =>
-      'Утренняя растяжка, вис, упражнения для спины: BeTaller всё подготовил и расписал за тебя. Всего 8–12 минут в день.';
+      'Утренняя растяжка, вис, упражнения для спины: BeTaller всё подготовил и расписал. Всего 8–12 минут в день.';
 
   @override
   String get painExerciseTag => 'Задания';
@@ -4061,7 +4059,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get painNutritionTag => 'Питание';
 
   @override
-  String get painTrackingTitle => 'Смотри на свой рост своими глазами';
+  String get painTrackingTitle => 'Увидь свой рост своими глазами';
 
   @override
   String get painTrackingDesc =>
@@ -4093,7 +4091,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get weeklyWorkout => 'Тренировки в неделю';
 
   @override
-  String get workoutsPerWeek => 'Тренировок в неделю';
+  String get workoutsPerWeek => 'тренировок в неделю';
 
   @override
   String get whatsYourEthnicity => 'Твоё происхождение?';
@@ -4117,7 +4115,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get dontWantToAnswer => 'Не хочу отвечать';
 
   @override
-  String get footSizeLabel => 'Размер стопы';
+  String get footSizeLabel => 'Размер обуви';
 
   @override
   String get selectYourSize => 'Выбери размер';
@@ -4195,7 +4193,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get didYouKnowFact2 => 'Сжатие позвоночника крадёт 1,5–3 см роста';
 
   @override
-  String get didYouKnowFact3 => 'Недосып снижает СТГ на 70%';
+  String get didYouKnowFact3 => 'Недосып снижает гормон роста на 70%';
 
   @override
   String get transformJourneyBegins => 'Твой путь к переменам\nначинается';
@@ -4277,7 +4275,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get levelWarrior => 'Воин';
 
   @override
-  String get levelGodTier => 'Уровень бога';
+  String get levelGodTier => 'Уровень «бог»';
 
   @override
   String get levelDesc0 => 'Заложи фундамент';
@@ -4373,7 +4371,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String readTimeMinutes(int minutes) {
-    return '$minutes мин чтения';
+    return '$minutes мин';
   }
 
   @override
@@ -4394,7 +4392,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String predictionConfidenceHint(String percent) {
-    return 'Добавь замеры роста — и точность прогноза вырастет до $percent%';
+    return 'Добавь замеры роста, и точность прогноза вырастет до $percent%';
   }
 
   @override
@@ -4412,7 +4410,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Каждый замер сразу попадает на кривую.';
 
   @override
-  String get paywallSlideAnalysisTitle => 'Пять показателей — одна фигура';
+  String get paywallSlideAnalysisTitle => 'Пять показателей, одна фигура';
 
   @override
   String get paywallSlideAnalysisCaption => 'Радар покажет твоё слабое место.';
@@ -4421,8 +4419,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paywallSlidePotentialTitle => 'Узнай свой потенциал';
 
   @override
-  String get paywallSlidePotentialCaption =>
-      'Смотри, где ты среди сверстников.';
+  String get paywallSlidePotentialCaption => 'Смотри, где ты среди ровесников.';
 
   @override
   String get paywallSlideDisciplineTitle => 'Держи серию';
@@ -4479,7 +4476,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get obMealsSubtitle =>
-      'Нажми на время, чтобы подстроить его под свой распорядок.';
+      'Нажми на время, чтобы поменять его под свой распорядок.';
 
   @override
   String obMealsCount(String count) {
@@ -4503,7 +4500,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get obCaloriesSubtitle =>
-      'Хватит примерной оценки — потом уточним вместе.';
+      'Хватит примерной оценки, потом уточним вместе.';
 
   @override
   String get obNotSure => 'Не знаю';
@@ -4591,7 +4588,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String planPreviewTraining(int days) {
-    return '$days дн. тренировок в неделю — для роста';
+    return '$days дн. тренировок в неделю, чтобы расти';
   }
 
   @override
@@ -4614,7 +4611,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get nRestBody =>
-      'Хватит десяти минут растяжки. Восстановление — тоже часть плана.';
+      'Хватит десяти минут растяжки. Восстановление тоже часть плана.';
 
   @override
   String nProteinTitle(int grams) {
@@ -4632,14 +4629,14 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get nWaterBody => 'Один стакан сейчас — и ты в графике на сегодня.';
+  String get nWaterBody => 'Один стакан сейчас, и ты в графике на сегодня.';
 
   @override
-  String get nSleepTitle => 'Пора закругляться';
+  String get nSleepTitle => 'Пора готовиться ко сну';
 
   @override
   String nSleepBody(String hours) {
-    return 'Твоя цель — $hours ч. Экраны выключить, свет приглушить.';
+    return 'Твоя цель: $hours ч. Экраны выключить, свет приглушить.';
   }
 
   @override
@@ -4660,7 +4657,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String nTrialEndBody(String price) {
-    return 'Дальше — $price. Твой план и прогресс сохранятся в любом случае.';
+    return 'Дальше $price. Твой план и прогресс сохранятся в любом случае.';
   }
 
   @override
@@ -4738,7 +4735,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get anNoScoreBody =>
-      'Запиши сегодня сон, немного воды или одну тренировку — и появится первая оценка.';
+      'Запиши сегодня сон, немного воды или одну тренировку, и появится первая оценка.';
 
   @override
   String get anFastestWin => 'Самый быстрый плюс';
@@ -4748,7 +4745,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get anBreakdownHint =>
-      'Каждый показатель оценивается от 0 до 100 по твоим данным. Процент — это его вес в оценке.';
+      'Каждый показатель оценивается от 0 до 100 по твоим данным. Процент показывает его вес в оценке.';
 
   @override
   String anWeight(int n) {
@@ -4865,12 +4862,12 @@ class AppLocalizationsRu extends AppLocalizations {
       few: '$days дня',
       one: '$days день',
     );
-    return 'Проверка у стены $raw/90, $_temp0 назад';
+    return 'Проверка у стены $raw/100, $_temp0 назад';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Проверка у стены $raw/90, сегодня';
+    return 'Проверка у стены $raw/100, сегодня';
   }
 
   @override
@@ -4886,7 +4883,7 @@ class AppLocalizationsRu extends AppLocalizations {
       few: '$days дня',
       one: '$days день',
     );
-    return 'Последний замер — $_temp0 назад';
+    return 'Последний замер $_temp0 назад';
   }
 
   @override
@@ -4901,7 +4898,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'Нужно два замера с разницей минимум 30 дней.';
+  String get anBGrowthNone => 'Нужны два замера с разницей примерно в полгода.';
 
   @override
   String get anBGrowthAdult =>
@@ -4947,7 +4944,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get anAPostureRedo => 'Пройди проверку осанки ещё раз';
 
   @override
-  String get anAPostureKeep => 'Не бросай ежедневные задания на осанку';
+  String get anAPostureKeep => 'Продолжай ежедневные задания на осанку';
 
   @override
   String get anAMeasure => 'Измерь рост прямо сейчас';
@@ -5060,7 +5057,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get anUnlockSourcesTitle => 'Узнай, откуда берутся твои сантиметры';
 
   @override
-  String get anUnlockNeedsTitle => 'Твои нормы на день — уже рассчитаны';
+  String get anUnlockNeedsTitle => 'Твои нормы на день уже рассчитаны';
 
   @override
   String get anUnlockCta => 'Открыть';
@@ -5070,7 +5067,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get anFlowResultBody =>
-      'Твой прошлый рост теперь на той же кривой, что и твои замеры и потенциал.';
+      'Твои прошлые замеры теперь на той же кривой, что и новые замеры и потенциал.';
 
   @override
   String get anFlowOpenAnalysis => 'Открыть анализ';
@@ -5125,7 +5122,7 @@ class AppLocalizationsRu extends AppLocalizations {
       few: '$days дня',
       one: '$days день',
     );
-    return 'Рост тот же, разница — $_temp0. Сначала меняются осанка и фигура, а рост подтягивается за месяцы.';
+    return 'Рост тот же, разница $_temp0. Сначала меняются осанка и фигура, а рост прибавляется за месяцы.';
   }
 
   @override
@@ -5142,7 +5139,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String pgOnePhotoBody(String date) {
-    return 'Сделай следующее $date в той же позе — и увидишь первое сравнение.';
+    return 'Сделай следующее $date в той же позе и увидишь первое сравнение.';
   }
 
   @override
@@ -5150,7 +5147,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pgEmptyBody =>
-      'Одно фото раз в две недели, та же поза, то же место, с указанием роста. Через несколько месяцев сможешь листать от первого дня до сегодня.';
+      'Одно фото раз в две недели, та же поза, то же место, с указанием роста. Через несколько месяцев можно будет сравнить первый день и сегодня.';
 
   @override
   String get pgTakeFirstPhoto => 'Сделать первое фото';
@@ -5231,7 +5228,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pgHeadMeaning1 =>
-      'Когда ты расслабляешься, голова уходит вперёд. Так бывает у многих из-за телефона — и это быстро исправляется.';
+      'Когда ты расслабляешься, голова уходит вперёд. Так бывает у многих из-за телефона, и это быстро исправляется.';
 
   @override
   String get pgHeadMeaning2 =>
@@ -5325,7 +5322,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pgRetakeBodyDue =>
-      'Та же стена, те же три вопроса. Проверки каждую неделю покажут, работают ли упражнения.';
+      'Та же стена, те же три вопроса. Проверка каждую неделю покажет, работают ли упражнения.';
 
   @override
   String pgRetakeBodyWait(String date) {
@@ -5348,7 +5345,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pgHistoryOne =>
-      'Это твоя первая проверка. Пройди её снова через 7 дней — отсюда начнётся твоя динамика.';
+      'Это твоя первая проверка. Пройди её снова через 7 дней, отсюда начнётся твоя динамика.';
 
   @override
   String get pgPostureIntroTitle => 'Насколько ровно ты стоишь?';
@@ -5363,7 +5360,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pgPostureStep2 =>
-      'Сделай фото сбоку, всё тело в кадре, — чтобы потом было с чем сравнить.';
+      'Сделай фото сбоку, всё тело в кадре, чтобы потом было с чем сравнить.';
 
   @override
   String get pgPostureStep3 =>
@@ -5413,7 +5410,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get pgNextWeekFocus => 'Фокус на следующую неделю';
+  String get pgNextWeekFocus => 'Главное на следующую неделю';
 
   @override
   String pgFocusPlan(int n, int done) {
@@ -5515,7 +5512,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String plDoseSecondsSide(int sets, int seconds) {
-    return '$sets × $seconds с на каждую сторону';
+    return '$sets × $seconds с на сторону';
   }
 
   @override
@@ -5623,7 +5620,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String plNextDayTomorrow(int day) {
-    return 'День $day откроется завтра. Отдых — тоже часть роста.';
+    return 'День $day откроется завтра. Отдых тоже часть роста.';
   }
 
   @override
@@ -5782,7 +5779,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get plRecipes => 'Рецепты';
 
   @override
-  String get plRecipesSub => 'Быстрые блюда с большим количеством белка';
+  String get plRecipesSub => 'Быстрые белковые блюда';
 
   @override
   String get plNutritionGuide => 'Гид по питанию';
@@ -5847,7 +5844,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get plFoodBulgur => 'Булгур';
 
   @override
-  String get plFoodAyran => 'Айран (кисломолочный напиток)';
+  String get plFoodAyran => 'Айран';
 
   @override
   String get plFoodTuna => 'Тунец (консервы)';
@@ -5949,14 +5946,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get pwSlideNutritionCaption =>
-      'Цели по белку, кальцию и витамину D на день — лично для тебя.';
+      'Цели по белку, кальцию и витамину D на каждый день, рассчитанные для тебя.';
 
   @override
   String get pwSlideChartTitle => 'Смотри, как растёт кривая';
 
   @override
   String get pwSlideChartCaption =>
-      'Каждый замер ложится на путь к твоему потенциалу.';
+      'Каждый замер продолжает путь к твоему потенциалу.';
 
   @override
   String get pwSlideScoreTitle => 'Одна оценка твоих привычек';
@@ -5965,7 +5962,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get pwSlideScoreCaption => 'Узнай, какую привычку исправить первой.';
 
   @override
-  String get pwSlidePostureTitle => 'Стань выше уже сегодня';
+  String get pwSlidePostureTitle => 'Стой ровнее уже сегодня';
 
   @override
   String get pwSlidePostureCaption =>
@@ -5999,7 +5996,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tv3PotentialDesc =>
-      'Твой рост сегодня — и то, до чего ты можешь дойти. План сокращает разницу.';
+      'Твой рост сегодня и то, до чего ты можешь дорасти. План сокращает разницу.';
 
   @override
   String get tv3TodayTitle => 'План на сегодня';
@@ -6021,7 +6018,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tv3NutritionDesc =>
-      'Белок, кальций, витамин D и вода — рассчитано под твоё тело.';
+      'Белок, кальций, витамин D и вода, рассчитанные под тебя.';
 
   @override
   String get tv3ChartTitle => 'Следи за кривой';
@@ -6035,7 +6032,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get tv3ScoreDesc =>
-      'Одно число о том, как у тебя дела. Сначала подтяни самую слабую зону.';
+      'Одно число о том, как у тебя дела. Сначала подтяни самое слабое место.';
 
   @override
   String get tv3Next => 'Далее';
@@ -6088,11 +6085,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get obTriedFirst => 'Нет, это первое';
 
   @override
-  String get obTriedStoppedTitle => 'Одно число не даст тебе мотивации';
+  String get obTriedStoppedTitle => 'Одно число не даст мотивации';
 
   @override
   String get obTriedStoppedBody =>
-      'Большинство приложений просто дают число. BeTaller превращает его в план на каждый день, который можно отмечать, — с напоминаниями в удобное тебе время.';
+      'Большинство приложений просто дают число. BeTaller превращает его в план на каждый день, который можно отмечать, с напоминаниями в удобное тебе время.';
 
   @override
   String get obTriedStillTitle => 'Оставь то, что тебе помогает';
@@ -6102,7 +6099,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'BeTaller добавляет ежедневную часть: план по твоим ответам, который можно отмечать шаг за шагом.';
 
   @override
-  String get obTriedFirstTitle => 'Отличное место для старта';
+  String get obTriedFirstTitle => 'Хорошее место для старта';
 
   @override
   String get obTriedFirstBody =>
@@ -6163,13 +6160,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String get obFirstTeam => 'Попробую попасть в команду';
 
   @override
-  String get obFirstFeelGood => 'Ничего особенного, просто буду кайфовать';
+  String get obFirstFeelGood => 'Ничего особенного, просто будет приятно';
 
   @override
   String get obBuiltChip => 'Создано для тебя';
 
   @override
-  String get obBuiltTitle => 'Твой план — под тебя';
+  String get obBuiltTitle => 'План под тебя';
 
   @override
   String get obBuiltReason => 'Твоя причина';
@@ -6181,7 +6178,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get obBuiltWhen => 'Когда дойдёшь до цели';
 
   @override
-  String get obBuiltBlockers => 'Что мешает — уже решено';
+  String get obBuiltBlockers => 'Что мешает и как мы это решим';
 
   @override
   String get obFixForget => 'Напоминания в выбранное тобой время';
@@ -6271,7 +6268,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get ftOutDayBody =>
-      'План, цели и прогресс остаются здесь — их можно читать. Сохрани серию с Pro: отмечай план и записывай воду и сон каждый день.';
+      'План, цели и прогресс остаются здесь, их можно читать. Сохрани серию с Pro: отмечай план и записывай воду и сон каждый день.';
 
   @override
   String get ftOutPostureTitle => 'Бесплатная проверка осанки использована';
@@ -6342,11 +6339,12 @@ class AppLocalizationsRu extends AppLocalizations {
   String get ftWhyArticle => 'Вся библиотека входит в Pro';
 
   @override
-  String get ftPlanLocked => 'План можно читать здесь. А отмечать его — в Pro.';
+  String get ftPlanLocked =>
+      'План можно читать здесь. Отмечать его можно в Pro.';
 
   @override
   String get ftNutritionLocked =>
-      'Цели и блюда можно читать здесь. А отмечать их — в Pro.';
+      'Цели и блюда можно читать здесь. Отмечать их можно в Pro.';
 
   @override
   String get ftPreviewTag => 'Превью';
@@ -6374,7 +6372,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get ftReportLockedBody =>
-      'Каждый день в сравнении с планом, твои цели, рост и один фокус на следующую неделю.';
+      'Каждый день в сравнении с планом, твои цели, рост и одна главная вещь на следующую неделю.';
 
   @override
   String get ftPhotosLockedTitle => 'Сравни эти два фото';
@@ -6384,8 +6382,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Бесплатное сравнение уже использовано. С Pro можно двигать ползунок между любыми двумя фото.';
 
   @override
-  String get ftArticleFreeLine =>
-      'Первая статья бесплатно. Выбери ту, что хочешь.';
+  String get ftArticleFreeLine => 'Первая статья бесплатно. Выбери любую.';
 
   @override
   String get plFinishWorkout => 'Завершить';
@@ -6394,7 +6391,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get obTriedMostApps => 'Большинство приложений';
 
   @override
-  String get obTriedThatsIt => 'Одно число — и всё.';
+  String get obTriedThatsIt => 'Одно число, и всё.';
 
   @override
   String get obTriedPlanLabel => 'Твой день в BeTaller';
@@ -6419,7 +6416,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String obBedtimeUnknownHint(String time) {
-    return 'Предложим $time — исходя из того, сколько сна нужно в твоём возрасте. Можно поменять в любой момент.';
+    return 'Предложим $time: столько сна нужно в твоём возрасте. Можно поменять в любой момент.';
   }
 
   @override
@@ -6442,7 +6439,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get obNotifSubtitleSuggested =>
-      'Настроено на время из твоих ответов, а где ответа не было — с нашей подсказкой. Всё можно поменять в любой момент.';
+      'Настроено на время из твоих ответов, а где ответа не было, с нашей подсказкой. Всё можно поменять в любой момент.';
 
   @override
   String get plFoodBrownRice => 'Бурый рис';
@@ -6484,12 +6481,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String achieveGrowthImpDesc(String amount) {
-    return 'Зафиксируй общий прирост $amount';
+    return 'Вырасти на $amount';
   }
 
   @override
   String get postureBenefitIn =>
-      'Голова, плечи и поясница. Ровная осанка показывает примерно на 1 дюйм больше твоего настоящего роста.';
+      'Голова, плечи и поясница. Если стоять ровно, видно примерно на 1 дюйм больше твоего настоящего роста.';
 
   @override
   String get notifPostureBodyIn =>
@@ -6509,7 +6506,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get routineProteinDescLb =>
-      'Яйца, курица, рыба, молочка. Минимум 0,7 г белка на фунт веса в день.';
+      'Яйца, курица, рыба, молочные продукты. Минимум 0,7 г белка на фунт веса в день.';
 
   @override
   String pwPersonalTitle(String height) {
@@ -6527,7 +6524,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String pwPersonalBedtime(String time) {
-    return 'Напоминание успокоиться перед отбоем в $time';
+    return 'Напоминание готовиться ко сну перед отбоем в $time';
   }
 
   @override
@@ -6551,14 +6548,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get resultFootnoteEstimated =>
-      'Это оценка по данным графиков роста и среднему росту взрослых. Не медицинская рекомендация.';
+      'Прогноз по данным графиков роста и среднему росту взрослых. Не медицинская рекомендация.';
 
   @override
   String get obBudgetChip => 'ЧЕСТНАЯ ЦЕНА';
 
   @override
   String get obBudgetTitle =>
-      'Цена BeTaller по карману каждому подростку, который хочет расти';
+      'BeTaller по карману каждому подростку, который хочет вырасти';
 
   @override
   String get obBudgetDesc =>
@@ -6584,7 +6581,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Никакого крупного платежа сразу. Отменить можно в любой момент в настройках Apple ID.';
 
   @override
-  String get obBudgetAllTitle => 'Всё в одном плане';
+  String get obBudgetAllTitle => 'Всё в одном тарифе';
 
   @override
   String get obBudgetAllDesc =>
@@ -6681,7 +6678,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get nWb21Title => 'План ещё нужен?';
 
   @override
-  String get nWb21Body => 'Он сохранён. Одно касание, и ты снова в деле.';
+  String get nWb21Body => 'Он сохранён. Одно касание, и продолжаем.';
 
   @override
   String nWb30Title(String name) {
@@ -6732,7 +6729,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get nStreakHookBody => 'Одна рутина спасёт её.';
+  String get nStreakHookBody => 'Одно задание её спасёт.';
 
   @override
   String get nPostureHookTitle => 'Проверь спину прямо сейчас';
@@ -6770,7 +6767,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get rsLockedSubtitle =>
-      'Мы рассчитали, каким высоким ты можешь стать. Твоё число заблокировано ниже.';
+      'Мы рассчитали, до какого роста ты можешь вырасти. Твоё число пока закрыто, оно ниже.';
 
   @override
   String get rsUnlock => 'Открыть мой результат';
@@ -6779,10 +6776,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get rsPaywallHeadline => 'Твоё число готово. Открываем?';
 
   @override
-  String get rsLockedChart => 'Узнай, к чему ты идёшь';
+  String get rsLockedChart => 'Узнай, до какого роста дойдёшь';
 
   @override
-  String get rsLineHeight => 'Твой взрослый рост';
+  String get rsLineHeight => 'Твой рост во взрослом возрасте';
 
   @override
   String get rsLineGrowth => 'Сколько ещё вырастешь';
@@ -6797,7 +6794,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get rsStageStart => 'Старт';
 
   @override
-  String get rsStageNow => 'Становишься сильнее';
+  String get rsStageNow => 'Силы больше';
 
   @override
   String get rsStagePeak => 'Полная сила';
@@ -6806,16 +6803,16 @@ class AppLocalizationsRu extends AppLocalizations {
   String get rsLevelLine => 'Подходы, прогресс и рост силы';
 
   @override
-  String get pwBuyWeekly => 'Начать недельный план';
+  String get pwBuyWeekly => 'Начать на неделю';
 
   @override
-  String get pwBuyMonthly => 'Начать месячный план';
+  String get pwBuyMonthly => 'Начать на месяц';
 
   @override
   String get pwBuyLifetime => 'Купить навсегда';
 
   @override
-  String get obGenderSub => 'У парней и девушек рост идёт по разным кривым.';
+  String get obGenderSub => 'У парней и девушек рост идёт по-разному.';
 
   @override
   String get obBirthSub =>
@@ -6828,7 +6825,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get obAgeReplyGrowing =>
-      'Ты в возрасте роста. Это как раз то время, когда мы вместе будем работать над твоим ростом!';
+      'Сейчас ты растёшь. Это как раз то время, когда мы вместе будем работать над твоим ростом!';
 
   @override
   String get obAgeReplyLate =>
@@ -6916,7 +6913,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Ты много тренируешься. Поэтому мы повышаем твою цель по белку.';
 
   @override
-  String get obReplyFirstWardrobe => 'Можешь уже думать о новой длине брюк.';
+  String get obReplyFirstWardrobe => 'Можно уже думать о новой длине брюк.';
 
   @override
   String get obReplyFirstMuscle =>
@@ -6953,8 +6950,7 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get obDaySleepSub =>
-      'Напоминание, с которым твоё приключение продолжается';
+  String get obDaySleepSub => 'Напоминание, с которым ты не остановишься';
 
   @override
   String get obParentsSub =>
@@ -7045,14 +7041,15 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get obReplyGoal90 =>
-      '90 дней хватает, чтобы осанка и привычки закрепились. Первую перемену ты увидишь в том, как стоишь.';
+      'За 90 дней осанка и привычки успевают закрепиться. Первую перемену ты увидишь в том, как стоишь.';
 
   @override
   String get obReplyGoal120 =>
       'За 120 дней привычки встают на место. Всё это время мы будем вместе следить за твоими замерами.';
 
   @override
-  String get obReplyGoal180 => 'За полгода реально увидеть рост на измерениях.';
+  String get obReplyGoal180 =>
+      'За полгода реально увидеть прибавку на рулетке.';
 
   @override
   String get obReplyGoal365 =>
@@ -7162,21 +7159,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get nPmFirstBody =>
-      'Твоё личное блюдо готово. Если не хочешь, макросы и нужные тебе нутриенты тоже готовы. Первый приём пищи не пропускай ни в коем случае.';
+      'Твоя еда по плану готова. Не хочешь её? Твои белки, жиры, углеводы и нужные нутриенты тоже посчитаны. Не пропускай первый приём пищи.';
 
   @override
   String nPmMealTitle(String name, int n) {
-    return '$name, время приёма пищи № $n.';
+    return '$name, время приёма пищи $n.';
   }
 
   @override
   String nPmMealTitleNoName(int n) {
-    return 'Время приёма пищи № $n.';
+    return 'Время приёма пищи $n.';
   }
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return '$protein г белка и $calcium мг кальция. Этот приём пищи не пропускай ни в коем случае.';
+    return '$protein г белка и $calcium мг кальция. Не пропускай этот приём пищи.';
   }
 
   @override
@@ -7247,7 +7244,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get libPosture => 'Осанка';
 
   @override
-  String get libWeights => 'Отягощения';
+  String get libWeights => 'С весом';
 
   @override
   String get libWeightsNote =>
@@ -7320,7 +7317,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get paGoal => 'Длительность программы';
 
   @override
-  String get paBedtime => 'Время сна';
+  String get paBedtime => 'Отбой';
 
   @override
   String get paWorkoutTime => 'Время тренировки';

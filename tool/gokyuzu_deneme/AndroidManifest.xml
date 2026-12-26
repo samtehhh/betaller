@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Deneme uygulaması: gerçek BeTaller'ın yanında durur, betaller:// bağlantılarını ondan almaz. -->
+    <application android:label="BeTaller Yeni" tools:replace="android:label">
+        <activity android:name="com.samettondes.betaller.MainActivity" android:exported="true">
+            <intent-filter tools:node="removeAll" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

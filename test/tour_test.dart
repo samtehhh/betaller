@@ -294,7 +294,7 @@ void main() {
   });
 
   testWidgets('no tour for someone who has seen it', (t) async {
-    await pumpMain(t, _blob(journey: 3)..['seenV3Tour'] = true);
+    await pumpMain(t, _blob(journey: 3)..['seenV4Tour'] = true);
     await settle(t, 1500);
     expect(find.byType(FeatureTourOverlay), findsNothing);
     await t.pumpWidget(const SizedBox());

@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../providers/app_provider.dart';
 import '../utils/constants.dart';
+import '../gokyuzu/baglanti.dart';
 import '../l10n/app_localizations.dart';
 import 'main_screen.dart';
 import 'onboarding_screen.dart';
@@ -67,13 +68,14 @@ class _SplashScreenState extends State<SplashScreen>
         final provider = context.read<AppProvider>();
         Widget destination;
         if (provider.profile == null) {
-          destination = const OnboardingScreen();
+          destination =
+              YeniArayuz.baslangic?.call() ?? const OnboardingScreen();
         } else {
-          destination = const MainScreen();
+          destination = YeniArayuz.kabuk?.call() ?? const MainScreen();
         }
         Navigator.of(context).pushReplacement(
           PageRouteBuilder(
-            pageBuilder: (_, __, ___) => destination,
+            pageBuilder: (_, _, _) => destination,
             transitionDuration: Duration.zero,
           ),
         );

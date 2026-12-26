@@ -133,7 +133,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get postureBenefit => '頭・肩・腰をチェック。姿勢を正すと、本来の身長が最大2〜3 cm高く見えます。';
 
   @override
-  String get reportBenefit => '1週間を1日ずつ採点して、どこで崩れたかを確認しよう。';
+  String get reportBenefit => '1週間を1日ずつ採点して、どこで崩れたかを確認しましょう。';
 
   @override
   String get photosCta => '写真を追加';
@@ -372,7 +372,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String noRoutinesDone(int total) {
-    return '今日はまだルーティンを完了していません。$total個のうち1つから始めよう！';
+    return '今日はまだルーティンを完了していません。$total個のうち1つから始めましょう！';
   }
 
   @override
@@ -635,7 +635,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get reminderLabelHint => '何をお知らせしますか？';
 
   @override
-  String get reminderEmptyHint => 'トレーニング、ビタミン、ストレッチなど、必要なものを自由に追加しよう。';
+  String get reminderEmptyHint => 'トレーニング、ビタミン、ストレッチなど、必要なものを自由に追加しましょう。';
 
   @override
   String get reminderCustom => 'リマインダー';
@@ -671,7 +671,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notificationsOff => 'リマインダー：オフ';
 
   @override
-  String get premium => 'プレミアムにアップグレード';
+  String get premium => 'Proにアップグレード';
 
   @override
   String get premiumSubtitle => 'すべての機能を解放';
@@ -714,7 +714,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get reset => 'リセット';
 
   @override
-  String get premiumSoon => 'プレミアムは近日公開！';
+  String get premiumSoon => 'Proは近日公開！';
 
   @override
   String get brandingSubtitle => 'あなたの成長の可能性を見つけよう';
@@ -797,7 +797,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get birthDateLabel => '生年月日';
 
   @override
-  String get bodyMeasurements => '体のサイズ';
+  String get bodyMeasurements => '身長と体重';
 
   @override
   String get bodyInfo => '分析には現在の身長と体重が必要です。';
@@ -806,7 +806,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get geneticData => '遺伝データ';
 
   @override
-  String get geneticInfo => '両親の身長から遺伝的なポテンシャルを算出します。';
+  String get geneticInfo => '両親の身長から、遺伝的な伸びしろを算出します。';
 
   @override
   String get pastHeights => '過去の身長';
@@ -884,7 +884,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get splashJourneySubtitle => 'あなたの挑戦が始まります。🚀';
 
   @override
-  String get splashPlanSubtitle => 'あなた専用のプランができました。\n身長のポテンシャルを見てみませんか？';
+  String get splashPlanSubtitle => 'あなた専用のプランができました。\n身長の可能性を見てみませんか？';
 
   @override
   String get doneBtn => '完了';
@@ -906,7 +906,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String growthPotential(String cm, String unit) {
-    return '+$cm $unit の成長ポテンシャル';
+    return '+$cm $unit の伸びしろ';
   }
 
   @override
@@ -1401,22 +1401,22 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get scoreS => 'すばらしい！ポテンシャルの頂点に近づいています。';
+  String get scoreS => 'すばらしい！可能性の頂点に近づいています。';
 
   @override
   String get scoreA => 'とても順調！少しの工夫でトップを狙えます。';
 
   @override
-  String get scoreB => 'いい調子です。ルーティンと栄養にもう少し集中しよう。';
+  String get scoreB => 'いい調子です。ルーティンと栄養にもう少し集中しましょう。';
 
   @override
   String get scoreC => 'まだ伸びしろがあります。ルーティンを続ければ差が出ます。';
 
   @override
-  String get scoreD => 'ポテンシャルは高いので、行動を始めましょう。';
+  String get scoreD => '伸びしろは十分あります。行動を始めましょう。';
 
   @override
-  String get scoreF => '今すぐ始めよう！毎日の小さな一歩が大きな差になります。';
+  String get scoreF => '今すぐ始めましょう！毎日の小さな一歩が大きな差になります。';
 
   @override
   String get cmPerYear => 'cm/年';
@@ -1544,7 +1544,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String todaysPlan(String day) {
-    return '今日のプラン — $day';
+    return '今日の献立：$day';
   }
 
   @override
@@ -1635,10 +1635,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get motherLabel => '母';
 
   @override
-  String get metricShort => 'メートル法';
+  String get metricShort => 'cm・kg';
 
   @override
-  String get imperialShort => 'ヤード・ポンド法';
+  String get imperialShort => 'ft・lb';
 
   @override
   String get dailyScores => '毎日のスコア';
@@ -1675,7 +1675,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get shareComingSoon => 'シェア機能は近日公開！';
 
   @override
-  String get premiumTest => 'プレミアム（テスト）';
+  String get premiumTest => 'Pro（テスト）';
 
   @override
   String get premiumActive => '有効';
@@ -1720,7 +1720,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get bestValue => 'いちばんお得';
 
   @override
-  String get premiumLabel => 'プレミアム';
+  String get premiumLabel => 'Pro';
 
   @override
   String lvl(String level) {
@@ -1874,7 +1874,7 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get premiumBadge => 'プレミアム';
+  String get premiumBadge => 'Pro';
 
   @override
   String get manageRoutines => 'ルーティンを管理';
@@ -2032,7 +2032,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get journalEdit => '編集';
 
   @override
-  String get journalHowWasToday => '今日はどうだった？';
+  String get journalHowWasToday => '今日はどうでしたか？';
 
   @override
   String get journalSaved => '日記を保存しました・+5 XP';
@@ -2066,7 +2066,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get insightCaffeineHigh => '今週はカフェインが多めです。睡眠と成長ホルモンのために減らしてみましょう。';
 
   @override
-  String get insightStressHigh => '今週はストレスが高めです。呼吸法を試してみよう。コルチゾールは成長を妨げます。';
+  String get insightStressHigh => '今週はストレスが高めです。呼吸法を試してみましょう。コルチゾールは成長を妨げます。';
 
   @override
   String get insightMoodLow => '最近、気分が落ち込みがちです。日光、睡眠、軽い運動がどれも助けになります。';
@@ -2143,7 +2143,7 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get firstPhotoMessage => '最初の写真を撮って、見た目の変化を記録し始めよう。';
+  String get firstPhotoMessage => '最初の写真を撮って、見た目の変化を記録し始めましょう。';
 
   @override
   String get takeFirstPhoto => '最初の写真を撮る';
@@ -2209,7 +2209,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get posturePoor => '悪い';
 
   @override
-  String get recommendedExercises => 'おすすめのエクササイズ';
+  String get recommendedExercises => 'おすすめの種目';
 
   @override
   String get postureWallStand => '壁立ち';
@@ -2227,7 +2227,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get postureChinTucks => 'あご引き';
 
   @override
-  String get postureChinTucksDesc => '頭が前に出た姿勢を改善 — 10回×3セット。';
+  String get postureChinTucksDesc => '頭が前に出た姿勢を改善。10回×3セット。';
 
   @override
   String get postureDeadbug => 'デッドバグ';
@@ -2326,7 +2326,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get recipesAboutBody =>
-      '成長をサポートするために厳選したレシピです。食事の種類や栄養の目的で絞り込んで、あなたのプランにぴったりのものを見つけよう。';
+      '成長をサポートするために厳選したレシピです。食事の種類や栄養の目的で絞り込んで、あなたのプランにぴったりのものを見つけましょう。';
 
   @override
   String get animHintSpinalDecomp => '肩と背中のストレッチ';
@@ -2434,7 +2434,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get formSwimmingBasketball =>
-      '水泳（クロール／背泳ぎ）かバスケを選びます。ジャンプ、手を伸ばす動き、大きな動作を意識しよう。';
+      '水泳（クロール／背泳ぎ）かバスケを選びます。ジャンプ、手を伸ばす動き、大きな動作を意識しましょう。';
 
   @override
   String get formEveningYoga =>
@@ -2453,7 +2453,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get formDeadliftStretch =>
-      '足を腰幅に開いて立ち、背中をまっすぐ保ったまま股関節から前に倒します。つま先に手を伸ばし、太ももの裏と背中の伸びを感じよう。';
+      '足を腰幅に開いて立ち、背中をまっすぐ保ったまま股関節から前に倒します。つま先に手を伸ばし、太ももの裏と背中の伸びを感じましょう。';
 
   @override
   String get formOverheadPress =>
@@ -2465,7 +2465,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get formPilatesCore =>
-      'プランク、デッドバグ、バードドッグ、ブリッジ、レッグレイズを行います。コントロールした動きと呼吸を意識しよう。';
+      'プランク、デッドバグ、バードドッグ、ブリッジ、レッグレイズを行います。コントロールした動きと呼吸を意識しましょう。';
 
   @override
   String get formInversionHang =>
@@ -2498,7 +2498,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get formDailyCalories =>
-      'カロリーは3〜5食に分けて、朝食は抜かないように。中身のないカロリーより、自然な食材を優先しよう。';
+      'カロリーは3〜5食に分けて、朝食は抜かないように。中身のないカロリーより、自然な食材を優先しましょう。';
 
   @override
   String get formQualitySleep => '22時までに寝ましょう。部屋は暗く涼しく。14時以降のカフェインは控えて。';
@@ -2512,7 +2512,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get formPreSleepRoutine =>
-      '寝る30分前から始めよう：照明を暗くする、本を読む、呼吸法をする、刺激の強いことは避ける。';
+      '寝る30分前から始めましょう：照明を暗くする、本を読む、呼吸法をする、刺激の強いことは避ける。';
 
   @override
   String get formPostureCheck =>
@@ -2783,17 +2783,17 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return '今日は${grams}g以上のたんぱく質を摂ろう。体重から計算しています。';
+    return '今日は${grams}g以上のたんぱく質を摂りましょう。体重から計算しています。';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return '今日は${liters}L以上の水を飲もう。体重から計算しています。';
+    return '今日は${liters}L以上の水を飲みましょう。体重から計算しています。';
   }
 
   @override
   String routineCalorieAmountDesc(int kcal) {
-    return '成長のエネルギーとして、今日は約$kcal kcalを目指そう。';
+    return '成長のエネルギーとして、今日は約$kcal kcalを目指しましょう。';
   }
 
   @override
@@ -2803,7 +2803,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String routineZincAmountDesc(int mg) {
-    return '成長ホルモンの生成を助けるため、今日は${mg}mgの亜鉛を摂ろう。';
+    return '成長ホルモンの生成を助けるため、今日は${mg}mgの亜鉛を摂りましょう。';
   }
 
   @override
@@ -2874,7 +2874,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get program => 'プログラム';
 
   @override
-  String get todaysExercises => '今日のエクササイズ';
+  String get todaysExercises => '今日の種目';
 
   @override
   String get dailyNutritionPlan => '毎日の栄養プラン';
@@ -2948,13 +2948,13 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get greetingMorning => 'おはよう。新しい1日、新しいチャンス。';
+  String get greetingMorning => 'おはようございます。新しい1日、新しいチャンス。';
 
   @override
   String get greetingAfternoon => '今日は連続記録を始めるのにぴったりの日。';
 
   @override
-  String get greetingEvening => 'タスクを完了して、連続記録をスタートしよう。';
+  String get greetingEvening => 'タスクを完了して、連続記録をスタートしましょう。';
 
   @override
   String get todayCompleted => '今日は完了 ✓';
@@ -2987,7 +2987,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get growthTracking => '成長の記録';
 
   @override
-  String get growthEmptyFirst => '最初の身長を記録して、追跡を始めよう。';
+  String get growthEmptyFirst => '最初の身長を記録して、追跡を始めましょう。';
 
   @override
   String get growthEmptySecond => '2回目の測定を記録すると、グラフが表示されます。';
@@ -3073,13 +3073,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifWaterTitle => '💧 水分補給を忘れずに！';
 
   @override
-  String get notifWaterBody => '今日の水分目標は達成できた？もう1杯飲もう！';
+  String get notifWaterBody => '今日の水分目標は達成できましたか？もう1杯飲みましょう！';
 
   @override
-  String get notifMorningTitle => '🌅 おはよう！運動の時間です';
+  String get notifMorningTitle => '🌅 おはようございます！運動の時間です';
 
   @override
-  String get notifMorningBody => '朝のストレッチをしよう！背骨と脚を10分伸ばそう。';
+  String get notifMorningBody => '朝のストレッチをしましょう！背骨と脚を10分伸ばします。';
 
   @override
   String get notifRoutineTitle => '🔥 ルーティンを完了しよう！';
@@ -3091,7 +3091,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifProteinTitle => '🥚 たんぱく質の日！';
 
   @override
-  String get notifProteinBody => 'いいスタートで1週間を始めよう！毎食たんぱく質を。';
+  String get notifProteinBody => 'いいスタートで1週間を始めましょう！毎食たんぱく質を。';
 
   @override
   String get notifNewWeekTitle => '✨ 新しい週、新しい目標！';
@@ -3103,7 +3103,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifSleepTitle => '😴 おやすみの時間！';
 
   @override
-  String get notifSleepBody => '成長ホルモンは22時〜2時にピークに。スマホを置こう！';
+  String get notifSleepBody => '成長ホルモンは22時〜2時にピークになります。スマホを置きましょう！';
 
   @override
   String get notifPostureTitle => '🧍 姿勢チェック！';
@@ -3115,13 +3115,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifVitaminDTitle => '☀️ ビタミンDの時間！';
 
   @override
-  String get notifVitaminDBody => '15分日光を浴びよう！ビタミンDがカルシウムの吸収を高めます。';
+  String get notifVitaminDBody => '15分日光を浴びましょう！ビタミンDがカルシウムの吸収を高めます。';
 
   @override
   String get notifMidweekTitle => '✨ もう半分！';
 
   @override
-  String get notifMidweekBody => '週の半ばのチェック。成長には根気が必要。でも続けた人が勝つ！';
+  String get notifMidweekBody => '週の半ばのチェックです。成長には根気が必要ですが、続けた人が勝ちます！';
 
   @override
   String get notifScreenTitle => '📵 画面オフ！';
@@ -3145,7 +3145,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifPostureCheckTitle => '🧍 姿勢チェック！';
 
   @override
-  String get notifPostureCheckBody => 'スマホを見るとき首を曲げないで！背すじを伸ばして座って歩こう。';
+  String get notifPostureCheckBody => 'スマホを見るとき、首を曲げないで！背すじを伸ばして座り、歩きましょう。';
 
   @override
   String get notifWeekendTitle => '✨ 週末のモチベーション';
@@ -3157,25 +3157,25 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notifWeeklyProgressTitle => '📊 今週の成長';
 
   @override
-  String get notifWeeklyProgressBody => '今週はどうだった？成長グラフをチェックしよう！';
+  String get notifWeeklyProgressBody => '今週はどうでしたか？成長グラフをチェックしましょう！';
 
   @override
   String get notifMeasureTitle => '📏 週に一度の測定！';
 
   @override
-  String get notifMeasureBody => '身長を測って記録しよう！朝の測定がいちばん正確です。';
+  String get notifMeasureBody => '身長を測って記録しましょう！朝の測定がいちばん正確です。';
 
   @override
   String get notifEarlySleepTitle => '😴 今日は早く寝よう！';
 
   @override
-  String get notifEarlySleepBody => '明日は月曜日！ぐっすり眠って、いいスタートを切ろう。';
+  String get notifEarlySleepBody => '明日は月曜日！ぐっすり眠って、いいスタートを切りましょう。';
 
   @override
   String get notifStreak3Title => '🔥 3日連続！';
 
   @override
-  String get notifStreak3Body => 'いいスタート！3日連続です。7日を目指そう！';
+  String get notifStreak3Body => 'いいスタート！3日連続です。7日を目指しましょう！';
 
   @override
   String get notifStreak7Title => '🏆 1週間連続！';
@@ -3212,11 +3212,11 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String notifStreakRiskBody(int streak) {
-    return '$streak日の連続記録がピンチ！ルーティンを完了しよう。';
+    return '$streak日の連続記録がピンチです！ルーティンを完了しましょう。';
   }
 
   @override
-  String get paywallStat1 => 'cm — あなたのポテンシャルはロック中';
+  String get paywallStat1 => 'cm、あなたの可能性はロック中';
 
   @override
   String get paywallTitle1 => 'あと何cm\n伸びる？';
@@ -3237,13 +3237,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallTitle2 => 'プランが\n完成しました';
 
   @override
-  String get paywallBullet2a => '毎朝8分 — 背骨のために設計';
+  String get paywallBullet2a => '毎朝8分、背骨のために設計';
 
   @override
   String get paywallBullet2b => '睡眠・栄養・水分をまとめて記録';
 
   @override
-  String get paywallBullet2c => '毎日一歩ずつ前へ。連続記録を途切れさせないで';
+  String get paywallBullet2c => '毎日一歩ずつ前へ。連続記録を途切れさせないようにしましょう';
 
   @override
   String get paywallStat3 => 'リアルタイムの成長グラフ';
@@ -3252,28 +3252,28 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallTitle3 => '成長を\n記録しよう';
 
   @override
-  String get paywallBullet3a => '毎月の測定 — 成長を自分の目で確かめよう';
+  String get paywallBullet3a => '毎月の測定で、成長を自分の目で確かめましょう';
 
   @override
   String get paywallBullet3b => '姿勢分析で今すぐ2 cm高く見せよう';
 
   @override
-  String get paywallBullet3c => '記録写真 — 違いがきっとわかります';
+  String get paywallBullet3c => '記録写真で、違いがきっとわかります';
 
   @override
-  String get paywallStat4 => '毎日のプログラム — レベルアップ中';
+  String get paywallStat4 => '毎日のプログラムでレベルアップ中';
 
   @override
   String get paywallTitle4 => '毎日\n強くなる';
 
   @override
-  String get paywallBullet4a => 'XPを集めてレベル解放 — 習慣がゲームに';
+  String get paywallBullet4a => 'XPを集めてレベル解放。習慣がゲームに';
 
   @override
   String get paywallBullet4b => '目標を達成した人たちも、ここから始めました';
 
   @override
-  String get paywallBullet4c => '今すぐ始めよう — 最初の1週間は無料';
+  String get paywallBullet4c => '今すぐ始めましょう。最初の1週間は無料';
 
   @override
   String get paywallRestore => '以前の購入が見つかりません';
@@ -3310,7 +3310,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallPostureTitle => '姿勢がルーティンのカギ';
 
   @override
-  String get paywallPostureDesc => '頭・肩・腰を3つの質問ですばやくチェックし、それぞれを直すエクササイズを紹介します。';
+  String get paywallPostureDesc => '頭・肩・腰を3つの質問ですばやくチェックし、それぞれを直す種目を紹介します。';
 
   @override
   String get paywallReportUnit => 'ルーティン完了';
@@ -3364,7 +3364,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get journeyStep1Title => 'データの入力';
 
   @override
-  String get journeyStep1Desc => '身長・年齢・生活習慣から、あなたのポテンシャルを計算します。';
+  String get journeyStep1Desc => '身長・年齢・生活習慣から、あなたの可能性を計算します。';
 
   @override
   String get journeyStep2Title => 'アプリの紹介';
@@ -3427,7 +3427,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tourPlanTodayTitle => '今日のプラン';
 
   @override
-  String get tourPlanTodayDesc => 'ここで毎日のルーティンをチェックして、連続記録を伸ばそう。';
+  String get tourPlanTodayDesc => 'ここで毎日のルーティンをチェックして、連続記録を伸ばしましょう。';
 
   @override
   String get tourPlanTodayListTitle => '今日のルーティン';
@@ -3457,7 +3457,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tourProgressPhotosTitle => '記録写真';
 
   @override
-  String get tourProgressPhotosDesc => '定期的に写真を撮って、見た目の変化を記録しよう。';
+  String get tourProgressPhotosDesc => '定期的に写真を撮って、見た目の変化を記録しましょう。';
 
   @override
   String get tourProgressPostureTitle => '姿勢分析';
@@ -3481,7 +3481,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tourAnalysisPeerTitle => '同年代と比較';
 
   @override
-  String get tourAnalysisPeerDesc => '同じ年齢の人たちと比べて、自分の位置を確認しよう。';
+  String get tourAnalysisPeerDesc => '同じ年齢の人たちと比べて、自分の位置を確認しましょう。';
 
   @override
   String get tourHomeGoalsRoutinesTitle => 'ルーティン';
@@ -3511,7 +3511,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tourHomeChallengesTitle => 'チャレンジ';
 
   @override
-  String get tourHomeChallengesDesc => '進行中のチャレンジを完了して、XPを追加でゲットしよう。';
+  String get tourHomeChallengesDesc => '進行中のチャレンジを完了して、XPを追加でゲットしましょう。';
 
   @override
   String get tourHomeGrowthTitle => '成長の状況';
@@ -3547,19 +3547,19 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tourPlanNutritionFirstTitle => '栄養ルーティン';
 
   @override
-  String get tourPlanNutritionFirstDesc => '成長を支える食習慣をチェックしていこう。';
+  String get tourPlanNutritionFirstDesc => '成長を支える食習慣をチェックしていきましょう。';
 
   @override
   String get tourProgressChartTitle => '成長曲線';
 
   @override
-  String get tourProgressChartDesc => 'これまでの測定をグラフで見て、これからの方向をつかもう。';
+  String get tourProgressChartDesc => 'これまでの測定をグラフで見て、これからの方向をつかみましょう。';
 
   @override
   String get tourProgressReportTitle => '週間レポート';
 
   @override
-  String get tourProgressReportDesc => '1週間の成長をまとめたレポートを確認しよう。';
+  String get tourProgressReportDesc => '1週間の成長をまとめたレポートを確認しましょう。';
 
   @override
   String get tourProgressHistoryTitle => '測定履歴';
@@ -3585,7 +3585,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get journeyDataDoneTitle => '最初のステップ完了';
 
   @override
-  String get journeyDataDoneSubtitle => 'データとポテンシャルがそろいました。次はアプリの紹介です。';
+  String get journeyDataDoneSubtitle => 'データと予測がそろいました。次はアプリの紹介です。';
 
   @override
   String get journeyContinue => '次へ';
@@ -3601,7 +3601,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get journeyTourDoneSubtitle =>
-      '3つのステップをすべて完了しました。ここからはあなたの番。最初のルーティンを完了して、スタートを切ろう。';
+      '3つのステップをすべて完了しました。ここからはあなたの番。最初のルーティンを完了して、スタートを切りましょう。';
 
   @override
   String get journeyViewPlansButton => 'プランを見て始めよう';
@@ -3730,7 +3730,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get postureQShouldersA3 => 'はっきり前に丸まっている';
 
   @override
-  String get postureQLowerBack => '腰の後ろに手を入れてみて。すき間はどれくらい？';
+  String get postureQLowerBack => '腰の後ろに手を入れてみてください。すき間はどれくらい？';
 
   @override
   String get postureQLowerBackA1 => '手のひらがちょうど入る';
@@ -3766,43 +3766,43 @@ class AppLocalizationsJa extends AppLocalizations {
   String get introTag5 => 'コミュニティ';
 
   @override
-  String get introTitle1 => '身長のポテンシャルを\n見つけよう';
+  String get introTitle1 => '身長の可能性を\n見つけよう';
 
   @override
-  String get introSubtitle1 => '遺伝・年齢・生活習慣から\nあなたのポテンシャルを計算します。';
+  String get introSubtitle1 => '遺伝・年齢・生活習慣から\nあなたの可能性を計算します。';
 
   @override
   String get introTitle2 => '毎日、一歩ずつ\n高みへ';
 
   @override
-  String get introSubtitle2 => 'あなた専用の運動と栄養のプランで\nポテンシャルを引き出そう。';
+  String get introSubtitle2 => 'あなた専用の運動と栄養のプランで\n可能性を引き出しましょう。';
 
   @override
   String get introTitle3 => '1センチも\n見逃さない';
 
   @override
-  String get introSubtitle3 => '毎月の測定で、本当の成長が\nどう進んでいるかを確認しよう。';
+  String get introSubtitle3 => '毎月の測定で、本当の成長が\nどう進んでいるかを確認しましょう。';
 
   @override
   String get introTitle4 => 'レベルアップして\nごほうびをゲット';
 
   @override
-  String get introSubtitle4 => '70日間プログラムを完了して\nXPを集め、新しいレベルを解放しよう。';
+  String get introSubtitle4 => '70日間プログラムを完了して\nXPを集め、新しいレベルを解放しましょう。';
 
   @override
   String get introTitle5 => 'すでに何千人もが\n背を伸ばしています';
 
   @override
-  String get introSubtitle5 => '目標を達成したユーザーの\nコミュニティに参加しよう。';
+  String get introSubtitle5 => '目標を達成したユーザーの\nコミュニティに参加しましょう。';
 
   @override
   String get criticalWindow => '大切な時期';
 
   @override
-  String get heightPotentialFading => 'あなたの身長のポテンシャル、';
+  String get heightPotentialFading => 'あなたの身長の可能性、';
 
   @override
-  String get fadingAway => 'その真実..';
+  String get fadingAway => 'その真実';
 
   @override
   String get painHookDesc =>
@@ -3871,7 +3871,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get selectYourGender => '性別を選んでください';
 
   @override
-  String get onboardingPredictSubtitle => '身長のポテンシャルの予測と、あなた専用プランの作成に使います。';
+  String get onboardingPredictSubtitle => '身長の予測と、あなた専用プランの作成に使います。';
 
   @override
   String get other => 'その他';
@@ -3979,7 +3979,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chartFact3Desc => '姿勢の改善で\n高く見せられる';
 
   @override
-  String get didYouKnow => '知ってた？';
+  String get didYouKnow => '知っていましたか？';
 
   @override
   String get didYouKnowFact1 => '毎日の習慣は身長の30%に影響します';
@@ -4030,13 +4030,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get month6Title => '6か月目';
 
   @override
-  String get month6Desc => 'ポテンシャルを最大限に、新しい身長で過ごそう';
+  String get month6Desc => '可能性を最大限に、新しい身長で過ごそう';
 
   @override
   String get reachYourGoal => '目標を達成しよう';
 
   @override
-  String get journeyBullet1 => '最大のポテンシャルを引き出す';
+  String get journeyBullet1 => '最大の可能性を引き出す';
 
   @override
   String get journeyBullet2 => '新しい身長での毎日を始める';
@@ -4099,7 +4099,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get levelDesc8 => '伝説の継続力';
 
   @override
-  String get levelDesc9 => 'ポテンシャルを最大に';
+  String get levelDesc9 => '可能性を最大に';
 
   @override
   String levelLabel(int level) {
@@ -4190,7 +4190,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallSlideHomeTitle => '1日をひとつの画面に';
 
   @override
-  String get paywallSlideHomeCaption => 'ルーティン・水分・睡眠、3つのリングを完成させよう。';
+  String get paywallSlideHomeCaption => 'ルーティン・水分・睡眠、3つのリングを完成させましょう。';
 
   @override
   String get paywallSlideProgressTitle => '1センチも見逃さない';
@@ -4205,7 +4205,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallSlideAnalysisCaption => 'レーダーチャートがいちばんの弱点を教えてくれます。';
 
   @override
-  String get paywallSlidePotentialTitle => '自分のポテンシャルを知ろう';
+  String get paywallSlidePotentialTitle => '自分の可能性を知ろう';
 
   @override
   String get paywallSlidePotentialCaption => '同年代の中での自分の位置がわかります。';
@@ -4259,7 +4259,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obMealsTitle => '1日に何食食べますか？';
 
   @override
-  String get obMealsSubtitle => '時間をタップして、自分の生活に合わせて調整しよう。';
+  String get obMealsSubtitle => '時間をタップして、自分の生活に合わせて調整しましょう。';
 
   @override
   String obMealsCount(String count) {
@@ -4290,14 +4290,14 @@ class AppLocalizationsJa extends AppLocalizations {
   String get silNow => '現在';
 
   @override
-  String get silPotential => 'ポテンシャル';
+  String get silPotential => '予測';
 
   @override
   String get chartMeasured => 'あなたの測定';
 
   @override
   String chartPotential(String height) {
-    return 'ポテンシャル $height';
+    return '予測 $height';
   }
 
   @override
@@ -4415,12 +4415,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String nSleepBody(String hours) {
-    return '目標は$hours時間。画面を消して、明かりを落とそう。';
+    return '目標は$hours時間。画面を消して、明かりを落としましょう。';
   }
 
   @override
   String nMeasureBody(String potential) {
-    return 'あなたのポテンシャル：$potential。朝に測って、グラフの変化を見よう。';
+    return '予測身長：$potential。朝に測って、グラフの変化を見ましょう。';
   }
 
   @override
@@ -4428,7 +4428,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String nTrialDay1Body(String plan, int minutes) {
-    return '今日：$plan、$minutes分。身長を記録してグラフをスタートしよう。';
+    return '今日：$plan、$minutes分。身長を記録してグラフをスタートしましょう。';
   }
 
   @override
@@ -4452,7 +4452,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get guideTip => 'ヒント';
 
   @override
-  String get homeHeroTitle => 'あなたの身長とポテンシャル';
+  String get homeHeroTitle => 'あなたの身長と伸びしろ';
 
   @override
   String homeHeroGap(String cm) {
@@ -4628,12 +4628,12 @@ class AppLocalizationsJa extends AppLocalizations {
       other: '$days日前',
       one: '$days日前',
     );
-    return '壁セルフチェック $raw/90、$_temp0';
+    return '壁セルフチェック $raw/100、$_temp0';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return '壁セルフチェック $raw/90、今日';
+    return '壁セルフチェック $raw/100、今日';
   }
 
   @override
@@ -4662,14 +4662,14 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => '30日以上あけた2回の測定が必要です。';
+  String get anBGrowthNone => '約6か月あけた2回の測定が必要です。';
 
   @override
   String get anBGrowthAdult => '成長板はふつう21歳までに閉じるため、成長スピードはスコアに含まれません。';
 
   @override
   String anBHeadroom(String cm) {
-    return '今日からポテンシャルまで$cm';
+    return '今日から予測身長まで$cm';
   }
 
   @override
@@ -4730,10 +4730,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get anAGrowth => '2週間ごとに測って追跡する';
 
   @override
-  String get anAHeadroom => 'ポテンシャルを見る';
+  String get anAHeadroom => '伸びしろを見る';
 
   @override
-  String get anPotentialTitle => 'あなたのポテンシャル';
+  String get anPotentialTitle => 'あなたの可能性';
 
   @override
   String get anPotentialLabel => '大人になったときの予測身長';
@@ -4823,7 +4823,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get anFlowResultTitle => 'グラフに保存しました';
 
   @override
-  String get anFlowResultBody => '過去の身長が、測定やポテンシャルと同じ曲線に表示されるようになりました。';
+  String get anFlowResultBody => '過去の身長が、測定や予測と同じ曲線に表示されるようになりました。';
 
   @override
   String get anFlowOpenAnalysis => '分析を開く';
@@ -4926,7 +4926,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pgGuideSubtitle => '同じ撮り方をしてこそ、写真をきちんと比較できます。';
 
   @override
-  String get pgGuideGhost => '前回の写真がうっすら表示されます。それに体を合わせよう。';
+  String get pgGuideGhost => '前回の写真がうっすら表示されます。それに体を合わせましょう。';
 
   @override
   String get pgGuideStep1 => '2 m離れて、スマホは胸の高さに';
@@ -4960,7 +4960,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get pgPostureLockedBody =>
-      '頭・肩・腰を採点し、それぞれに2つのエクササイズを提案。スコアの推移も週ごとに確認できます。';
+      '頭・肩・腰を採点し、それぞれに2つの種目を提案。スコアの推移も週ごとに確認できます。';
 
   @override
   String get pgAreaHead => '頭';
@@ -4972,13 +4972,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pgAreaLowerBack => '腰';
 
   @override
-  String get pgHeadMeaning0 => '頭がちょうど肩の真上にあります。毎日の短いリセットでキープしよう。';
+  String get pgHeadMeaning0 => '頭がちょうど肩の真上にあります。毎日の短いリセットでキープしましょう。';
 
   @override
   String get pgHeadMeaning1 => '力を抜くと頭が前に出がちです。スマホを長く使う人によくあることで、すぐに改善できます。';
 
   @override
-  String get pgHeadMeaning2 => '頭が肩より前に出ています。まずここを直そう。どの写真でも背が低く見える原因になります。';
+  String get pgHeadMeaning2 => '頭が肩より前に出ています。まずここを直しましょう。どの写真でも背が低く見える原因になります。';
 
   @override
   String get pgShouldersMeaning0 => '肩が耳と一直線です。背中の上部がしっかり働いています。';
@@ -4999,7 +4999,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get pgLowerBackMeaning2 =>
-      '反りが強めです。股関節の前側の筋肉が硬いと骨盤が前に傾きます。ストレッチと体幹の強化で整えよう。';
+      '反りが強めです。股関節の前側の筋肉が硬いと骨盤が前に傾きます。ストレッチと体幹の強化で整えましょう。';
 
   @override
   String get pgLegacyMeaning =>
@@ -5020,7 +5020,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pgOutOf100 => '/100';
 
   @override
-  String get pgAllAreasGood => '3つの部位すべて良好です。この状態をキープしよう。';
+  String get pgAllAreasGood => '3つの部位すべて良好です。この状態をキープしましょう。';
 
   @override
   String pgStartWith(String area) {
@@ -5062,11 +5062,11 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get pgRetakeBodyDue => '同じ壁で、同じ3つの質問に。毎週チェックすると、エクササイズの効果がわかります。';
+  String get pgRetakeBodyDue => '同じ壁で、同じ3つの質問に。毎週チェックすると、種目の効果がわかります。';
 
   @override
   String pgRetakeBodyWait(String date) {
-    return '$dateまで上のエクササイズを続けてから、もう一度チェックして効果を確かめよう。';
+    return '$dateまで上の種目を続けてから、もう一度チェックして効果を確かめましょう。';
   }
 
   @override
@@ -5090,8 +5090,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pgPostureIntroTitle => 'どれくらいまっすぐ立てている？';
 
   @override
-  String get pgPostureIntroBody =>
-      '壁を使った3つの質問で、約1分。スコアと、弱点ごとに改善する2つのエクササイズがわかります。';
+  String get pgPostureIntroBody => '壁を使った3つの質問で、約1分。スコアと、弱点ごとに改善する2つの種目がわかります。';
 
   @override
   String get pgPostureStep1 => 'かかと・お尻・肩甲骨を壁につけて立ちます。';
@@ -5103,7 +5102,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pgPostureStep3 => '3つの質問に正直に答えます。スコアは回答から計算されます。';
 
   @override
-  String get pgPostureStep4 => '週に1回、同じ時間帯にもう一度チェックしよう。';
+  String get pgPostureStep4 => '週に1回、同じ時間帯にもう一度チェックしましょう。';
 
   @override
   String get pgStartCheck => '姿勢チェックを始める';
@@ -5149,20 +5148,20 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String pgFocusPlan(int n, int done) {
-    return '$n日間プランをすべて完了しよう。今週は$done日でした。';
+    return '$n日間プランをすべて完了しましょう。今週は$done日でした。';
   }
 
   @override
   String pgFocusWorkouts(int n, int done) {
-    return 'トレーニングを$n回入れよう。今週は$done回でした。';
+    return 'トレーニングを$n回入れましょう。今週は$done回でした。';
   }
 
   @override
-  String get pgFocusMeasure => '朝、裸足で、同じ場所で身長を1回測ろう。それが本当の変化を見る方法です。';
+  String get pgFocusMeasure => '朝、はだしで、同じ場所で身長を1回測りましょう。それが本当の変化を見る方法です。';
 
   @override
   String pgFocusKeepDay(String day) {
-    return '目標はすべて達成。次は$dayもフルで完了しよう。';
+    return '目標はすべて達成。次は$dayもフルで完了しましょう。';
   }
 
   @override
@@ -5189,16 +5188,16 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String pgPotentialAt(String height) {
-    return 'ポテンシャル $height';
+    return '予測 $height';
   }
 
   @override
   String pgToPotential(String cm) {
-    return '予測ポテンシャルまであと$cm。';
+    return '予測身長まであと$cm。';
   }
 
   @override
-  String get pgPotentialReached => '予測ポテンシャルに到達しています。姿勢の改善で、見た目の身長はまだ伸ばせます。';
+  String get pgPotentialReached => '予測身長に届きました。姿勢の改善で、見た目の身長はまだ伸ばせます。';
 
   @override
   String get pgHabitsToday => '今日の記録';
@@ -5229,7 +5228,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get plHabits => '毎日の習慣';
 
   @override
-  String get plRestDayNote => '軽めの日：短いヨガで体をほぐして、明日に備えよう。';
+  String get plRestDayNote => '軽めの日：短いヨガで体をほぐして、明日に備えましょう。';
 
   @override
   String plDoseReps(int sets, int reps) {
@@ -5273,7 +5272,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get plNewRoutine => '新しいルーティン';
 
   @override
-  String get plCustomEmpty => '自分だけのルーティンを作って、毎日ここでチェックしよう。';
+  String get plCustomEmpty => '自分だけのルーティンを作って、毎日ここでチェックしましょう。';
 
   @override
   String plDeleteRoutineQ(String name) {
@@ -5488,7 +5487,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String plFillEnergy(String planKcal, String kcal) {
-    return 'これらの食事で$kcal kcalのうち約$planKcalをまかなえます。残りは果物、野菜、パン、ごはんで補おう。';
+    return 'これらの食事で$kcal kcalのうち約$planKcalをまかなえます。残りは果物、野菜、パン、ごはんで補いましょう。';
   }
 
   @override
@@ -5646,7 +5645,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get paywallLifetimeDisclaimer => '1回払い・サブスクなし、自動更新なし';
 
   @override
-  String get pwSlidePotentialTitle => 'ポテンシャルを見よう';
+  String get pwSlidePotentialTitle => '伸びしろを見よう';
 
   @override
   String get pwSlidePotentialCaption => '年齢・身長・両親の身長から計算します。';
@@ -5673,7 +5672,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pwSlideChartTitle => '曲線が上がっていくのを見よう';
 
   @override
-  String get pwSlideChartCaption => '測定するたびに、ポテンシャルへの道のりに記録されます。';
+  String get pwSlideChartCaption => '測定するたびに、予測身長への道のりに記録されます。';
 
   @override
   String get pwSlideScoreTitle => '習慣をひとつのスコアに';
@@ -5692,12 +5691,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String pwYouLine(String now, String potential) {
-    return 'あなた：$now → ポテンシャル $potential';
+    return 'あなた：$now → 予測 $potential';
   }
 
   @override
   String pwExampleLine(String now, String potential) {
-    return '例：$now → ポテンシャル $potential';
+    return '例：$now → 予測 $potential';
   }
 
   @override
@@ -5710,17 +5709,17 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tv3NewDesc => '新しいプラン、新しいプログラム、新しいデザイン。新しくなった点を紹介します。';
 
   @override
-  String get tv3PotentialTitle => 'これがあなたのポテンシャル';
+  String get tv3PotentialTitle => 'これがあなたの可能性';
 
   @override
-  String get tv3PotentialDesc => '今日の身長と、届く可能性のある身長を並べて表示。プランでその差を縮めよう。';
+  String get tv3PotentialDesc => '今日の身長と、届く可能性のある身長を並べて表示。プランでその差を縮めましょう。';
 
   @override
   String get tv3TodayTitle => '今日のプラン';
 
   @override
   String tv3TodayDesc(String button) {
-    return '今日のために作った短いトレーニング。$buttonをタップして一緒に進めよう。';
+    return '今日のために作った短いトレーニング。$buttonをタップして一緒に進めましょう。';
   }
 
   @override
@@ -5739,13 +5738,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tv3ChartTitle => '成長曲線を見よう';
 
   @override
-  String get tv3ChartDesc => '1〜2週間ごとに測って、線がポテンシャルに向かって上がっていくのを見よう。';
+  String get tv3ChartDesc => '1〜2週間ごとに測って、線が予測に向かって上がっていくのを見ましょう。';
 
   @override
   String get tv3ScoreTitle => 'あなたのBeTallerスコア';
 
   @override
-  String get tv3ScoreDesc => '調子をひとつの数字で。いちばん弱いところから伸ばそう。';
+  String get tv3ScoreDesc => '調子をひとつの数字で。いちばん弱いところから伸ばしましょう。';
 
   @override
   String get tv3Next => '次へ';
@@ -5778,7 +5777,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obWhyPhotos => '写真映りをよくしたい';
 
   @override
-  String get obWhyPotential => '自分のポテンシャルを知りたいだけ';
+  String get obWhyPotential => 'どこまで伸びるか知りたいだけ';
 
   @override
   String get obTriedTitle => 'ほかの身長アプリを使ったことは？';
@@ -5853,10 +5852,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obBlockMeals => '食事を抜きがち';
 
   @override
-  String get obFirstTitle => '背が伸びたら、まず何をする？';
+  String get obFirstTitle => '背が伸びたら、まず何をしますか？';
 
   @override
-  String get obFirstSubtitle => '想像してみて。それがあなたの目指すものです。';
+  String get obFirstSubtitle => '想像してみてください。それがあなたの目指すものです。';
 
   @override
   String get obFirstWardrobe => '服を新しくそろえる';
@@ -5886,7 +5885,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obBuiltGoal => '目標';
 
   @override
-  String get obBuiltWhen => '達成の目安';
+  String get obBuiltWhen => '達成したら';
 
   @override
   String get obBuiltBlockers => '続かない原因への対策';
@@ -5901,7 +5900,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obFixExercises => '動画ガイドつきの種目を1ステップずつ';
 
   @override
-  String get obFixMotivation => '続ける力になる連続記録とレベル';
+  String get obFixMotivation => '連続記録とレベルが、続ける力になります';
 
   @override
   String get obFixBedtime => '睡眠の目標と就寝リマインダー';
@@ -5971,14 +5970,14 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get ftOutWorkoutBody =>
-      'Proで連続記録をキープしよう。毎日ガイドつきのトレーニングで、すべての種目のタイミングをお知らせします。';
+      'Proで連続記録をキープしましょう。毎日ガイドつきのトレーニングで、すべての種目のタイミングをお知らせします。';
 
   @override
   String get ftOutDayTitle => '無料の1日目が終わりました';
 
   @override
   String get ftOutDayBody =>
-      'プラン、目標、記録はここでいつでも見られます。Proで連続記録をキープしよう：毎日プランをチェックし、水分と睡眠を記録できます。';
+      'プラン、目標、記録はここでいつでも見られます。Proで連続記録をキープしましょう。毎日プランをチェックし、水分と睡眠を記録できます。';
 
   @override
   String get ftOutPostureTitle => '無料の姿勢チェックを使いました';
@@ -6080,7 +6079,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get ftPhotosLockedBody => '無料の比較は使用済みです。Proなら好きな2枚をスライダーで比較できます。';
 
   @override
-  String get ftArticleFreeLine => '最初の記事は無料。読みたいものを選んでね。';
+  String get ftArticleFreeLine => '最初の記事は無料です。読みたいものを選んでください。';
 
   @override
   String get plFinishWorkout => '終了';
@@ -6208,7 +6207,7 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get pwPersonalEstimate => '回答から推定したポテンシャルで、保証ではありません';
+  String get pwPersonalEstimate => '回答から推定した身長で、保証ではありません';
 
   @override
   String pwPersonalReason(String reason) {
@@ -6297,91 +6296,91 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get obNameTitle => 'なんて呼べばいい？';
+  String get obNameTitle => '何と呼べばいいですか？';
 
   @override
-  String get obNameSubtitle => '任意。プランやリマインダーで使うよ。';
+  String get obNameSubtitle => '任意です。プランやリマインダーで使います。';
 
   @override
   String get obNameHint => '名前';
 
   @override
-  String get nWb1Title => '昨日はサボったね';
+  String get nWb1Title => '昨日はお休みでしたね';
 
   @override
   String nWb1Body(String height) {
-    return '$heightのプランはまだ待ってる。10分で取り戻せるよ。';
+    return '$heightのプランはまだ待っています。10分で取り戻せます。';
   }
 
   @override
-  String get nWb2Title => '身長、もうあきらめた？';
+  String get nWb2Title => '身長、もうあきらめましたか？';
 
   @override
-  String get nWb2Body => 'プランはまだ終わってないって言ってるよ。';
+  String get nWb2Body => 'プランはまだ終わっていません。';
 
   @override
   String nWb3Title(String gain) {
-    return '$gainはどうするの？';
+    return '$gainはどうしますか？';
   }
 
   @override
-  String get nWb3Body => '予測のうち、習慣で変えられる部分だよ。';
+  String get nWb3Body => '予測のうち、習慣で変えられる部分です。';
 
   @override
   String nWb5Title(String name) {
-    return '$name、グラフが止まってるよ';
+    return '$nameさん、グラフが止まっています';
   }
 
   @override
-  String get nWb5TitleNoName => 'グラフが止まってるよ';
+  String get nWb5TitleNoName => 'グラフが止まっています';
 
   @override
-  String get nWb5Body => '5日間、新しい記録なし。今はどのくらい？';
+  String get nWb5Body => '5日間、新しい記録がありません。今はどのくらいですか？';
 
   @override
-  String get nWb7Title => '1週間が過ぎた';
+  String get nWb7Title => '1週間が過ぎました';
 
   @override
-  String get nWb7Body => '友だちは今週も伸び続けてる。あなたは？';
+  String get nWb7Body => '友だちは今週も伸び続けています。あなたは？';
 
   @override
-  String get nWb10Title => '予測が変わったかも';
+  String get nWb10Title => '予測が変わったかもしれません';
 
   @override
-  String get nWb10Body => '1回測って、新しい数字を見よう。';
+  String get nWb10Body => '1回測って、新しい数字を見ましょう。';
 
   @override
   String nWb14Title(String height) {
-    return 'まだ$heightのまま？';
+    return 'まだ$heightのままですか？';
   }
 
   @override
-  String get nWb14Body => '前回の測定から2週間。測って確かめよう。';
+  String get nWb14Body => '前回の測定から2週間。測って確かめましょう。';
 
   @override
-  String get nWb21Title => 'プラン、まだ続ける？';
+  String get nWb21Title => 'プラン、まだ続けますか？';
 
   @override
-  String get nWb21Body => '保存してあるよ。ワンタップで再開。';
+  String get nWb21Body => '保存してあります。ワンタップで再開できます。';
 
   @override
   String nWb30Title(String name) {
-    return 'これで最後だよ、$name';
+    return 'これで最後です、$nameさん';
   }
 
   @override
-  String get nWb30TitleNoName => 'これで最後だよ';
+  String get nWb30TitleNoName => 'これで最後です';
 
   @override
-  String get nWb30Body => 'データは保存したまま。準備ができたら戻っておいで。';
+  String get nWb30Body => 'データは保存したままです。準備ができたら戻ってきてください。';
 
   @override
   String nTrainHookTitle(int minutes) {
-    return '$minutes分あれば今日のプランは終わる';
+    return '$minutes分あれば今日のプランは終わります';
   }
 
   @override
-  String get nWaterHookTitle => '水、もう飲んだ？';
+  String get nWaterHookTitle => '水、もう飲みましたか？';
 
   @override
   String nWaterHookBody(String liters) {
@@ -6390,30 +6389,30 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String nProteinHookTitle(int grams) {
-    return '今日はタンパク質$grams g。もう始めた？';
+    return '今日はたんぱく質$grams g。もう始めましたか？';
   }
 
   @override
   String nSleepHookTitle(String name) {
-    return 'スマホ置こう、$name';
+    return '$nameさん、スマホを置きましょう';
   }
 
   @override
-  String get nSleepHookTitleNoName => 'スマホ置こう';
+  String get nSleepHookTitleNoName => 'スマホを置きましょう';
 
   @override
-  String get nMeasureHookTitle => '今週、背は伸びた？';
+  String get nMeasureHookTitle => '今週、背は伸びましたか？';
 
   @override
-  String get nMeasureHookBody => '朝に測って確かめよう。';
+  String get nMeasureHookBody => '朝に測って確かめましょう。';
 
   @override
   String nStreakHookTitle(int streak) {
-    return '$streak日連続の記録、今夜で途切れるよ';
+    return '$streak日連続の記録、今夜で途切れます';
   }
 
   @override
-  String get nStreakHookBody => 'ルーティン1つで守れるよ。';
+  String get nStreakHookBody => 'ルーティン1つで守れます。';
 
   @override
   String get nPostureHookTitle => '今すぐ背中をチェック';
@@ -6423,7 +6422,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String hkReturn(int days) {
-    return '$days日ぶりだね。何が変わったか見てみよう。';
+    return '$days日ぶりですね。何が変わったか見てみましょう。';
   }
 
   @override
@@ -6433,14 +6432,14 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String hkStreakDay(int day) {
-    return '$day日目。連続記録がもっと途切れにくくなった。';
+    return '$day日目。連続記録がもっと途切れにくくなりました。';
   }
 
   @override
-  String get hkPredictionUpdated => '予測が更新されました。タップして確認。';
+  String get hkPredictionUpdated => '予測が更新されました。タップして確認しましょう。';
 
   @override
-  String get hkMeasureDue => 'グラフが今週の数値を待っています';
+  String get hkMeasureDue => 'グラフが今週の数字を待っています';
 
   @override
   String get hkLeaveTitle => 'プランの準備ができました。開かずに閉じますか？';
@@ -6449,13 +6448,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get hkLeaveOpen => 'プランを見る';
 
   @override
-  String get rsLockedSubtitle => 'あなたがどこまで伸びるか計算しました。数値は下にロックされています。';
+  String get rsLockedSubtitle => 'あなたがどこまで伸びるか計算しました。数字は下にロックされています。';
 
   @override
   String get rsUnlock => '結果を見る';
 
   @override
-  String get rsPaywallHeadline => 'あなたの数値が出ました。開きますか？';
+  String get rsPaywallHeadline => 'あなたの数字が出ました。開きますか？';
 
   @override
   String get rsLockedChart => 'どこまで伸びるか見る';
@@ -6538,7 +6537,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obNameNotifAnon => '今日のプランができました';
 
   @override
-  String get obNameNotifBody => 'いくつかの動きで、約15分です。';
+  String get obNameNotifBody => 'いくつかの種目で、約15分です。';
 
   @override
   String get obNamePreviewLabel => 'リマインダーはこのように表示されます';
@@ -6571,7 +6570,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '写真では、姿勢で身長の見え方がいちばん変わります。アプリでビフォーとアフターの写真も比べられます。';
 
   @override
-  String get obReplyWhyPotential => 'わかりました。あといくつか質問に答えたら、ポテンシャルを計算します。';
+  String get obReplyWhyPotential => 'わかりました。あといくつか質問に答えたら、身長の可能性を計算します。';
 
   @override
   String get obReplyWorkoutLow => '大丈夫です。プランは短いセッションから始まり、ほとんどが約15分です。';
@@ -6586,7 +6585,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obReplyFirstWardrobe => '新しいズボンの丈を、今から考えておいてもいいですよ。';
 
   @override
-  String get obReplyFirstMuscle => 'プランの動きは、その土台づくりにもなります。';
+  String get obReplyFirstMuscle => 'プランの種目は、その土台づくりにもなります。';
 
   @override
   String get obReplyFirstPhotos => '初日に写真を1枚撮っておきましょう。あとで並べて見るのが楽しくなります。';
@@ -6623,7 +6622,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obParentsSub => '身長の大部分は両親から受け継ぎます。この2つの数字が予測の土台です。';
 
   @override
-  String get obSleepSub => '成長ホルモンの多くは深い眠りの間に分泌されます。';
+  String get obSleepSub => '成長ホルモンの多くは深い睡眠の間に分泌されます。';
 
   @override
   String obDreamDelta(String delta) {
@@ -6635,17 +6634,17 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String obEthReplyHigh(String avg) {
-    return 'このルーツの大人の平均は$avgで、世界平均より上です。あなたのポテンシャルはとても高いです！';
+    return 'このルーツの大人の平均は$avgで、世界平均より上です。伸びる可能性はとても高いです！';
   }
 
   @override
   String obEthReplyMid(String avg) {
-    return 'このルーツの大人の平均は約$avgです。あなたのポテンシャルは高く、良い習慣で平均を超えられます。';
+    return 'このルーツの大人の平均は約$avgです。伸びる可能性は高く、良い習慣で平均を超えられます。';
   }
 
   @override
   String obEthReplyRising(String avg) {
-    return 'このルーツの大人の平均は約$avgで、この数字は近い世代で急速に伸びています。あなたのポテンシャルは思っているより高いかもしれません。';
+    return 'このルーツの大人の平均は約$avgで、この数字は近い世代で急速に伸びています。あなたの可能性は思っているより高いかもしれません。';
   }
 
   @override
@@ -6684,7 +6683,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get obReplyWeCalc => 'ご心配なく。これはこちらで計算しています。';
 
   @override
-  String get obGoalDaysTitle => 'いつまでに本当に身長を伸ばしたいですか？';
+  String get obGoalDaysTitle => 'いつまでに身長を伸ばしたいですか？';
 
   @override
   String get obGoalDaysSub => '目標に期限を決めましょう。';
@@ -6719,31 +6718,31 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tv4TrackTitle => '水分と睡眠をワンタップで';
 
   @override
-  String get tv4TrackDesc => '1日の目標は年齢と体重から決まるよ。できたらチェックしていこう。';
+  String get tv4TrackDesc => '1日の目標は年齢と体重から決まります。できたらチェックしましょう。';
 
   @override
   String get tv4PhotosTitle => 'ビフォーアフター写真';
 
   @override
-  String get tv4PhotosDesc => '同じポーズで撮って、週ごとの写真を並べて比べよう。';
+  String get tv4PhotosDesc => '同じポーズで撮って、週ごとの写真を並べて比べましょう。';
 
   @override
   String get tv4PostureTitle => 'カメラで姿勢チェック';
 
   @override
-  String get tv4PostureDesc => '立ち姿をスコアにして、直すポイントを教えてくれるよ。';
+  String get tv4PostureDesc => '立ち姿をスコアにして、直すポイントをお知らせします。';
 
   @override
   String get tv4ReportTitle => 'あなたの週間レポート';
 
   @override
-  String get tv4ReportDesc => 'トレーニング、睡眠、食事を毎週1ページにまとめるよ。';
+  String get tv4ReportDesc => 'トレーニング、睡眠、食事を毎週1ページにまとめます。';
 
   @override
   String get tv4BreakdownTitle => 'スコアを上げるもの';
 
   @override
-  String get tv4BreakdownDesc => '各要素の割合と、次にやることがわかるよ。';
+  String get tv4BreakdownDesc => '各要素の割合と、次にやることがわかります。';
 
   @override
   String get reminderProTitle => 'リマインダーはProで使えます';
@@ -6752,85 +6751,85 @@ class AppLocalizationsJa extends AppLocalizations {
   String get reminderProDesc => 'トレーニング、食事、睡眠の時間になったらお知らせします。';
 
   @override
-  String get nFw1Title => '2日目、新しい動き';
+  String get nFw1Title => '2日目、新しい種目';
 
   @override
-  String get nFw1Body => '今日のトレーニングは昨日と違うよ。数分で終わるよ。';
+  String get nFw1Body => '今日のトレーニングは昨日と違います。数分で終わります。';
 
   @override
   String get nFw2Title => '最初の連続メダルまであと少し';
 
   @override
-  String get nFw2Body => '3日続けてやりきると、3日連続メダルがもらえるよ。';
+  String get nFw2Body => '3日続けてやりきると、3日連続メダルがもらえます。';
 
   @override
   String get nFw3Title => '測定の日';
 
   @override
-  String get nFw3Body => '身長を測って保存しよう。今日、グラフに次の点が加わるよ。';
+  String get nFw3Body => '身長を測って保存しましょう。今日、グラフに次の点が加わります。';
 
   @override
   String get nFw4Title => '姿勢を見てみよう';
 
   @override
-  String get nFw4Body => 'カメラの姿勢チェックは1分で終わるよ。スコアを見てみよう。';
+  String get nFw4Body => 'カメラの姿勢チェックは1分で終わります。スコアを見てみましょう。';
 
   @override
   String get nFw5Title => '最初の写真を撮ろう';
 
   @override
-  String get nFw5Body => '今日は写真を1枚撮ろう。数週間後に並べて見比べられるよ。';
+  String get nFw5Body => '今日は写真を1枚撮りましょう。数週間後に並べて見比べられます。';
 
   @override
-  String get nFw6Title => '明日で最初の1週間が終わるよ';
+  String get nFw6Title => '明日で最初の1週間が終わります';
 
   @override
-  String get nFw6Body => '今日をやりきれば、明日には週間レポートができあがるよ。';
+  String get nFw6Body => '今日をやりきれば、明日には週間レポートができあがります。';
 
   @override
   String get nFw7Title => '最初の1週間、達成';
 
   @override
-  String get nFw7Body => '週間レポートができたよ。身長ももう一度測ってみよう。';
+  String get nFw7Body => '週間レポートができました。身長ももう一度測ってみましょう。';
 
   @override
   String nPmFirstTitle(String name) {
-    return '$name、最初の食事の時間だよ。';
+    return '$nameさん、最初の食事の時間です。';
   }
 
   @override
-  String get nPmFirstTitleNoName => '最初の食事の時間だよ。';
+  String get nPmFirstTitleNoName => '最初の食事の時間です。';
 
   @override
   String get nPmFirstBody =>
-      '専用メニューができてるよ。気が進まなければ、マクロと必要な栄養素も用意してある。最初の食事は絶対に抜かないで。';
+      '専用メニューができています。気が進まなければ、マクロと必要な栄養素も用意してあります。最初の食事は抜かないでください。';
 
   @override
   String nPmMealTitle(String name, int n) {
-    return '$name、$n食目の時間だよ。';
+    return '$nameさん、$n食目の時間です。';
   }
 
   @override
   String nPmMealTitleNoName(int n) {
-    return '$n食目の時間だよ。';
+    return '$n食目の時間です。';
   }
 
   @override
   String nPmMealBody(int protein, int calcium) {
-    return 'たんぱく質$protein g、カルシウム$calcium mg。この食事は絶対に抜かないで。';
+    return 'たんぱく質$protein g、カルシウム$calcium mg。この食事は抜かないでください。';
   }
 
   @override
-  String get nPmWaterTitle => '水、ちゃんと飲んでる？';
+  String get nPmWaterTitle => '水、しっかり飲めていますか？';
 
   @override
   String nPmWaterBody(String name, String liters) {
-    return '$name、一日を通して水を飲むのを忘れずに。1日の目標は$liters。';
+    return '$nameさん、一日を通して水を飲みましょう。1日の目標は$litersです。';
   }
 
   @override
   String nPmWaterBodyNoName(String liters) {
-    return '一日を通して水を飲むのを忘れずに。1日の目標は$liters。';
+    return '一日を通して水を飲みましょう。1日の目標は$litersです。';
   }
 
   @override
@@ -6838,15 +6837,15 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String nPmTrainBody(int count, int minutes) {
-    return '専用プログラムが待ってるよ。今日は$count種目、約$minutes分。';
+    return '専用プログラムが待っています。今日は$count種目、約$minutes分です。';
   }
 
   @override
-  String get nPmHabitTitle => '日中に少し縄跳びとストレッチをしてみよう';
+  String get nPmHabitTitle => '日中に少し縄跳びとストレッチをしてみましょう';
 
   @override
   String nPmHabitBody(String name) {
-    return '$name、この小さな習慣を忘れずに。';
+    return '$nameさん、この小さな習慣を忘れずに。';
   }
 
   @override
@@ -6854,17 +6853,17 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String nPmSleepTitle(String name) {
-    return '$name、そろそろ寝る時間だよ。';
+    return '$nameさん、そろそろ寝る時間です。';
   }
 
   @override
-  String get nPmSleepTitleNoName => 'そろそろ寝る時間だよ。';
+  String get nPmSleepTitleNoName => 'そろそろ寝る時間です。';
 
   @override
   String get pwMoreFeatures => 'ほかにも機能がたくさん。';
 
   @override
-  String get libTitle => 'エクササイズ一覧';
+  String get libTitle => '種目ライブラリ';
 
   @override
   String libCount(int count) {
@@ -6890,7 +6889,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get libWeights => 'ウエイト';
 
   @override
-  String get libWeightsNote => 'ダンベルかバンドが必要です。毎回正しいフォームでやり切れる重さを選ぼう。';
+  String get libWeightsNote => 'ダンベルかバンドが必要です。毎回正しいフォームでやり切れる重さを選びましょう。';
 
   @override
   String get plFoodTurkey => '七面鳥むね肉';
@@ -6937,7 +6936,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get mgTip2 => 'まっすぐ前を見て、頭の上に本を水平にのせる。';
 
   @override
-  String get mgTip3 => '朝に測ろう。身長は日中に少し縮みます。';
+  String get mgTip3 => '朝に測りましょう。身長は日中に少し縮みます。';
 
   @override
   String get mgLater => '今日は測れません';

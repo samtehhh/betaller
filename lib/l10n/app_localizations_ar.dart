@@ -4807,12 +4807,12 @@ class AppLocalizationsAr extends AppLocalizations {
       two: 'قبل يومين',
       one: 'قبل يوم',
     );
-    return 'فحص الحائط الذاتي $raw/90، $_temp0';
+    return 'فحص الحائط الذاتي $raw/100، $_temp0';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'فحص الحائط الذاتي $raw/90، اليوم';
+    return 'فحص الحائط الذاتي $raw/100، اليوم';
   }
 
   @override
@@ -4844,7 +4844,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'يحتاج قياسين بينهما 30 يومًا على الأقل.';
+  String get anBGrowthNone => 'يحتاج قياسين بينهما نحو 6 أشهر.';
 
   @override
   String get anBGrowthAdult =>
@@ -5730,7 +5730,15 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String plPieces(int n) {
-    return '$n حبات';
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n حبة',
+      few: '$n حبات',
+      two: 'حبتان',
+      one: 'حبة واحدة',
+    );
+    return '$_temp0';
   }
 
   @override

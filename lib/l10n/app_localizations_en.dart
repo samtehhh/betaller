@@ -1686,7 +1686,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get dadLabel => 'Dad';
 
   @override
-  String get motherLabel => 'Mother';
+  String get motherLabel => 'Mom';
 
   @override
   String get metricShort => 'Metric';
@@ -4845,12 +4845,12 @@ class AppLocalizationsEn extends AppLocalizations {
       other: '$days days',
       one: '$days day',
     );
-    return 'Wall self-check $raw/90, $_temp0 ago';
+    return 'Wall self-check $raw/100, $_temp0 ago';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Wall self-check $raw/90, today';
+    return 'Wall self-check $raw/100, today';
   }
 
   @override
@@ -4879,7 +4879,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'Needs two measurements at least 30 days apart.';
+  String get anBGrowthNone => 'Needs two measurements about six months apart.';
 
   @override
   String get anBGrowthAdult =>

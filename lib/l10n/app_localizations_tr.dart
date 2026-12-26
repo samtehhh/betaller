@@ -4795,12 +4795,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String anBPosture(int raw, int days) {
-    return 'Duvar öz kontrolü $raw/90, $days gün önce';
+    return 'Duvar öz kontrolü $raw/100, $days gün önce';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Duvar öz kontrolü $raw/90, bugün';
+    return 'Duvar öz kontrolü $raw/100, bugün';
   }
 
   @override
@@ -4823,7 +4823,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get anBGrowthNone => 'Arasında en az 30 gün olan iki ölçüm gerekiyor.';
+  String get anBGrowthNone =>
+      'Arasında yaklaşık 6 ay olan iki ölçüm gerekiyor.';
 
   @override
   String get anBGrowthAdult =>

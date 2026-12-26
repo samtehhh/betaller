@@ -18,9 +18,17 @@ enum PurchaseOutcome {
   /// The user dismissed the store sheet. Say nothing.
   cancelled,
 
+  /// Ask to Buy: the request went to a parent. The store answers later,
+  /// through the customer info listener.
+  pending,
+
   /// The store refused, or the entitlement did not arrive.
   failed,
 }
+
+/// How a restore ended. "Nothing to restore" and "could not ask" are not the
+/// same answer to someone who paid.
+enum RestoreOutcome { found, none, cancelled, failed }
 
 /// RevenueCat purchase service — handles initialization, entitlement checks,
 /// purchasing, and restore. Wraps the purchases_flutter SDK.
@@ -96,13 +104,36 @@ class PurchaseService {
   /// throwing at the user.
   bool get isInitialized => _initialized;
 
+  /// Set by main() before the first frame: the SDK is on its way up, so a
+  /// screen that asks early waits for it instead of reporting a dead store.
+  /// Tests and builds without a store leave it off.
+  static bool expected = false;
+
+  Future<void>? _starting;
+
+  /// Whether the SDK can be asked, waiting for a start already promised.
+  Future<bool> _ready() async {
+    if (!_initialized && expected) {
+      await init().timeout(
+        const Duration(seconds: 10),
+        onTimeout: () => expected = false,
+      );
+    }
+    return _initialized;
+  }
+
   /// Whether [key] is the kind of key the running platform can actually use.
   static bool _keyMatchesPlatform(String key) =>
       Platform.isIOS ? key.startsWith('appl_') : key.startsWith('goog_');
 
   // ── Initialize RevenueCat ──────────────────────────────────────
-  Future<void> init() async {
-    if (_initialized) return;
+  /// Callers share one attempt; a failed one may be tried again.
+  Future<void> init() {
+    if (_initialized) return Future.value();
+    return _starting ??= _start().whenComplete(() => _starting = null);
+  }
+
+  Future<void> _start() async {
 
     final String apiKey;
     if (Platform.isIOS) {
@@ -132,7 +163,9 @@ class PurchaseService {
     }
     // Verbose SDK logs are for development only; they leak purchase details
     // into logcat/Console on a shipped build.
-    await Purchases.setLogLevel(kDebugMode ? LogLevel.debug : LogLevel.error);
+    try {
+      await Purchases.setLogLevel(kDebugMode ? LogLevel.debug : LogLevel.error);
+    } catch (_) {}
   }
 
   // ── Check if user has premium entitlement ─────────────────────
@@ -148,9 +181,11 @@ class PurchaseService {
 
   /// The customer as RevenueCat last saw them, or null when the SDK is off or
   /// unreachable — never a guess, so callers can tell "no" from "don't know".
-  Future<CustomerInfo?> customerInfo() async {
-    if (!_initialized) return null;
+  /// [fresh] skips the SDK's cache, for right after a code was redeemed.
+  Future<CustomerInfo?> customerInfo({bool fresh = false}) async {
+    if (!await _ready()) return null;
     try {
+      if (fresh) await Purchases.invalidateCustomerInfoCache();
       return await Purchases.getCustomerInfo();
     } catch (e) {
       debugPrint('PurchaseService.customerInfo error: $e');
@@ -166,7 +201,7 @@ class PurchaseService {
   /// check failed or the platform cannot answer, and the store's own offer
   /// stands.
   Future<Map<String, bool>> trialEligibility(List<String> productIds) async {
-    if (!_initialized) return const {};
+    if (!await _ready()) return const {};
     try {
       final result = await Purchases.checkTrialOrIntroductoryPriceEligibility(
         productIds,
@@ -190,7 +225,7 @@ class PurchaseService {
 
   // ── Get available offerings (packages/prices) ─────────────────
   Future<Offerings?> getOfferings() async {
-    if (!_initialized) return null;
+    if (!await _ready()) return null;
     try {
       final offerings = await Purchases.getOfferings();
       debugPrint(
@@ -211,7 +246,7 @@ class PurchaseService {
 
   // ── Fetch products directly from StoreKit (bypasses offerings) ─
   Future<List<StoreProduct>> getProducts() async {
-    if (!_initialized) return [];
+    if (!await _ready()) return [];
     try {
       final products = [
         ...await Purchases.getProducts([
@@ -278,6 +313,10 @@ class PurchaseService {
         Analytics.track('purchase_cancel', props);
         return PurchaseOutcome.cancelled;
       }
+      if (code == PurchasesErrorCode.paymentPendingError) {
+        Analytics.track('purchase_pending', props);
+        return PurchaseOutcome.pending;
+      }
       debugPrint('PurchaseService purchase error: $code');
       Analytics.track('purchase_fail', {...props, 'reason': code.name});
       return PurchaseOutcome.failed;
@@ -289,17 +328,21 @@ class PurchaseService {
   }
 
   // ── Restore previous purchases ────────────────────────────────
-  /// Returns true if premium entitlement was restored.
-  Future<bool> restore() async {
-    if (!_initialized) return false;
+  Future<RestoreOutcome> restore() async {
+    if (!await _ready()) return RestoreOutcome.failed;
     try {
       final restored = hasPremium(await Purchases.restorePurchases());
       Analytics.track('restore', {'restored': restored});
-      return restored;
+      return restored ? RestoreOutcome.found : RestoreOutcome.none;
     } catch (e) {
       debugPrint('PurchaseService.restore error: $e');
+      if (e is PlatformException &&
+          PurchasesErrorHelper.getErrorCode(e) ==
+              PurchasesErrorCode.purchaseCancelledError) {
+        return RestoreOutcome.cancelled;
+      }
       Analytics.track('restore', {'restored': false, 'reason': 'exception'});
-      return false;
+      return RestoreOutcome.failed;
     }
   }
 

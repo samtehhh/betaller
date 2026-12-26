@@ -1,0 +1,1695 @@
+0	'Decrease'	TR: 'Azalt'	@sayfa_ritim_saat,fotograf_cek,parcalar
+1	'Increase'	TR: 'Artır'	@sayfa_ritim_saat,fotograf_cek,parcalar
+2	'{0}\xa0h'	[saat]	TR: '${saat}\xa0sa'	@sonuc_analiz
+3	'Close'	TR: 'Kapat'	@antrenman,basarim,durus_test
+4	'Previous move'	TR: 'Önceki hareket'	@antrenman
+5	'Move {0} of {1}. Open the list'	[motor.sira + 1, n]	TR: 'Hareket ${motor.sira + 1}, ${n} hareketten. Listeyi aç'	@antrenman
+6	'Skip this move'	TR: 'Hareketi geç'	@antrenman
+7	'Rest'	TR: 'Dinlen'	@antrenman,plan_hafta
+8	'Next: set {0}, {1}'	[m.set + 1, setYaz(context, m.hareket)]	TR: 'Sırada set ${m.set + 1}, ${setYaz(context, m.hareket)}'	@antrenman
+9	'Next: {0}, {1}'	[ad, saat]	TR: 'Sırada ${ad}, ${dozYaz(context, m.hareket)}' / 'Sıradaki: ${ad}, ${saat}'	@antrenman,bildirim_gok
+10	'Switch sides'	TR: 'Taraf değiştir'	@antrenman,hareket_alet
+11	'Same again: {0}'	[setYaz(context, m.hareket)]	TR: 'Öbür tarafta da ${setYaz(context, m.hareket)}'	@antrenman
+12	'How to do it'	TR: 'Nasıl yapılır'	@antrenman,hareket
+13	'How\xa0to'	TR: 'Nasıl\xa0yapılır?'	@antrenman
+14	'Start now'	TR: 'Hemen başla'	@antrenman
+15	'Resume'	TR: 'Devam et'	@antrenman,hareket_alet
+16	'Wait'	TR: 'Bekle'	@antrenman
+17	'Ready'	TR: 'Hazırım'	@antrenman
+18	'Skip rest'	TR: 'Dinlenmeyi geç'	@antrenman
+19	'+15 s'	TR: '+15 sn'	@antrenman
+20	'This side done'	TR: 'Bu taraf tamam'	@antrenman
+21	'Done'	TR: 'Yaptım' / 'Tamam' / 'Bitti'	@antrenman,antrenman_bitis,bugun
+22	'Pause'	TR: 'Duraklat'	@antrenman,hareket_alet
+23	'Other side'	TR: 'Öbür taraf'	@antrenman
+24	'Finish'	TR: 'Bitir'	@antrenman
+25	'Next set'	TR: 'Sonraki set'	@antrenman
+26	'reps'	TR: 'tekrar'	@antrenman,hareket_alet,rutin_kur
+27	's to go'	TR: 'sn sonra'	@antrenman
+28	's'	TR: 'sn'	@antrenman,antrenman_bitis,hareket_alet
+29	'first side'	TR: 'birinci taraf'	@antrenman
+30	'other side'	TR: 'öbür taraf'	@antrenman
+31	'Set {0}, done'	[i + 1]	TR: 'Set ${i + 1}, bitti'	@antrenman,hareket_alet
+32	'{0} days in a row'	[ seri, ]	TR: '${p.streak} gün üst üste' / '${gun} gün üst üste' / '${seri} gün üst üste'	@antrenman_bitis,ben_seviye,bugun
+33	'1 habit left to finish your day'	[kalanAliskanlik]	TR: 'Günün tam olmasına ${kalanAliskanlik} alışkanlık kaldı'	@antrenman_bitis
+34	'{0} habits left to finish your day'	[kalanAliskanlik]	TR: 'Günün tam olmasına ${kalanAliskanlik} alışkanlık kaldı'	@antrenman_bitis
+35	"That was this week's free workout"	TR: 'Bu haftanın ücretsiz antrenmanı buydu'	@antrenman_bitis
+36	'min'	TR: 'dk'	@antrenman_bitis,cevaplar_cizim,hareket_alet
+37	'{0} done'	[ad]	TR: '${widget.baslik} bitti' / '${ad} bitti'	@antrenman_bitis,hareket
+38	'You did 1 move'	[m.buOturum.length]	TR: '${m.buOturum.length} hareket yaptın'	@antrenman_bitis
+39	'You did {0} moves'	[m.buOturum.length]	TR: '${m.buOturum.length} hareket yaptın'	@antrenman_bitis
+40	'1 move, 1 set'	[m.yapilanSet]	TR: '1 hareket, ${m.yapilanSet} set'	@antrenman_bitis
+41	'1 move, {0} sets'	[m.yapilanSet]	TR: '1 hareket, ${m.yapilanSet} set'	@antrenman_bitis
+42	'All {0} moves, {1} sets'	[n, m.yapilanSet]	TR: '${n} hareketin hepsi, ${m.yapilanSet} set'	@antrenman_bitis
+43	'{0} sets. {1} still to go.'	[m.yapilanSet, m.hareketler.length - n]	TR: '${m.yapilanSet} set. ${m.hareketler.length - n} hareket seni bekliyor.'	@antrenman_bitis
+44	'Close day {0}'	[p.currentProgramDay + 1]	TR: '${p.currentProgramDay + 1}. günü kapat'	@antrenman_bitis
+45	'Later'	TR: 'Sonra'	@antrenman_bitis
+46	'Leave the workout?'	TR: 'Antrenmanı bırakıyor musun?'	@antrenman_yaprak
+47	'You have not finished this move, so it will not be ticked.'	TR: 'Bu hareketi bitirmedin, işaretlenmeyecek.'	@antrenman_yaprak
+48	'The move you finished stays ticked. You will pick up at the next one.'	[biten]	TR: 'Bitirdiğin ${biten} hareket işaretli kalır. Döndüğünde sıradakinden başlarsın.'	@antrenman_yaprak
+49	'The {0} moves you finished stay ticked. You will pick up at the next one.'	[biten]	TR: 'Bitirdiğin ${biten} hareket işaretli kalır. Döndüğünde sıradakinden başlarsın.'	@antrenman_yaprak
+50	'Keep going'	TR: 'Devam et' / 'Teste devam et'	@antrenman_yaprak,durus_test
+51	'Finish here'	TR: 'Burada bitir'	@antrenman_yaprak
+52	'Leave'	TR: 'Çık'	@antrenman_yaprak,durus_test,olcumler_gecmis
+53	'This workout'	TR: 'Bu antrenman'	@antrenman_yaprak
+54	'Now'	TR: 'Şimdi'	@antrenman_yaprak,ilk_gun
+55	'Sound in the last 3 seconds'	TR: 'Son 3 saniyede ses'	@antrenman_yaprak
+56	'Sound'	TR: 'Ses'	@antrenman_yaprak
+57	'Avoid this'	TR: 'Böyle yapma'	@antrenman_yaprak
+58	'Got it'	TR: 'Tamam' / 'Anladım'	@antrenman_yaprak,durus,fotograf_parca
+59	"Couldn't open the page"	TR: 'Sayfa açılamadı'	@ayar
+60	'No mail app found. We copied the address: {0}'	[adres]	TR: 'E-posta uygulaması yok. Adresi kopyaladık: ${adres}'	@ayar
+61	"Couldn't open sharing"	TR: 'Paylaşma açılamadı'	@ayar
+62	'Settings'	TR: 'Ayarlar'	@ayar,ben
+63	'Your height'	TR: 'Boyun'	@ayar,profil_duzenle
+64	'Your weight'	TR: 'Kilon'	@ayar,profil_duzenle
+65	'Your daily water'	TR: 'Günlük suyun'	@ayar
+66	'Reminders'	TR: 'Hatırlatmalar'	@ayar,ben,bildirim
+67	'Take the tour again'	TR: 'Turu yeniden izle'	@ayar
+68	'On, view your plan'	TR: 'Açık, planını gör'	@ayar
+69	"You're on the free plan"	TR: 'Şu an ücretsiz kullanıyorsun'	@ayar
+70	'Restore purchase'	TR: 'Satın alımı geri yükle'	@ayar,paywall
+71	'If you bought it on another phone'	TR: 'Başka telefonda aldıysan'	@ayar
+72	'Get in touch'	TR: 'Bize ulaş'	@ayar
+73	'Write to us'	TR: 'Bize yaz'	@ayar
+74	'Rate us in the store'	TR: 'Mağazada puan ver'	@ayar
+75	'{0} on the App Store'	[puanYaz()]	TR: "App Store'da ${puanYaz()}"	@ayar
+76	'Send to a friend'	TR: 'Arkadaşına gönder'	@ayar
+77	'Delete my data'	TR: 'Verilerimi sil'	@ayar
+78	'BeTaller version {0}'	[ _surum, ]	TR: 'BeTaller sürüm ${_surum}'	@ayar
+79	'Start from the opening?'	TR: 'Girişten başlasın mı?'	@ayar_deneme
+80	'This test account is deleted and the app starts like a first launch. You can load the sample account again in Settings.'	TR: "Bu deneme hesabı silinir, uygulama ilk kez açılmış gibi başlar. Örnek hesabı Ayarlar'dan geri yükleyebilirsin."	@ayar_deneme
+81	'Delete and start'	TR: 'Sil ve başlat'	@ayar_deneme
+82	'Start from the opening'	TR: 'Girişten başlat'	@ayar_deneme
+83	'Like opening the app for the first time'	TR: 'Uygulamayı ilk kez açmış gibi'	@ayar_deneme
+84	'Sample account loaded'	TR: 'Örnek hesap yüklendi'	@ayar_deneme
+85	'Open an empty account?'	TR: 'Boş hesap açılsın mı?'	@ayar_deneme
+86	'Everything here is deleted and you start as of today.'	TR: 'Bu hesaptaki her şey silinir, bugün başlamış biri olursun.'	@ayar_deneme
+87	'Delete and open'	TR: 'Sil ve aç'	@ayar_deneme
+88	'Developer'	TR: 'Deneme'	@ayar_deneme
+89	'Only in this test build'	TR: 'Yalnız bu deneme sürümünde görünür'	@ayar_deneme
+90	'On'	TR: 'Açık'	@ayar_deneme
+91	'Off, see the free app'	TR: 'Kapalı, ücretsiz hâli gör'	@ayar_deneme
+92	'Load the sample account'	TR: 'Örnek hesabı yükle'	@ayar_deneme
+93	'Kerem, six months of readings'	TR: 'Kerem, altı aylık ölçüm'	@ayar_deneme
+94	'Open an empty account'	TR: 'Boş hesapla aç'	@ayar_deneme
+95	'One reading, free'	TR: 'Tek ölçüm, ücretsiz'	@ayar_deneme
+96	'Required measuring page'	TR: 'Zorunlu ölçüm sayfası'	@ayar_deneme
+97	'Tour'	TR: 'Tur'	@ayar_deneme
+98	'Old design'	TR: 'Eski tasarım'	@ayar_deneme
+99	'Search languages'	TR: 'Dil ara'	@ayar_dil
+100	"We don't have that language yet"	TR: 'Bu dil henüz yok'	@ayar_dil
+101	'Phone language'	TR: 'Telefonun dili'	@ayar_dil
+102	'{0} height readings'	[ p.heightRecords.length, ]	TR: '${p.heightRecords.length} ölçümün'	@ayar_sifirla
+103	'{0} photos'	[ l.length, ]	TR: '${p.progressPhotos.length} fotoğrafın' / '${l.length} fotoğraf'	@ayar_sifirla,boyum_giris
+104	'{0} finished program days'	[p.completedProgramDays.length]	TR: 'programda bitirdiğin ${p.completedProgramDays.length} gün'	@ayar_sifirla
+105	'your {0} day best streak'	[p.bestStreak]	TR: '${p.bestStreak} günlük en uzun serin'	@ayar_sifirla
+106	'Delete everything?'	TR: 'Her şeyi silmek istiyor musun?'	@ayar_sifirla
+107	"This can't be undone. Your Pro, language and units stay."	TR: "Silinince geri gelmez. Pro'n, dilin ve birimlerin kalır."	@ayar_sifirla
+108	'Continue'	TR: 'Devam et'	@ayar_sifirla,bugun,kutlama
+109	'Cancel'	TR: 'Vazgeç'	@ayar_sifirla,fotograf_parca,parcalar
+110	'Last step'	TR: 'Son adım'	@ayar_sifirla
+111	'Hold the button until it fills up.'	TR: 'Silmek için düğmeyi dolana kadar basılı tut.'	@ayar_sifirla
+112	'Hold to delete'	TR: 'Basılı tut ve sil'	@ayar_sifirla
+113	'and'	TR: 've'	@ayar_sifirla
+114	'This removes {0}'	[s]	TR: '${s} silinecek'	@ayar_sifirla
+115	'Badges'	TR: 'Rozetler'	@basarim
+116	'You have {0} of {1}'	[p.earnedAchievementCount, l.length]	TR: '${l.length} rozetin ${kac} tanesi sende' / '${l.length} rozetin ${p.earnedAchievementCount} tanesi sende'	@basarim,ben
+117	'Days in a row'	TR: 'Üst üste günler'	@basarim
+118	'Starts the first day you finish the plan'	TR: 'Planı bitirdiğin ilk günle başlar'	@basarim
+119	'Your longest run is {0} days'	[p.bestStreak]	TR: 'En uzun serin ${p.bestStreak} gün'	@basarim
+120	'Readings'	TR: 'Ölçümler'	@basarim,boyum_giris,olcumler
+121	'{0} so far'	[ u.formatWater(p.todayWater), ]	TR: 'Şimdiye kadar ${p.heightRecords.length} ölçüm' / '${bagla(u.formatWater(p.todayWater))} içtin' / 'Şu ana kadar ${u.formatWater(p.todayWater)}'	@basarim,bugun_alt,plan_bugun
+122	'Growth'	TR: 'Uzadıkların'	@basarim
+123	'Counts from your second reading'	TR: 'İkinci ölçümünle saymaya başlar'	@basarim
+124	'{0} since your first reading'	[_b(p.formatHeightAmount(buyume))]	TR: 'İlk ölçümünden beri ${_b(p.formatHeightAmount(buyume))}'	@basarim
+125	'Up next'	TR: 'Sıradaki'	@basarim,okuma
+126	'This badge is yours'	TR: 'Bu rozet sende'	@basarim
+127	'{0}, reading {1}'	[ g, r.hedef, ]	TR: '${g}, ${r.hedef}. ölçümün'	@basarim
+128	'Earned on {0}'	[g]	TR: '${g} günü kazandın'	@basarim
+129	'{0} / {1} days'	[r.deger.round(), r.hedef]	TR: '${r.deger.round()} / ${r.hedef} gün'	@basarim
+130	'{0} / {1} readings'	[r.deger.round(), r.hedef]	TR: '${r.deger.round()} / ${r.hedef} ölçüm'	@basarim
+131	"The tour isn't finished yet"	TR: 'Tur henüz bitmedi'	@basarim
+132	"Open today's plan"	TR: 'Bugünün planına git'	@basarim
+133	'Measure now'	TR: 'Şimdi ölç'	@basarim,bugun_alt,ilk_gun
+134	'Take the tour'	TR: 'Turu izle' / 'Uygulamayı gez'	@basarim,bugun_alt
+135	'1 day to go'	[n]	TR: '${n}\xa0gün kaldı'	@basarim_levha
+136	'{0} days to go'	[n]	TR: '${n}\xa0gün kaldı'	@basarim_levha
+137	'1 reading to go'	[n]	TR: '${n}\xa0ölçüm kaldı'	@basarim_levha
+138	'{0} readings to go'	[n]	TR: '${n}\xa0ölçüm kaldı'	@basarim_levha
+139	'{0} to go'	[bagla(u.formatWater(kalan))]	TR: '${s} kaldı' / 'Kalan ${bosluksuz(u.formatHeightAmount(v.kalan))}' / '${bagla(u.formatWater(kalan))} kaldı'	@basarim_levha,boyum_kaynak,bugun_alt
+140	'Finish the tour'	TR: 'Turu bitir'	@basarim_levha
+141	'Me'	TR: 'Ben'	@ben,kabuk
+142	'{0} years old'	[y]	TR: '${y} yaşında'	@ben
+143	'{0} years, 1 month'	[y, ay]	TR: '${y} yaş ${ay} ay'	@ben
+144	'{0} years, {1} months'	[y, ay]	TR: '${y} yaş ${ay} ay'	@ben
+145	'Your measuring time'	TR: 'Ölçüm saatin'	@ben
+146	'Measuring reminder'	TR: 'Ölçüm hatırlatması'	@ben
+147	'Measure right after waking up so your readings match.'	TR: 'Sabah kalkar kalkmaz ölçersen sonuçlar birbirini tutar.'	@ben
+148	'Your badges'	TR: 'Rozetlerin'	@ben,kutlama
+149	'You have all sixteen'	TR: 'On altısı da sende'	@ben
+150	'See all'	TR: 'Hepsi'	@ben,bugun_alt,rapor
+151	'Day {0} of your program is waiting: {1}\xa0moves, {2}\xa0min'	[p.currentProgramDay + 1, gun.moves.length, gun.minutes]	TR: 'Programının ${p.currentProgramDay + 1}. günü seni bekliyor: ${gun.moves.length}\xa0hareket, ${gun.minutes}\xa0dk'	@ben
+152	'See Pro'	TR: "Pro'yu gör"	@ben
+153	'BeTaller Pro is on'	TR: 'BeTaller Pro açık'	@ben
+154	'Program, meals and every article are yours'	TR: 'Program, beslenme ve bütün yazılar sende'	@ben
+155	'{0} program days finished'	[bitti]	TR: 'Programda ${bitti} günü bitirdin'	@ben
+156	'Your plan'	TR: 'Planın'	@ben
+157	'Your answers'	TR: 'Cevapların'	@ben,cevaplar
+158	'{0} workouts a week'	[siklik]	TR: 'Haftada ${siklik} antrenman'	@ben
+159	'at the gym'	TR: 'salonda'	@ben
+160	'at home'	TR: 'evde'	@ben
+161	'Your details'	TR: 'Bilgilerin'	@ben,profil_duzenle
+162	'Next is {0}. {1} set in total.'	[ adKucuk( context, hatirlatmaAdi(context, s!.reminder), ), kac, ]	TR: 'Sıradaki ${hatirlatmaAdi(context, s!.reminder).toLowerCase()}. Toplam ${kac} tane kurulu.'	@ben
+163	'Nothing set'	TR: 'Kurulu bir şey yok'	@ben
+164	'Notifications are off, tap to turn on'	TR: 'Bildirimler kapalı, dokunup aç'	@ben
+165	'tomorrow'	TR: 'yarın'	@ben
+166	'Health log'	TR: 'Sağlık takibi'	@ben
+167	'Caffeine today'	TR: 'Bugünkü kafein'	@ben
+168	'Articles'	TR: 'Yazılar'	@ben,okuma,paywall_acik
+169	'Mom'	TR: 'Annen'	@ben_aile,boyum_hesap
+170	'Dad'	TR: 'Baban'	@ben_aile,boyum_hesap
+171	'You'	TR: 'Sen' / 'Boyun'	@ben_aile,boyum_bolum,boyum_hesap
+172	'Sibling'	TR: 'Kardeşin'	@ben_aile,ben_aile_yaprak,boyum_hesap
+173	'{0} is {1} taller than you, {2} {3} shorter.'	[ustte.ad, f(ustte), kucuk(altta), f(altta)]	TR: '${ustte.ad} senden ${f(ustte)} uzun, ${kucuk(altta)} ${f(altta)} kısa.'	@ben_aile
+174	'{0} is {1} taller than you.'	[ustte.ad, f(ustte)]	TR: '${ustte.ad} senden ${f(ustte)} uzun.'	@ben_aile
+175	"You're the tallest at home. {0} is {1} shorter."	[altta.ad, f(altta)]	TR: 'Ailenin en uzunu sensin. ${altta.ad} senden ${f(altta)} kısa.'	@ben_aile
+176	'Your family'	TR: 'Ailenin boyu'	@ben_aile,boyum_hesap
+177	'Add sibling'	TR: 'Kardeş ekle'	@ben_aile
+178	'Your estimate'	TR: 'Bu boylarla tahminin'	@ben_aile
+179	'Add height'	TR: 'Boyunu yaz'	@ben_aile
+180	'Enter {0} to {1}'	[u.formatWeight(15), u.formatWeight(250)]	TR: '${u.formatHeightCompact(en)} ile ${u.formatHeightCompact(son)} arası yaz' / '${u.formatWeight(15)} ile ${u.formatWeight(250)} arası yaz'	@ben_aile_yaprak,profil_duzenle
+181	"Your dad's height"	TR: 'Babanın boyu'	@ben_aile_yaprak,profil_duzenle
+182	"Your mom's height"	TR: 'Annenin boyu'	@ben_aile_yaprak,profil_duzenle
+183	'Save'	TR: 'Kaydet'	@ben_aile_yaprak,bildirim_duzenle,bildirim_saat
+184	"I don't know"	TR: 'Bilmiyorum'	@ben_aile_yaprak,profil_duzenle,profil_duzenle_tarih
+185	"Who's your sibling?"	TR: 'Kardeşin kim?'	@ben_aile_yaprak
+186	'Remove this sibling?'	TR: 'Kardeşin çizimden çıksın mı?'	@ben_aile_yaprak
+187	'Remove {0}?'	[ad]	TR: '${ad} çizimden çıksın mı?'	@ben_aile_yaprak
+188	'Remove'	TR: 'Çıkar'	@ben_aile_yaprak
+189	'Name'	TR: 'Adı'	@ben_aile_yaprak,rutin_kur
+190	'Height'	TR: 'Boyu' / 'Boyun' / 'Boyum'	@ben_aile_yaprak,profil_duzenle,kabuk
+191	'Age'	TR: 'Yaşı' / 'Yaş'	@ben_aile_yaprak,boyum_karsilastir
+192	'Remove sibling'	TR: 'Kardeşi çıkar'	@ben_aile_yaprak
+193	'Level: '	TR: 'Seviyen: '	@ben_seviye
+194	"You're at the top level"	TR: 'En üst seviyedesin'	@ben_seviye
+195	'{0}\xa0points to level {1}'	[_binlik(kalan), p.level + 1]	TR: '${p.level + 1}. seviyeye ${_binlik(kalan)}\xa0puan'	@ben_seviye
+196	'points'	TR: 'puan'	@ben_seviye
+197	'day in a row'	TR: 'gün üst üste'	@ben_seviye,skor_seri
+198	'days in a row'	TR: 'gün üst üste'	@ben_seviye,kutlama,skor_seri
+199	'best {0}'	[ p.bestStreak, ]	TR: 'en uzunu ${p.bestStreak}'	@ben_seviye
+200	'Today is done'	TR: 'Bugün tamam'	@ben_seviye
+201	'Finish today for {0}'	[p.streak + 1]	TR: 'Bugünü bitirince ${p.streak + 1}'	@ben_seviye
+202	'Food'	TR: 'Beslenme'	@beslenme,plan
+203	'Meals'	TR: 'Öğünler' / 'Öğün'	@beslenme,cevaplar_cizim
+204	'Needs'	TR: 'İhtiyaç'	@beslenme
+205	'Foods'	TR: 'Besinler'	@beslenme
+206	'Extras'	TR: 'Takviye'	@beslenme
+207	'Egg, milk, lentils'	TR: 'Yumurta, süt, mercimek'	@beslenme_besin
+208	'Protein'	TR: 'Protein'	@beslenme_besin,bugun,tarif
+209	'Calcium'	TR: 'Kalsiyum'	@beslenme_besin
+210	'Calories'	TR: 'Kalori'	@beslenme_besin
+211	'Serving'	TR: 'Porsiyon'	@beslenme_besin
+212	'Serving or 100 grams'	TR: 'Porsiyon ya da 100 gram'	@beslenme_besin
+213	'Not in the table'	TR: 'Tabloda yok'	@beslenme_besin
+214	'Nothing came up for "{0}".'	[_ara.text.trim()]	TR: '"${_ara.text.trim()}" için sonuç çıkmadı.'	@beslenme_besin
+215	'Show all'	TR: 'Hepsini göster'	@beslenme_besin
+216	'Zinc'	TR: 'Çinko'	@beslenme_besin
+217	'Vitamin D'	TR: 'D vitamini'	@beslenme_besin
+218	'The end of the line is your own daily need.'	TR: 'Çizginin sonu senin günlük ihtiyacın.'	@beslenme_besin
+219	'You need this much {0} a day.'	[_kucuk(o['name'] as String)]	TR: "Günde bu kadar ${_kucuk(o['name'] as String)} lazım."	@beslenme_oge
+220	"Today's meals give you {0}\xa0{1}. Covered."	[binlik(kisi.ogunden), birim]	TR: 'Bugünkü öğünlerin ${binlik(kisi.ogunden)}\xa0${birim} veriyor. Tamam.'	@beslenme_oge
+221	"Today's meals give you {0}\xa0{1}, {2}\xa0{1} short."	[ binlik(kisi.ogunden), birim, binlik(ihtiyac - kisi.ogunden), ]	TR: 'Bugünkü öğünlerin ${binlik(kisi.ogunden)}\xa0${birim} veriyor, ${binlik(ihtiyac - kisi.ogunden)}\xa0${birim} eksik.'	@beslenme_oge
+222	'Where to get it'	TR: 'Nerede var'	@beslenme_oge
+223	'The end of the line is your daily need.'	TR: 'Çizginin sonu günlük ihtiyacın.'	@beslenme_oge
+224	'By age'	TR: 'Yaşa göre' / 'Yaşlara göre'	@beslenme_oge,boyum_karsilastir
+225	'What it does'	TR: 'Büyürken işi ne'	@beslenme_oge
+226	'Recipes'	TR: 'Tarifler'	@beslenme_oge,beslenme_ogun,paywall_acik
+227	'32 recipes'	TR: '32 tarif'	@beslenme_oge
+228	'See which foods have it'	TR: 'Hangi yemekte olduğunu gör'	@beslenme_oge
+229	'age {0}'	[pr.age]	TR: '${yas} yaş' / '${pr.age} yaşında'	@beslenme_oge,paywall_sahne
+230	'Today'	TR: 'Bugün'	@beslenme_ogun,boyum_giris,boyum_grafik
+231	'g of protein eaten, goal {0}\xa0g'	[hedef]	TR: 'g protein yedin, hedef ${hedef}\xa0g'	@beslenme_ogun
+232	'g of protein'	TR: 'g protein'	@beslenme_ogun,tarif,tarif_ayrinti
+233	'Unlock every meal'	TR: 'Bütün öğünleri aç'	@beslenme_ogun
+234	'This menu has {0}\xa0kcal, {1}\xa0mg of calcium and {2}\xa0mg of zinc.'	[binlik(m.kcal), binlik(m.calcium), binlik(m.zinc)]	TR: 'Bu menüde ${binlik(m.kcal)}\xa0kcal, ${binlik(m.calcium)}\xa0mg kalsiyum ve ${binlik(m.zinc)}\xa0mg çinko var.'	@beslenme_ogun
+235	'32 dishes with ingredients and steps'	TR: 'Malzemesi ve yapılışıyla 32 yemek'	@beslenme_ogun
+236	'Ate {0}'	[ad]	TR: '${ad} yedim'	@beslenme_ogun
+237	"Your plate comes first. The filled part is what today's meals give you."	TR: 'Önce tabağına bakıyoruz. Dolu kısım bugünkü öğünlerinden geliyor.'	@beslenme_takviye
+238	'Unlock the other four'	TR: 'Diğer dördünü aç'	@beslenme_takviye
+239	'Covered'	TR: 'Tamam'	@beslenme_takviye
+240	'{0}\xa0{1} short'	[binlik(eksik), k.birim]	TR: '${binlik(eksik)}\xa0${k.birim} eksik'	@beslenme_takviye
+241	'Still off. Turn it on in your phone settings.'	TR: 'Hâlâ kapalı. Telefonun ayarlarından açman gerekiyor.'	@bildirim
+242	'Writing your own reminders is part of Pro.'	TR: "Kendi hatırlatmanı yazmak Pro'da."	@bildirim
+243	'Your own'	TR: 'Senin yazdıkların'	@bildirim
+244	'Vitamins, a match, a stretch between classes. Name it and pick a time.'	TR: 'Vitamin, maç, ders arası esneme. Adını yaz, saatini seç.'	@bildirim
+245	'Add a reminder'	TR: 'Hatırlatma ekle'	@bildirim
+246	'Back'	TR: 'Geri'	@bildirim,durus_test,fotograf_parca
+247	'Notifications are on'	TR: 'Bildirimler açık' / 'Bildirimler açıldı'	@bildirim,ilk_gun
+248	'Notifications'	TR: 'Bildirimler'	@bildirim
+249	"We aren't reminding you of anything right now."	TR: 'Şu an hiçbir şey hatırlatmıyoruz.'	@bildirim
+250	'Turn on notifications'	TR: 'Bildirimleri aç'	@bildirim
+251	'Your phone is blocking notifications'	TR: 'Telefon bildirimlere izin vermiyor'	@bildirim
+252	"Open your phone's Settings app"	TR: 'Telefonun Ayarlar uygulamasını aç'	@bildirim
+253	'Apps, BeTaller, Notifications'	TR: 'Uygulamalar, BeTaller, Bildirimler'	@bildirim
+254	'Allow them, then come back here'	TR: 'İzin ver, sonra buraya dön'	@bildirim
+255	'Open Settings'	TR: 'Ayarları aç'	@bildirim
+256	'Done, try again'	TR: 'Verdim, tekrar dene'	@bildirim
+257	'Workout'	TR: 'Antrenman'	@bildirim,cevaplar,cevaplar_cizim
+258	'Meal'	TR: 'Öğün'	@bildirim
+259	'Height check'	TR: 'Boy ölçümü'	@bildirim
+260	'Every day'	TR: 'Her gün'	@bildirim
+261	'Weekdays'	TR: 'Hafta içi'	@bildirim
+262	'Weekends'	TR: 'Hafta sonu'	@bildirim
+263	'Every {0}'	[ad]	TR: 'Her ${adKucuk(c, ad)}'	@bildirim
+264	"Only if your streak is on and the day isn't done"	TR: 'Serin sürüyorsa ve günün yarım kaldıysa'	@bildirim
+265	'Pro reminds you around your day'	TR: "Pro'da gününe göre hatırlatırız"	@bildirim
+266	'These times come from your own bedtime, meals and workouts.'	TR: 'Saatler senin yatış, öğün ve antrenman saatinden çıktı.'	@bildirim
+267	'Unlock with Pro'	TR: 'Pro ile aç'	@bildirim
+268	'Workout, meal, water and sleep reminders are part of Pro.'	TR: "Antrenman, öğün, su ve uyku hatırlatmaları Pro'da."	@bildirim
+269	'Saved. Allow notifications in your phone settings to hear it.'	TR: 'Kaydedildi. Çalması için telefon ayarlarından izin ver.'	@bildirim_duzenle
+270	"We'll remind you at {0}"	[y.timeLabel]	TR: "${hatirlatmaAdi(context, y)}, ${y.timeLabel}'${_ek(y)} hatırlatacağız"	@bildirim_duzenle
+271	'Delete "{0}"?'	[hatirlatmaAdi(context, r)]	TR: '"${hatirlatmaAdi(context, r)}" silinsin mi?'	@bildirim_duzenle
+272	'Delete'	TR: 'Sil'	@bildirim_duzenle,fotograf_parca,hareket
+273	'What should we remind you of?'	TR: 'Ne hatırlatalım?'	@bildirim_duzenle
+274	'Vitamins, match, stretch'	TR: 'Vitamin, maç, esneme'	@bildirim_duzenle
+275	'Delete reminder'	TR: 'Hatırlatmayı sil'	@bildirim_duzenle
+276	'Notifications are off'	TR: 'Bildirimler kapalı'	@bildirim_gok,bugun_alt_sessiz
+277	'No reminders set'	TR: 'Kurulu hatırlatma yok'	@bildirim_gok
+278	'Next: {0}, tomorrow {1}'	[ad, saat]	TR: 'Sıradaki: ${ad}, yarın ${saat}'	@bildirim_gok
+279	'Next: {0}, {1} {2}'	[ ad, g, saat, ]	TR: 'Sıradaki: ${ad}, ${g} ${saat}'	@bildirim_gok
+280	'5 minutes earlier'	TR: '5 dakika geri'	@bildirim_saat
+281	'5 minutes later'	TR: '5 dakika ileri'	@bildirim_saat
+282	'Send the report to your family'	TR: 'Raporu ailene gönder'	@boyum
+283	'Your growth speed'	TR: 'Büyüme hızın'	@boyum_bolum,paywall_parca
+284	'Measure again 30 days after your first reading to see your yearly speed.'	TR: 'İlk ölçümünden 30 gün sonra bir kez daha ölç, yıllık hızın çıksın.'	@boyum_bolum
+285	'{0} {1}'	[cm, kucukBas(beri)]	TR: '${aydanBeri(context, ilk!.$1)} ${cm(v.p.totalGrowth)}' / '${beri} ${cm}'	@boyum_bolum,boyum_grafik
+286	'Same height {0}'	[kucukBas(aydanBeri(context, ilkGun))]	TR: '${aydanBeri(context, ilk!.$1)} boyun aynı' / '${aydanBeri(context, ilkGun)} boyun aynı'	@boyum_bolum,bugun
+287	'You grow {0} a year'	[ cm(h), ]	TR: 'Yılda ${cm(h)} uzuyorsun'	@boyum_bolum
+288	'{0} grow {1} a year'	[yasitlar(context, v), cm(v.tipik)]	TR: '${yasitlar(context, v)} yılda ${cm(v.tipik)} uzuyor'	@boyum_bolum
+289	'See your yearly speed'	TR: 'Senin yıllık hızını gör'	@boyum_bolum
+290	'Built from your {0} readings.'	[n]	TR: '${n} ölçümün bu tahmini besliyor.'	@boyum_bolum
+291	'Every reading sharpens this estimate.'	TR: 'Her ölçüm bu tahmini netleştirir.'	@boyum_bolum
+292	'It was {0} to {1} after your first reading. {2} readings brought it to {3} to {4}.'	[sayi(v.ilkAlt), sayi(v.ilkUst), n, sayi(v.alt), sayi(v.ust)]	TR: 'İlk ölçümde ${sayi(v.ilkAlt)} ile ${sayi(v.ilkUst)} arasıydı. ${n} ölçümle ${sayi(v.alt)} ile ${sayi(v.ust)} arasına indi.'	@boyum_bolum
+293	'{0} to {1} for now. It narrows as you measure.'	[sayi(v.alt), sayi(v.ust)]	TR: 'Şimdilik ${sayi(v.alt)} ile ${sayi(v.ust)} arası. Ölçtükçe daralır.'	@boyum_bolum
+294	'You can reach {0}'	[cm(v.pot)]	TR: 'Ulaşabileceğin boy ${cm(v.pot)}'	@boyum_bolum
+295	'Your most likely adult height is {0}'	[cm(v.pot)]	TR: 'En olası yetişkin boyun ${cm(v.pot)}'	@boyum_bolum
+296	'First reading'	TR: 'İlk ölçüm'	@boyum_bolum
+297	'to'	TR: 'ile'	@boyum_bolum
+298	'See your range'	TR: 'Aralığını gör'	@boyum_bolum
+299	'The least and the most you could reach'	TR: 'En az ve en çok kaç olabileceğin'	@boyum_bolum
+300	'Where the last {0} come from'	[bosluksuz(u.formatHeightAmount(v.kalan))]	TR: 'Kalan ${bosluksuz(u.formatHeightAmount(v.kalan))} nereden geliyor'	@boyum_bolum
+301	'You are number {0} of 100'	[v.sira]	TR: '100 kişide ${v.sira}. sıradasın'	@boyum_bolum
+302	'{0}, shortest to tallest'	[yasitlar(context, v)]	TR: '${yasitlar(context, v)}, kısadan uzuna'	@boyum_bolum
+303	"Add your parents' heights"	TR: 'Annenin ve babanın boyunu yaz'	@boyum_bolum
+304	'They make your estimate sharper'	TR: 'Tahminin onlarla birlikte netleşir'	@boyum_bolum
+305	'Edit'	TR: 'Düzenle'	@boyum_bolum
+306	'Nothing here yet'	TR: 'Henüz ölçüm yok'	@boyum_giris
+307	'Your first line is on the post'	TR: 'Direkte ilk çizgin duruyor'	@boyum_giris
+308	'{0} readings, changes in inches'	[n]	TR: '${n} ölçüm, farklar ${u.heightLabel} olarak'	@boyum_giris
+309	'{0} readings, changes in cm'	[n]	TR: '${n} ölçüm, farklar ${u.heightLabel} olarak'	@boyum_giris
+310	'All'	TR: 'Hepsi' / 'Tümü'	@boyum_giris,boyum_grafik,bugun_alt_gorev
+311	'Past heights'	TR: 'Eski boyların'	@boyum_giris,olcumler_gecmis
+312	'School card, doctor, door frame'	TR: 'Karne, sağlık ocağı, kapı pervazı'	@boyum_giris
+313	'Your height at {0} is saved'	[yaslar.first]	TR: '${yaslar.first} yaşındaki boyun kayıtlı'	@boyum_giris
+314	'{0} heights, ages {1} to {2}'	[yaslar.length, yaslar.first, yaslar.last]	TR: '${yaslar.first} yaştan ${yaslar.last} yaşa ${yaslar.length} boy'	@boyum_giris
+315	'Photos'	TR: 'Fotoğraflar'	@boyum_giris,fotograf
+316	'Take one at {0}'	[u.formatHeight(v.boy)]	TR: '${u.formatHeight(v.boy)} hâlini çek'	@boyum_giris
+317	'Posture'	TR: 'Duruş'	@boyum_giris,durus
+318	'Heels, hips and shoulders on the wall? Check in a minute.'	TR: 'Topuk, kalça ve omuz duvarda mı? 1 dakikada bak.'	@boyum_giris
+319	'Head'	TR: 'Baş'	@boyum_giris
+320	'Back§body part'	TR: 'Omuz'	@boyum_giris
+321	'Waist'	TR: 'Bel'	@boyum_giris
+322	"This week's report"	TR: 'Bu haftanın raporu'	@boyum_giris
+323	'This week'	TR: 'Bu hafta'	@boyum_giris,bugun_alt_gorev,plan_bugun_alt
+324	'To 21'	TR: '21 yaşına'	@boyum_grafik
+325	'6 months'	TR: '6 ay'	@boyum_grafik
+326	'Measure'	TR: 'Ölç' / 'Şimdi ölç'	@boyum_grafik,bugun_alt,sahne
+327	'Add your past heights'	TR: 'Eski boylarını ekle'	@boyum_grafik,boyum_karsilastir
+328	'No readings yet'	TR: 'Henüz ölçüm yok'	@boyum_grafik
+329	'Your first reading, {0}'	[gunAy(context, ilk.$1)]	TR: 'İlk ölçümün, ${gunAy(context, ilk.$1)}'	@boyum_grafik
+330	'{0} less {1}'	[cm, kucukBas(beri)]	TR: '${beri} ${cm} az'	@boyum_grafik
+331	'Same {0}'	[kucukBas(beri)]	TR: '${beri} aynı'	@boyum_grafik
+332	'{0} to {1}§range'	[ sayi(v.alt), sayi(v.ust), ]	TR: '${sayi(v.alt)} ile ${sayi(v.ust)} arası'	@boyum_grafik
+333	'Your goal {0}'	[ u.formatHeight(h), ]	TR: 'Hayalin ${u.formatHeight(h)}'	@boyum_grafik
+334	'In 3 months'	TR: '3 ay sonra'	@boyum_grafik
+335	'Age 21'	TR: '21 yaş'	@boyum_grafik
+336	'Last reading'	TR: 'Son ölçüm'	@boyum_grafik
+337	'Your next reading starts the line here'	TR: 'Sonraki ölçümünde çizgi buradan başlar'	@boyum_grafik
+338	'Your height {0}, estimate {1}'	[u.formatHeight(v.boy), u.formatHeight(v.pot)]	TR: 'Boyun ${u.formatHeight(v.boy)}, tahminin ${u.formatHeight(v.pot)}'	@boyum_grafik
+339	'You caught up with {0}.'	[kime]	TR: '${kime} yetiştin.'	@boyum_hesap
+340	'{0} to {1}.'	[cm(f), kime]	TR: '${kime} ${cm(f)} var.'	@boyum_hesap
+341	'at {0}§age'	[a.floor()]	TR: '${a.floor()} yaşında'	@boyum_hesap
+342	'You reach that height {0}.'	[zaman]	TR: 'Bu yolda bugünkü boyuna ${zaman} varırsın.'	@boyum_hesap
+343	'You pass them {0}.'	[zaman]	TR: 'Bu yolda ${zaman} geçersin.'	@boyum_hesap
+344	'{0} to {1}. You reach that height {2}.'	[cm(f), kime, zaman]	TR: '${kime} ${cm(f)} kaldı, bugünkü boyuna ${zaman} varırsın.'	@boyum_hesap
+345	'{0} to {1}. You pass them {2}.'	[cm(f), kime, zaman]	TR: '${kime} ${cm(f)} kaldı, ${zaman} geçersin.'	@boyum_hesap
+346	'Same height as {0}'	[ _kime(c, altta), ]	TR: '${_kiminle(altta)} aynı boydasın'	@boyum_hesap
+347	'You passed {0} by {1}'	[ _kime(c, altta), cm(f), ]	TR: '${_kimi(altta)} ${cm(f)} geçtin'	@boyum_hesap
+348	'You are the tallest at home.'	TR: 'Evin en uzunu sensin.'	@boyum_hesap
+349	'{0} to {1}'	[ cm(f), _kime(c, ustte), ]	TR: '${_kime(c, ustte)} ${cm(f)} kaldı'	@boyum_hesap
+350	'your mom'	TR: 'annen'	@boyum_hesap
+351	'your dad'	TR: 'baban'	@boyum_hesap
+352	'your sibling'	TR: 'kardeşin'	@boyum_hesap
+353	'{0} years'	[y]	TR: '${y} yaş'	@boyum_hesap
+354	'{0} y {1} mo'	[y, ay]	TR: '${y} yaş ${ay} ay'	@boyum_hesap
+355	'Adult men'	TR: 'Yetişkin erkeklerYetişkin kadınlar'	@boyum_hesap
+356	'Adult women'	TR: 'Yetişkin erkeklerYetişkin kadınlar'	@boyum_hesap
+357	'Boys your age'	TR: 'Yaşıtın erkeklerYaşıtın kızlar'	@boyum_hesap
+358	'Girls your age'	TR: 'Yaşıtın erkeklerYaşıtın kızlar'	@boyum_hesap
+359	'Your age group'	TR: 'Yaşıtların'	@boyum_karsilastir
+360	'boys'	TR: 'erkek'	@boyum_karsilastir
+361	'girls'	TR: 'kız'	@boyum_karsilastir
+362	'You are taller than {0} of them'	[v.sira.pctL()]	TR: 'Yaşıtlarının ${v.sira.pctL()} kadarı senden kısa'	@boyum_karsilastir
+363	'Average'	TR: 'Ortalama'	@boyum_karsilastir
+364	'Gap'	TR: 'Fark'	@boyum_karsilastir
+365	'Your heights next to the average at each age'	TR: 'Senin yaşların, o yaştaki ortalamanın yanında'	@boyum_karsilastir
+366	'You are among the tallest 5'	TR: 'En uzun 5 kişinin arasındasın'	@boyum_karsilastir
+367	'{0} to number {1}'	[ bosluksuz(u.formatHeightAmount(sonraki.$2 - v.boy)), sonraki.$1, ]	TR: '${sonraki.$1}. sıraya ${bosluksuz(u.formatHeightAmount(sonraki.$2 - v.boy))} var'	@boyum_karsilastir
+368	'If 100 people your age lined up by height'	TR: '100 yaşıtın kısadan uzuna dizilseydi'	@boyum_karsilastir
+369	'Your BMI is {0}'	[kitle.fixedL(1)]	TR: 'Vücut kitle indeksin ${kitle.fixedL(1)}'	@boyum_karsilastir
+370	'Rank'	TR: 'Sıran'	@boyum_karsilastir
+371	'Ages {0} and up follow your estimated path'	[yas + 1]	TR: '${yas + 1} yaş ve sonrası tahmin yolundan'	@boyum_karsilastir
+372	'The part that shows as soon as you stand straight'	TR: 'Dik durunca hemen görünen kısım'	@boyum_kaynak
+373	'What you do every day'	TR: 'Her gün yaptıkların'	@boyum_kaynak
+374	'What runs in your family'	TR: 'Ailenden gelen'	@boyum_kaynak
+375	"Your parents' height and the years ahead"	TR: 'Annenle babanın boyu ve önündeki yıllar'	@boyum_kaynak
+376	'{0} today, {1} within reach'	[bosluksuz(u.formatHeight(v.boy)), bosluksuz(u.formatHeight(v.pot))]	TR: "Bugün ${bosluksuz(u.formatHeight(v.boy))}, ${v.yetiskin ? 'ulaşabileceğin' : '21 yaşında'} ${bosluksuz(u.formatHeight(v.pot))}"	@boyum_kaynak
+377	'{0} today, {1} at 21'	[bosluksuz(u.formatHeight(v.boy)), bosluksuz(u.formatHeight(v.pot))]	TR: "Bugün ${bosluksuz(u.formatHeight(v.boy))}, ${v.yetiskin ? 'ulaşabileceğin' : '21 yaşında'} ${bosluksuz(u.formatHeight(v.pot))}"	@boyum_kaynak
+378	'Check your posture'	TR: 'Duruşunu kontrol et'	@boyum_kaynak
+379	'The report could not be made, try again'	TR: 'Rapor hazırlanamadı, bir daha dene'	@boyum_rapor
+380	'Family report'	TR: 'Aile raporu'	@boyum_rapor
+381	'Preparing'	TR: 'Hazırlanıyor'	@boyum_rapor
+382	'Send'	TR: 'Gönder'	@boyum_rapor,paywall_sahne
+383	'Height report'	TR: 'Boy raporu'	@boyum_rapor
+384	'{0}. {1} taller {2}'	[yas, cm(f), kucukBas(aydanBeri(context, ilk.$1))]	TR: '${yas}. ${aydanBeri(context, ilk.$1)} ${cm(f)} uzadı'	@boyum_rapor
+385	'adult men'	TR: 'yetişkin erkekyetişkin kadın'	@boyum_rapor
+386	'adult women'	TR: 'yetişkin erkekyetişkin kadın'	@boyum_rapor
+387	'boys the same age'	TR: 'yaşıtı erkekyaşıtı kız'	@boyum_rapor
+388	'girls the same age'	TR: 'yaşıtı erkekyaşıtı kız'	@boyum_rapor
+389	'grown per year, {0} grow {1}'	[kim, cm(v.tipik)]	TR: "bir yılda uzadığı, ${kim}${v.erkek ? 'ler' : 'lar'} ${cm(v.tipik)}"	@boyum_rapor
+390	'in line, when 100 {0} stand shortest to tallest'	[kim]	TR: 'sırada, 100 ${kim} kısadan uzuna dizilince'	@boyum_rapor
+391	'likely height at 21'	TR: '21 yaşında olası boyu'	@boyum_rapor
+392	'likely height at 21, from {0} to {1}'	[sayi(v.alt), sayi(v.ust)]	TR: '21 yaşında olası boyu, ${sayi(v.alt)} ile ${sayi(v.ust)} arası'	@boyum_rapor
+393	'No reading yet'	TR: 'Henüz ölçmedin'	@bugun
+394	'Measured {0} this morning'	[s]	TR: 'Bu sabah ${s} ölçtün'	@bugun
+395	'Measured {0} today'	[s]	TR: 'Bugün ${s} ölçtün'	@bugun
+396	'Measured {0}'	[kucukBas(n)]	TR: '${n} ölçtün'	@bugun
+397	'Your next reading shows the change'	TR: 'Sonraki ölçümünde farkı göreceksin'	@bugun
+398	'{0} you grew {1}'	[aydanBeri(context, ilkGun), fark_(fark)]	TR: '${aydanBeri(context, ilkGun)} ${fark_(fark)} uzadın'	@bugun
+399	'day'	TR: 'gün' / 'gün üst üste'	@bugun,kutlama
+400	'days'	TR: 'gün'	@bugun
+401	'All {0} moves done'	[ a.kac, ]	TR: '${a.kac} hareketin hepsi bitti'	@bugun,plan_bugun
+402	'{0} of {1} moves done'	[biten, n]	TR: "${a.kac} hareketten ${a.biten.length}'${_i(a.biten.length)} bitti" / '${n} hareketten ${biten} tanesi tamam'	@bugun,plan_program
+403	'{0} moves, {1} min'	[ a.kac, a.dakika, ]	TR: '${a.kac} hareket, ${a.dakika} dk'	@bugun
+404	'Close the day'	TR: 'Günü kapat'	@bugun,plan_bugun
+405	'Done, do it again'	TR: 'Bitti, tekrar yap'	@bugun
+406	'Start'	TR: 'Başla' / 'Başlat'	@bugun,bugun_alt,hareket_alet
+407	'Bedtime'	TR: 'Yatış' / 'Yatış saati'	@bugun,cevaplar,saglik_gok
+408	'Wake {0}'	[ saatYaz(kalkis), ]	TR: 'Kalkış ${saatYaz(kalkis)}'	@bugun
+409	'Set'	TR: 'Kuruldu'	@bugun,plan_bugun
+410	'Remind'	TR: 'Hatırlat'	@bugun,plan_bugun
+411	'Water'	TR: 'Su'	@bugun,rapor
+412	'Add meal'	TR: 'Öğün ekle'	@bugun
+413	'You filled in your details'	TR: 'Bilgilerini girdin'	@bugun_alt
+414	'Six stops, one minute'	TR: 'Altı durak, bir dakika'	@bugun_alt
+415	'Tick your first task'	TR: 'İlk işini tikle'	@bugun_alt
+416	'Finish one from the list below'	TR: 'Aşağıdaki listeden birini bitir'	@bugun_alt
+417	'Getting started'	TR: 'Başlangıç'	@bugun_alt
+418	' of 3 steps'	TR: ' / 3 adım'	@bugun_alt
+419	'Take your first reading'	TR: 'İlk ölçümünü yap'	@bugun_alt
+420	'Time to measure'	TR: 'Ölçüm günün geldi'	@bugun_alt
+421	'In the morning, against a wall'	TR: 'Sabah kalkınca, duvarda'	@bugun_alt
+422	'You were {0} {1} days ago'	[bagla(p.formatHeight(son.height)), n]	TR: '${n} gün önce ${bagla(p.formatHeight(son!.height))} yazdın'	@bugun_alt
+423	'Your next morning reading'	TR: 'Sıradaki sabah ölçümün'	@bugun_alt
+424	'{0} days left'	[kalan]	TR: '${7 - gun} gün kaldı' / 'Yarın${kalan} gün kaldı'	@bugun_alt,fotograf_liste
+425	"Last night's sleep"	TR: 'Dün gecenin uykusu'	@bugun_alt
+426	'How long did you sleep?'	TR: 'Dün gece kaç saat uyudun?'	@bugun_alt,yapraklar_uyku
+427	'You barely slept last night'	TR: 'Dün gece çok az uyudun'	@bugun_alt
+428	'You got {0} back last night'	[bagla(p.formatHeightAmount(kazanc))]	TR: 'Dün gece ${bagla(p.formatHeightAmount(kazanc))} geri aldın'	@bugun_alt
+429	'{0} of sleep gives {1} back'	[ bagla(sureYaz(context, hedef)), bagla(p.formatHeightAmount(kazanc)), ]	TR: '${bagla(sureYaz(context, hedef))} uyursan ${bagla(p.formatHeightAmount(kazanc))} geri gelir'	@bugun_alt
+430	'{0} of sleep, enough for you'	[bagla(sureYaz(context, uyku))]	TR: '${bagla(sureYaz(context, uyku))} uyudun, sana yeten bu'	@bugun_alt
+431	'{0} of sleep, you need {1}'	[ bagla(sureYaz(context, uyku)), bagla(sureYaz(context, hedef)), ]	TR: '${bagla(sureYaz(context, uyku))} uyudun, ihtiyacın ${bagla(sureYaz(context, hedef))}'	@bugun_alt
+432	'Log your sleep'	TR: 'Uykunu yaz'	@bugun_alt
+433	"Today's tasks"	TR: 'Bugünün işleri'	@bugun_alt
+434	'All {0} done'	[ isler.length, ]	TR: '${isler.length} işin hepsi bitti'	@bugun_alt
+435	'You were away {0} days, pick up here'	[yok]	TR: '${yok} gündür yoktun, buradan devam et'	@bugun_alt
+436	'{0} to do today'	[ isler.length, ]	TR: 'Bugün ${isler.length} iş var'	@bugun_alt
+437	'{0} of {1} done'	[biten, liste.length]	TR: "${isler.length} işten ${biten}'${iyelikEki(biten)} bitti" / '${liste.length} işten ${biten} tanesi tamam'	@bugun_alt,plan_bugun
+438	'Today is painted on your pole'	TR: 'Bugünün bandı direğe boyandı'	@bugun_alt
+439	'Finish them all for a {0} day streak'	[seri + 1]	TR: 'Hepsi bitince serin ${seri + 1} gün olur'	@bugun_alt
+440	'Your longest is {0} days'	[p.bestStreak]	TR: 'En uzun serin ${p.bestStreak} gün'	@bugun_alt
+441	'{0} last night'	[bagla(sureYaz(context, p.todaySleep))]	TR: 'Dün gece ${bagla(sureYaz(context, p.todaySleep))}'	@bugun_alt
+442	'Last night is not logged'	TR: 'Dün gece yazılmadı' / 'Dün geceyi yazmadın'	@bugun_alt,plan_bugun
+443	'Done for today'	TR: 'Bugün içtin'	@bugun_alt
+444	'Running behind, {0} to go'	[bagla(u.formatWater(kalan))]	TR: 'Geride kaldın, ${bagla(u.formatWater(kalan))} daha iç'	@bugun_alt
+445	'{0}\xa0g so far'	[y]	TR: '${y}\xa0g aldın'	@bugun_alt
+446	'{0}\xa0g today'	[h]	TR: 'Bugün ${h}\xa0g al'	@bugun_alt
+447	'{0} of {1}\xa0g'	[ y, h, ]	TR: '${y}\xa0g aldın, ${h}\xa0g hedefin'	@bugun_alt
+448	'Back against the wall, one minute'	TR: 'Sırtını duvara daya, bir dakika'	@bugun_alt
+449	'Last check {0}, {1} points'	[kucukBas(n), s['totalScore']]	TR: "Son kontrolün ${n.toLowerCase()}, ${s['totalScore']} puan"	@bugun_alt
+450	'Challenges'	TR: 'Görevler'	@bugun_alt_gorev
+451	'All done'	TR: 'Hepsi bitti'	@bugun_alt_gorev
+452	'The daily ones end tonight'	TR: 'Günlük olanlar bu gece bitiyor'	@bugun_alt_gorev
+453	'Level {0}'	[p.level]	TR: 'Seviye ${p.level}' / 'Seviye ${i + 1}'	@bugun_alt_gorev,plan_seviye,rapor
+454	'Level {0}, {1}\xa0XP to the next'	[p.level, kalan]	TR: 'Seviye ${p.level}, sonrakine ${kalan}\xa0XP'	@bugun_alt_gorev
+455	'this week'	TR: 'bu hafta'	@bugun_alt_gorev,skor
+456	'today'	TR: 'bugün'	@bugun_alt_gorev,skor_seri
+457	'Level: {0}'	[localizedLevelTitle(l, p.levelTitle)]	TR: 'Seviye: ${localizedLevelTitle(l, p.levelTitle)}'	@bugun_alt_gorev
+458	'{0}\xa0XP so far, {1} to the next'	[p.totalXP, p.xpForNextLevel - p.totalXP]	TR: '${p.totalXP}\xa0XP topladın, sonrakine ${p.xpForNextLevel - p.totalXP}'	@bugun_alt_gorev
+459	'Score'	TR: 'Puan'	@bugun_alt_puan
+460	'Your score is almost ready'	TR: 'Puanın çıkmak üzere'	@bugun_alt_puan
+461	'Your score: {0}'	[seviyeAdi(l, s.tier!)]	TR: 'Puanın: ${seviyeAdi(l, s.tier!)}'	@bugun_alt_puan
+462	'Log these and it shows up right away'	TR: 'Şunları gir, hemen hesaplansın'	@bugun_alt_puan
+463	'Next week it gets something to compare with'	TR: 'Gelecek hafta kıyaslamaya başlarız'	@bugun_alt_puan
+464	'This lifts your score the most'	TR: 'Puanını en çok bu yükseltir'	@bugun_alt_puan
+465	'Latest readings'	TR: 'Son ölçümler'	@bugun_alt_puan
+466	'Your next line goes here'	TR: 'Sıradaki çizgin buraya gelecek'	@bugun_alt_puan
+467	'Tip of the day'	TR: 'Günün ipucu'	@bugun_alt_sessiz
+468	'Turn them on and we tell you when it is time'	TR: 'Açarsan vakti gelince haber veririz'	@bugun_alt_sessiz
+469	'Up next, today'	TR: 'Sıradaki, bugün'	@bugun_alt_sessiz
+470	'Up next, tomorrow'	TR: 'Sıradaki, yarın'	@bugun_alt_sessiz
+471	'Up next, on {0}'	[haftaGunu(context, sira.at.weekday)]	TR: 'Sıradaki, ${haftaGunu(context, sira.at.weekday).toLowerCase()} günü'	@bugun_alt_sessiz
+472	"Today's article, {0}"	[l.readTimeMinutes(okumaDakikasi(y))]	TR: 'Bugünün yazısı, ${l.readTimeMinutes(okumaDakikasi(y))}'	@bugun_alt_sessiz
+473	'{0} active days a week, {1}\xa0minutes in total'	[g, t]	TR: 'Haftanda ${g} gün hareket var, toplam ${t}\xa0dakika'	@cevaplar
+474	'{0} meals a day, meal reminder at {1}'	[l.length, r?.timeLabel ?? '']	TR: "Günde ${l.length} öğün, öğün hatırlatman ${r?.timeLabel ?? ''}"	@cevaplar
+475	'Your plan is built from these. Change one and the plan follows.'	TR: 'Planın bunlardan kuruldu. Değiştirdiğin an o da değişir.'	@cevaplar
+476	'Workouts a week?'	TR: 'Haftada kaç gün antrenman?'	@cevaplar
+477	'At home'	TR: 'Evde'	@cevaplar
+478	'At the gym'	TR: 'Salonda'	@cevaplar
+479	'{0} gym moves joined your plan'	[n]	TR: 'Planına ${n} salon hareketi girdi'	@cevaplar
+480	'{0} home moves joined your plan'	[n]	TR: 'Planına ${n} ev hareketi girdi'	@cevaplar
+481	'By when do you want to have grown?'	TR: 'Ne zamana kadar uzamak istiyorsun?'	@cevaplar
+482	'Your program runs {0} days, ten levels'	[kProgramDays]	TR: 'Programın ${kProgramDays} gün, on seviye'	@cevaplar
+483	"Your program is now {0} days, you're on level {1}"	[kProgramDays, s + 1]	TR: 'Programın ${kProgramDays} gün oldu, ${s + 1}. seviyedesin'	@cevaplar
+484	'Wake up {0}'	[ saatYaz(kalkis), ]	TR: 'Kalkış ${saatYaz(kalkis)}'	@cevaplar
+485	'When do you go to bed?'	TR: 'Kaçta yatıyorsun?'	@cevaplar,yapraklar_yatis
+486	'Your sleep reminder comes an hour before.'	TR: 'Uyku hatırlatman bir saat önce gelir.'	@cevaplar
+487	'Bedtime {0}, sleep reminder at {1}'	[p.profile!.bedtime, hatirlatici(p, 'sleep')?.timeLabel]	TR: "Yatışın ${p.profile!.bedtime}, uyku hatırlatman ${hatirlatici(p, 'sleep')?.timeLabel}"	@cevaplar
+488	'We let you know half an hour before'	TR: 'Yarım saat önce haber veririz'	@cevaplar
+489	'When do you train?'	TR: 'Kaçta çalışıyorsun?'	@cevaplar
+490	'Your workout reminder comes half an hour before.'	TR: 'Antrenman hatırlatman yarım saat önce gelir.'	@cevaplar
+491	'Workout at {0}, reminder at {1}'	[ p.profile!.workoutTime, hatirlatici(p, 'exercise')?.timeLabel, ]	TR: "Antrenmanın ${p.profile!.workoutTime}, hatırlatman ${hatirlatici(p, 'exercise')?.timeLabel}"	@cevaplar
+492	'Meals a day?'	TR: 'Günde kaç öğün?'	@cevaplar
+493	'meal'	TR: 'öğün'	@cevaplar
+494	'When is meal {0}?'	[i + 1]	TR: '${i + 1}. öğün kaçta?'	@cevaplar
+495	'minutes'	TR: 'dakika'	@cevaplar_cizim,rutin_kur_cetvel
+496	'Sleep'	TR: 'Uyku'	@cevaplar_cizim,rapor
+497	'Delete this check?'	TR: 'Bu test silinsin mi?'	@durus
+498	'The score and photo from {0} leave the list.'	[gunAy(c, t)]	TR: '${gunAy(c, t)} testinin puanı ve fotoğrafı listeden çıkar.'	@durus
+499	'Delete check'	TR: 'Testi sil'	@durus
+500	'Check deleted'	TR: 'Test silindi'	@durus
+501	'{0} check, out of 100'	[gunAy(context, t)]	TR: '${gunAy(context, t)} testi, 100 üzerinden'	@durus
+502	'How the check works'	TR: 'Test nasıl çalışır'	@durus
+503	'Start the check'	TR: 'Testi başlat'	@durus
+504	', {0}{1} from the one before'	[fark > 0 ? '+' : '', fark]	TR: ", öncekinden ${fark > 0 ? '+' : ''}${fark}"	@durus
+505	'All three are in line'	TR: 'Üçü de yerinde'	@durus
+506	'Head first'	TR: 'Önce başın'	@durus
+507	'Shoulders first'	TR: 'Önce omuzların'	@durus
+508	'Lower back first'	TR: 'Önce belin'	@durus
+509	'Time to check again'	TR: 'Testi yenileme zamanı'	@durus
+510	'Check again tomorrow'	TR: 'Yarın yeniden bak'	@durus
+511	'Check again in {0} days'	[kalan]	TR: '${kalan} gün sonra yeniden bak'	@durus
+512	'It has been {0} days. Same wall, same three questions.'	[gecen]	TR: 'Son testin üstünden ${gecen} gün geçti. Aynı duvar, aynı üç soru.'	@durus
+513	'Do the moves until {0}, then see what changed.'	[haftaGunu(context, gun.weekday)]	TR: '${haftaGunu(context, gun.weekday)} gününe kadar hareketleri yap, işe yaradığını orada görürsün.'	@durus
+514	'Check again'	TR: 'Testi yenile'	@durus
+515	'Check again now'	TR: 'Şimdi yenile'	@durus
+516	'Your scores'	TR: 'Puanların'	@durus
+517	'This is your first check. Your line starts here with the second one.'	TR: 'Bu ilk testin. İkincisiyle çizgin burada başlar.'	@durus
+518	'Up {0} points since {1}'	[fark, gunAy(context, kayitGun(l.first)!)]	TR: '${gunAy(context, kayitGun(l.first)!)} testinden beri ${fark} puan arttı'	@durus
+519	'Down {0} points since {1}'	[-fark, gunAy(context, kayitGun(l.first)!)]	TR: '${gunAy(context, kayitGun(l.first)!)} testinden beri ${-fark} puan düştü'	@durus
+520	'Same as your first check'	TR: 'İlk testinle aynı'	@durus
+521	'{0} check, {1} points'	[gunAy(context, t), durusToplam(secili)]	TR: '${gunAy(context, t)} testi, ${durusToplam(secili)} puan'	@durus
+522	'Shown at the top'	TR: 'Yukarıda bu test açık'	@durus
+523	'This older check is shown at the top'	TR: 'Yukarıda bu eski test açık'	@durus
+524	'Do your ear, shoulder and hip share one line?'	TR: 'Kulağın, omuzun, kalçan aynı ipte mi?'	@durus
+525	'One side photo, three questions at the wall, one minute. You get a score and two moves for every spot that is off.'	TR: 'Yandan bir fotoğraf, duvarda üç soru, bir dakika. Sonunda puanını ve kayan her bölge için iki hareketi alırsın.'	@durus
+526	'back'	TR: 'arka'	@durus_cekul
+527	'front'	TR: 'ön'	@durus_cekul
+528	'Leave the check?'	TR: 'Testten çıkılsın mı?'	@durus_test
+529	'Your photo and answers will not be saved.'	TR: 'Fotoğrafın ve cevapların kaydedilmez.'	@durus_test
+530	'Step {0} of 4'	[math.min(_adim + 1, 4)]	TR: '4 adımın ${math.min(_adim + 1, 4)}. adımı'	@durus_test
+531	'Leave the check'	TR: 'Testten çık'	@durus_test
+532	'Take a photo from the side'	TR: 'Yandan bir fotoğraf çek'	@durus_test
+533	'Set the phone 2 meters away, turn sideways and stand as you usually do. Fit in from head to toe.'	TR: 'Telefonu 2 metre uzağa koy, yan dön ve her zamanki gibi dur. Baştan ayağa görün.'	@durus_test
+534	'Take a photo'	TR: 'Fotoğraf çek'	@durus_test,fotograf_cek
+535	'Choose from gallery'	TR: 'Galeriden seç'	@durus_test,fotograf_cek
+536	'Look at your photo'	TR: 'Fotoğrafına bak'	@durus_test
+537	'Stand with heels, hips and shoulder blades on the wall'	TR: 'Topukların, kalçan, kürek kemiklerin duvarda dur'	@durus_test
+538	'Your first score'	TR: 'İlk puanın'	@durus_test
+539	'Same as your last check'	TR: 'Son testle aynı'	@durus_test
+540	'{0}{1} since your last check'	[fark > 0 ? '+' : '', fark]	TR: "Son testten ${fark > 0 ? '+' : ''}${fark}"	@durus_test
+541	'See your moves'	TR: 'Hareketlerini gör'	@durus_test
+542	'The curve of your lower back is slightly off. Both moves bring it back.'	TR: 'Belinin eğrisi yerinden biraz kaymış. İki hareket de onu yerine getirir.'	@durus_veri
+543	'On the line'	TR: 'İpin üstünde'	@durus_veri
+544	'Too flat'	TR: 'Düz kalmış'	@durus_veri
+545	'Too arched'	TR: 'Çukuru derin'	@durus_veri
+546	'Slightly off'	TR: 'Biraz kaymış'	@durus_veri
+547	'Slightly forward'	TR: 'Biraz önde'	@durus_veri
+548	'Clearly forward'	TR: 'Belirgin önde'	@durus_veri
+549	'You stand straight'	TR: 'Dümdüz duruyorsun'	@durus_veri
+550	'Slightly off the line'	TR: 'Az bir kayma var'	@durus_veri
+551	'You lean forward'	TR: 'Öne kaymışsın'	@durus_veri
+552	'You lean far forward'	TR: 'Epey öne kaymışsın'	@durus_veri
+553	'First photo saved'	TR: 'İlk fotoğrafın kaydedildi'	@fotograf
+554	'Photo saved'	TR: 'Fotoğraf kaydedildi'	@fotograf
+555	'Delete this photo?'	TR: 'Bu fotoğraf silinsin mi?'	@fotograf
+556	'Your {0} photo leaves the list.'	[gunAy(c, t)]	TR: '${gunAy(c, t)} fotoğrafın listeden çıkar.'	@fotograf
+557	'Delete photo'	TR: 'Fotoğrafı sil'	@fotograf
+558	'Photo deleted'	TR: 'Fotoğraf silindi'	@fotograf
+559	'Take your first photo'	TR: 'İlk fotoğrafını çek'	@fotograf
+560	'Slide'	TR: 'Kaydır'	@fotograf
+561	'Side by side'	TR: 'Yan yana'	@fotograf
+562	'All photos'	TR: 'Bütün fotoğraflar'	@fotograf
+563	'Take the second photo'	TR: 'İkinci fotoğrafı çek'	@fotograf
+564	'New photo'	TR: 'Yeni fotoğraf'	@fotograf,fotograf_liste
+565	'Set the phone at chest height and step back 2 meters.'	TR: 'Telefonu göğüs hizasına koy, 2 metre uzaklaş.'	@fotograf
+566	'Stand with feet together and arms loose.'	TR: 'Ayakların bitişik, kolların serbest dur.'	@fotograf
+567	'Take another one in the same spot two weeks later.'	TR: 'İki hafta sonra aynı yerde bir daha çek.'	@fotograf
+568	'Add a new photo next to your first one every two weeks'	TR: 'İlk fotoğrafın yanına iki haftada bir yenisini koy'	@fotograf
+569	'Then drag the pole and see how much you grew in between.'	TR: 'Sonra direği sürükle, arada ne kadar uzadığını gör.'	@fotograf
+570	'Your first photo is behind'	TR: 'İlk fotoğrafın arkada'	@fotograf
+571	'Your {0} photo is behind the pole, {1} days apart.'	[gunAy(context, t), gunFarki(t, s)]	TR: '${gunAy(context, t)} fotoğrafın direğin arkasında, aralarında ${gunFarki(t, s)} gün var.'	@fotograf
+572	'Put the two together'	TR: 'İkisini üst üste koy'	@fotograf
+573	'Another photo'	TR: 'Başka fotoğraf'	@fotograf_cek
+574	'How tall are you in this photo?'	TR: 'Bu fotoğrafta boyun kaç?'	@fotograf_cek
+575	'Type your height'	TR: 'Boyu yaz' / 'Boyunu yaz'	@fotograf_cek,olc
+576	'Save photo'	TR: 'Fotoğrafı kaydet'	@fotograf_cek
+577	'Enter a height from {0} to {1}'	[u.formatHeightCompact(80), u.formatHeightCompact(250)]	TR: '${u.formatHeightCompact(80)} ile ${u.formatHeightCompact(250)} arasında olmalı'	@fotograf_cek
+578	'Same spot, same stance, every time'	TR: 'Hep aynı yerde, aynı şekilde dur'	@fotograf_cek
+579	'Stand like in your last photo'	TR: 'Son fotoğrafındaki gibi dur'	@fotograf_cek
+580	'Set the phone at chest height and step back 2 meters. Feet together, arms loose. The camera opens after 3 seconds.'	TR: 'Telefonu göğüs hizasına koy, 2 metre uzaklaş. Ayakların bitişik, kolların serbest olsun. Kamera 3 saniye sonra açılır.'	@fotograf_cek
+581	'Phone at this height'	TR: 'Telefon bu hizada'	@fotograf_cek
+582	'{0}, day {1}'	[g, n]	TR: '${g}, ${n}. gün'	@fotograf_liste
+583	'Both are from the same day.'	TR: 'İkisi de aynı günden.'	@fotograf_liste
+584	'That is how much you grew in {0} days.'	[gun]	TR: '${gun} günde bu kadar uzadın.'	@fotograf_liste
+585	'{0} days apart, same height. Posture changes before height does, so look at your shoulders.'	[gun]	TR: 'Aralarında ${gun} gün var, boyun aynı. Duruşun boyundan önce değişir, omuzlarına bak.'	@fotograf_liste
+586	'Left photo'	TR: 'Soldaki fotoğraf'	@fotograf_liste
+587	'Right photo'	TR: 'Sağdaki fotoğraf'	@fotograf_liste
+588	'Time for a new photo'	TR: 'Yeni fotoğraf zamanı'	@fotograf_liste
+589	'Next photo on {0}'	[gunAy(context, sonraki)]	TR: 'Sıradaki fotoğraf ${gunAy(context, sonraki)}'	@fotograf_liste
+590	'It has been {0} days since the last one'	[gecen]	TR: 'Sonuncusunun üstünden ${gecen} gün geçti'	@fotograf_liste
+591	'Tomorrow'	[kalan]	TR: 'Yarın${kalan} gün kaldı'	@fotograf_liste
+592	'Your first photo'	TR: 'İlk fotoğrafın'	@fotograf_liste
+593	'Same height as the first'	TR: 'İlkiyle aynı boy'	@fotograf_liste
+594	'{0} from the first'	[boyMiktar(u, fark, isaretli: true)]	TR: 'İlkinden ${boyMiktar(u, fark, isaretli: true)}'	@fotograf_liste
+595	'This photo is not on the phone'	TR: 'Bu fotoğraf telefonda yok'	@fotograf_parca
+596	'No camera access'	TR: 'Kameraya izin yok'	@fotograf_parca
+597	'No photo access'	TR: 'Fotoğraflara izin yok'	@fotograf_parca
+598	'Open your phone settings, find BeTaller and turn on the camera. You can also choose from your gallery.'	TR: "Telefonun ayarlarında BeTaller'ı bul, kamera iznini aç. İstersen galeriden de seçebilirsin."	@fotograf_parca
+599	'Open your phone settings, find BeTaller and turn on photos.'	TR: "Telefonun ayarlarında BeTaller'ı bul, fotoğraf iznini aç."	@fotograf_parca
+600	'Open settings'	TR: 'Ayarları aç'	@fotograf_parca
+601	'Set the phone in place'	TR: 'Telefonu yerine koy'	@fotograf_parca
+602	'Slide between the two photos'	TR: 'İki fotoğraf arasında kaydır'	@fotograf_ustuste
+603	'Your next one'	TR: 'İkincisinin yeri'	@fotograf_ustuste
+604	'Delete {0}?'	[ad]	TR: '${ad} silinsin mi?' / '${_cm(k.cm)} silinsin mi?'	@hareket,olcumler,plan_bugun_alt
+605	'It leaves your plan for good.'	TR: "Plan'dan kalkar, geri gelmez."	@hareket
+606	'{0} deleted'	[ad]	TR: '${ad} silindi' / '${_cm(k.cm)} silindi'	@hareket,olcumler,plan_bugun_alt
+607	'What it works'	TR: 'Çalışan yerler'	@hareket
+608	'Why it works'	TR: 'Neden işe yarar'	@hareket
+609	'Delete this move'	TR: 'Hareketi sil'	@hareket
+610	'Done, undo'	TR: 'Bitti, geri al'	@hareket
+611	'I did it'	TR: 'Tamamladım'	@hareket
+612	'Back to the timer'	TR: 'Sayaca dön'	@hareket
+613	'set done'	TR: 'set bitti'	@hareket_alet
+614	'sets done'	TR: 'set bitti'	@hareket_alet
+615	'Every set is done'	TR: 'Setlerin hepsi bitti'	@hareket_alet
+616	'Rest, then set {0}'	[s.set + 1]	TR: 'Dinlen, sonra ${s.set + 1}. set'	@hareket_alet
+617	'One side first'	TR: 'Önce bir taraf'	@hareket_alet
+618	'Now the other side'	TR: 'Şimdi öteki taraf'	@hareket_alet
+619	'One set'	TR: 'Tek set'	@hareket_alet
+620	'Set {0}'	[s.set + 1]	TR: '${s.set + 1}. set'	@hareket_alet
+621	'Start over'	TR: 'Baştan' / 'Baştan başla'	@hareket_alet,tarif_ayrinti
+622	'Skip'	TR: 'Geç'	@hareket_alet,tur
+623	'Side done'	TR: 'Tarafı bitirdim'	@hareket_alet
+624	'Set done'	TR: 'Seti bitirdim'	@hareket_alet
+625	'Next§coming up'	TR: 'Sıradaki'	@hareket_alet
+626	'+1 set'	TR: '+1 set'	@hareket_alet
+627	'Add a set'	TR: 'Set ekle'	@hareket_alet
+628	'Reset'	TR: 'Sıfırla'	@hareket_alet,saglik
+629	'Total'	TR: 'Toplam'	@hareket_bolum
+630	'Between sets'	TR: 'Set arası'	@hareket_bolum
+631	'Time'	TR: 'Süre'	@hareket_bolum,rutin_kur,rutin_kur_cetvel
+632	'Difficulty'	TR: 'Zorluk' / 'Zorluğu'	@hareket_bolum,rutin_kur
+633	'As you level up'	TR: 'Seviyen arttıkça'	@hareket_bolum
+634	'You are on level {0}: {1}'	[simdi + 1, dozKisa(context, l[simdi])]	TR: '${simdi + 1}. seviyedesin: ${dozKisa(context, l[simdi])}'	@hareket_bolum
+635	'Level 1 {0}'	[dozKisa(context, l.first)]	TR: '1. seviye ${dozKisa(context, l.first)}'	@hareket_bolum
+636	'Level 10 {0}'	[dozKisa(context, l.last)]	TR: '10. seviye ${dozKisa(context, l.last)}'	@hareket_bolum
+637	'Show the other frame'	TR: 'Öteki kareyi göster'	@hareket_medya
+638	'Pause or play the video'	TR: 'Videoyu durdur ya da oynat'	@hareket_medya
+639	'Start§starting point'	TR: 'Başlangıç'	@hareket_medya
+640	'End'	TR: 'Bitiş'	@hareket_medya
+641	'Measure yourself before bed'	TR: 'Yatmadan boyunu ölç'	@ilk_gun
+642	'Measure again in the morning and see how much you grew in your sleep.'	TR: 'Sabah yeniden ölçünce uykunda ne kadar uzadığını göreceksin.'	@ilk_gun
+643	'Measure as soon as you get up'	TR: 'Kalkar kalkmaz ölç'	@ilk_gun
+644	"You were {0} last night. Let's see how much came back."	[boyInceBirim(u, d.aksam!)]	TR: 'Dün gece ${boyInceBirim(u, d!.aksam!)} ölçmüştün. Bakalım gece ne kadar geldi.'	@ilk_gun
+645	'Allow notifications in your phone settings'	TR: 'Telefon ayarlarından bildirim izni ver'	@ilk_gun,eylem
+646	"We'll let you know {0}"	[saatteYaz(c, _dk(t))]	TR: '${saatteYaz(c, _dk(t))} haber veririz'	@ilk_gun
+647	'Tonight {0}'	[s]	TR: 'Bu gece ${s}'	@ilk_gun
+648	'This evening {0}'	[s]	TR: 'Bu akşam ${s}'	@ilk_gun
+649	'Before bed {0}'	[s]	TR: 'Yatmadan ${s}'	@ilk_gun
+650	'On waking {0}'	[s]	TR: 'Kalkınca ${s}'	@ilk_gun
+651	'This morning {0}'	[s]	TR: 'Bu sabah ${s}'	@ilk_gun
+652	'Tomorrow {0}'	[s]	TR: 'Yarın sabah ${s}'	@ilk_gun
+653	'Do your first move'	TR: 'İlk hareketini yap'	@ilk_gun
+654	'{0} min'	[m.minutes]	TR: '${m.minutes} dk'	@ilk_gun
+655	"{0}. One move from today's workout."	[_hareketAdi(context, m.routineId)]	TR: '${_hareketAdi(context, m.routineId)}. Bugünün antrenmanından bir hareket.'	@ilk_gun
+656	'Do it now'	TR: 'Şimdi yap'	@ilk_gun
+657	'Remind me'	TR: 'Bana hatırlat' / 'Sabah hatırlat' / 'Hatırlat'	@ilk_gun,olc_sonuc,yapraklar_yatis
+658	'Measure yourself'	TR: 'Boyunu ölç'	@ilk_gun
+659	"Your spine has been squeezed all day. You're at your shortest now."	TR: 'Omurgan gün boyu sıkıştı, şu an en kısa hâlindesin.'	@ilk_gun
+660	"Your spine gets squeezed all day. You're shortest at bedtime."	TR: 'Omurgan gün boyu sıkışır, yatmadan önce en kısa hâlindesin.'	@ilk_gun
+661	'Measure again'	TR: 'Yeniden ölç'	@ilk_gun
+662	'Your spine opened up in your sleep. Measure within 10 minutes of getting up.'	TR: 'Omurgan uykunda açıldı. Ayağa kalkınca ilk 10 dakika içinde ölç.'	@ilk_gun
+663	'Your spine opens up in your sleep. Measure as soon as you get up.'	TR: 'Omurgan uykunda açılır. Kalkar kalkmaz ölç.'	@ilk_gun
+664	'It will shrink again today and come back again tonight.'	TR: 'Gün içinde yine sıkışacak, bu gece yine geri gelecek.'	@ilk_gun
+665	"Height drops fast once you're up. Measure within 10 minutes of getting up to catch what the night gave you."	TR: 'Boy kalkınca hızla iner. Ayağa kalkınca ilk 10 dakika içinde ölçersen gece gelen boyu yakalarsın.'	@ilk_gun
+666	'Both readings came out the same'	TR: 'Akşam ve sabah boyun aynı çıktı'	@ilk_gun
+667	'You read {0} shorter this morning'	[f]	TR: 'Bu sabah ${f} kısa çıktı'	@ilk_gun
+668	'came back in your sleep'	TR: 'dün gece uykunda geri geldi'	@ilk_gun,olc_sonuc
+669	'You missed last night. Tonight works just as well.'	TR: 'Dün gece ölçmedin, bu gece yine deneyebilirsin.'	@ilk_gun
+670	'You missed this morning. Measure again tonight and see it tomorrow.'	TR: 'Bu sabahı kaçırdın. Bu gece yeniden ölç, yarın görürsün.'	@ilk_gun
+671	'Measure at bedtime and when you wake up to see how much you grow overnight.'	TR: 'Yatmadan ve kalkınca ölç, uykunda ne kadar uzadığını gör.'	@ilk_gun
+672	'Your first 24 hours'	TR: 'İlk 24 saatin'	@ilk_gun
+673	'Evening {0}, morning {1}'	[ boyInceBirim(u, d.aksam!), boyInceBirim(u, d.sabah!), ]	TR: 'Akşam ${boyInceBirim(u, d.aksam!)}, sabah ${boyInceBirim(u, d.sabah!)}'	@ilk_gun
+674	'1 move found'	[bulunan.length]	TR: '${bulunan.length} hareket bulundu'	@kitaplik
+675	'{0} moves found'	[bulunan.length]	TR: '${bulunan.length} hareket bulundu'	@kitaplik
+676	'In your plan today'	TR: 'Bugün planında'	@kitaplik
+677	'{0} moves'	[ ids.length, ]	TR: '${ids.length} hareket'	@kitaplik
+678	'Moves'	TR: 'Hareketler'	@kitaplik
+679	'{0} moves, each with its how-to'	[toplam]	TR: '${toplam} hareket, hepsinin yapılışı içinde'	@kitaplik
+680	'Search moves'	TR: 'Hareket ara'	@kitaplik
+681	'Clear search'	TR: 'Aramayı temizle'	@kitaplik
+682	'No move called "{0}"'	[ sorgu, ]	TR: '"${sorgu}" diye bir hareket yok'	@kitaplik
+683	'Try a shorter word or pick a group.'	TR: 'Daha kısa yaz ya da gruplardan seç.'	@kitaplik
+684	', done'	TR: ', bitti'	@kitaplik_karo
+685	'reading'	TR: 'ölçüm'	@kutlama
+686	'readings'	TR: 'ölçüm'	@kutlama
+687	'cm taller'	TR: 'cm uzadın'	@kutlama
+688	'You finished everything on your list for a day.'	TR: 'Bir günün bütün işlerini bitirdin.'	@kutlama
+689	'You finished everything on your list {0} days in a row.'	[n]	TR: '${n} gün üst üste bütün işlerini bitirdin.'	@kutlama
+690	'You logged your height.'	TR: 'Boyunu ölçüp yazdın.'	@kutlama
+691	'You logged your height {0} times.'	[n]	TR: 'Boyunu ${n} kez ölçüp yazdın.'	@kutlama
+692	'You grew {0} cm since your first reading.'	[n]	TR: 'İlk ölçümünden beri ${n} cm uzadın.'	@kutlama
+693	'You filled in your details and took the tour.'	TR: 'Bilgilerini girdin ve uygulamayı gezdin.'	@kutlama
+694	'Pick it back up'	TR: 'Yarım kaldı'	@okuma
+695	'You have read them all'	TR: 'Hepsini okudun'	@okuma
+696	'Keep reading'	TR: 'Kaldığın yerden oku'	@okuma
+697	'Read, {0}\xa0min'	[sirada.dakika]	TR: 'Oku, ${sirada.dakika}\xa0dk'	@okuma
+698	'You have read {0} of {1}.'	[okunan, hepsi.length]	TR: '${hepsi.length} yazıdan ${okunan} tanesini okudun.'	@okuma
+699	'Read'	TR: 'Okudun'	@okuma
+700	'{0}% read'	[(o * 100).round()]	TR: 'Yüzde ${(o * 100).round()} okudun'	@okuma
+701	'{0}\xa0min read, {1} parts'	[yazi_.dakika, yazi_.bolumler.length]	TR: '${yazi_.dakika}\xa0dk okuma, ${yazi_.bolumler.length} bölüm'	@okuma_yazi
+702	'Sources'	TR: 'Kaynaklar'	@okuma_yazi
+703	'The browser did not open'	TR: 'Tarayıcı açılmadı'	@okuma_yazi
+704	'Try it today'	TR: 'Bugün dene'	@okuma_yazi
+705	'See how it is done'	TR: 'Nasıl yapıldığını gör'	@okuma_yazi
+706	'Set your bedtime'	TR: 'Yatış saatini kur'	@okuma_yazi
+707	'Which foods have the most'	TR: 'En çok protein hangi yemekte'	@okuma_yazi
+708	'Next: {0}'	[y.baslik]	TR: 'Sonraki yazı: ${y.baslik}'	@okuma_yazi
+709	'Next, {0}\xa0min'	[y.dakika]	TR: 'Sonraki yazı, ${y.dakika}\xa0dk'	@okuma_yazi
+710	'Is {0} right?'	[u.formatHeight(_boy)]	TR: '${u.formatHeight(cm)} doğru mu?' / 'Boyun ${u.formatHeight(_boy)}, doğru mu?'	@olc,profil_duzenle
+711	'You measured {0} last night. That is {1} apart.'	[eski, fark]	TR: 'Dün gece ${eski} ölçmüştün. Arada ${fark} var.'	@olc
+712	'You measured {0} on {1}. That is {2} apart.'	[eski, gun, fark]	TR: '${gun} günü ${eski} ölçmüştün. Arada ${fark} var.'	@olc
+713	'Yes, save it'	TR: 'Evet, kaydet'	@olc
+714	'Let me check'	TR: 'Tekrar bakayım'	@olc
+715	'last night'	TR: 'dün gece'	@olc
+716	'Bedtime height'	TR: 'Akşam boyun'	@olc
+717	'On the post'	TR: 'Direğe yazıldı'	@olc
+718	'Morning height'	TR: 'Sabah boyun'	@olc
+719	'Past reading'	TR: 'Eski ölçüm'	@olc
+720	'{0} days since the last one'	[ gec, ]	TR: '${gec} gündür ölçmedin'	@olc
+721	'Morning reading'	TR: 'Sabah ölçümü'	@olc
+722	'Daytime reading'	TR: 'Gündüz ölçümü'	@olc
+723	'Evening reading'	TR: 'Akşam ölçümü'	@olc
+724	'Today, {0}'	[ gunAy(context, _gun), ]	TR: 'Bugün, ${gunAy(context, _gun)}'	@olc
+725	'0.1 less'	TR: '0,1 azalt'	@olc
+726	'Type it'	TR: 'Elle yaz'	@olc
+727	'0.1 more'	TR: '0,1 artır'	@olc
+728	'Bare feet'	TR: 'Ayakların çıplak'	@olc
+729	'Heels, hips, back on the wall'	TR: 'Topuk, kalça, sırt duvarda'	@olc
+730	'Chin level'	TR: 'Çenen yere paralel'	@olc
+731	'Flat book on your head'	TR: 'Başında düz bir kitap'	@olc
+732	'Save my bedtime height'	TR: 'Akşam boyumu kaydet'	@olc
+733	'Save my morning height'	TR: 'Sabah boyumu kaydet'	@olc
+734	'Save instead of {0}'	[p.units.formatHeight(var_)]	TR: '${p.units.formatHeight(var_)} yerine kaydet'	@olc
+735	"I can't measure today"	TR: 'Bugün ölçemiyorum'	@olc
+736	'vs yesterday'	TR: 'düne göre'	@olc_sonuc
+737	'vs {0} days ago'	[n]	TR: '${n} gün öncesine göre'	@olc_sonuc
+738	'vs {0} weeks ago'	[h]	TR: '${h} hafta öncesine göre'	@olc_sonuc
+739	'vs last month'	TR: 'geçen aya göre'	@olc_sonuc
+740	'vs {0} months ago'	[a]	TR: '${a} ay öncesine göre'	@olc_sonuc
+741	'out of 100 people your age, shortest to tallest'	TR: 'sıradasın, 100 yaşıtının arasında'	@olc_sonuc
+742	'the height you can reach'	TR: 'cm, ulaşabileceğin boy'	@olc_sonuc
+743	'cm, the height you can reach'	TR: 'cm, ulaşabileceğin boy'	@olc_sonuc
+744	'your estimate at 21'	TR: '21 yaşındaki tahminin'	@olc_sonuc
+745	'cm, your estimate at 21'	TR: 'cm, 21 yaşındaki tahminin'	@olc_sonuc
+746	'{0} saved for {1}.'	[u.formatHeight(s.cm), gunAy(context, s.gun)]	TR: '${gunAy(context, s.gun)} gününe ${u.formatHeight(s.cm)} yazıldı.'	@olc_sonuc
+747	'The height you can reach went up {0} to {1}.'	[f, t]	TR: 'Ulaşabileceğin boy ${f} arttı, şimdi ${t}.'	@olc_sonuc
+748	'Your estimate at 21 went up {0} to {1}.'	[f, t]	TR: '21 yaş tahminin ${f} arttı, şimdi ${t}.'	@olc_sonuc
+749	'Height drops a little by evening. Measure in the morning to compare.'	TR: 'Boy akşama doğru biraz kısalır. Sabah ölçersen farkı görürsün.'	@olc_sonuc
+750	'See my height'	TR: 'Boyuma bak'	@olc_sonuc
+751	'Your next reading is on the morning of {0}.'	[gunAyHafta(context, n)]	TR: 'Sıradaki ölçümün ${gunAyHafta(context, n)} sabahı.'	@olc_sonuc
+752	"You're {0} at bedtime"	[boyInceBirim(u, s.aksam)]	TR: 'Akşam boyun ${boyInceBirim(u, s.aksam)}'	@olc_sonuc
+753	'Measure again as soon as you get up and see how much you grew in your sleep.'	TR: 'Sabah kalkar kalkmaz yeniden ölç, uykunda ne kadar uzadığını göreceksin.'	@olc_sonuc
+754	'Evening'	TR: 'Akşam'	@olc_sonuc
+755	'Morning'	TR: 'Sabah'	@olc_sonuc
+756	'Enter a height between {0} and {1}'	[u.formatHeight(50), u.formatHeight(250)]	TR: '${u.formatHeight(50)} ile ${u.formatHeight(250)} arasında bir boy yaz'	@olc_yaz
+757	'OK'	TR: 'Tamam'	@olc_yaz,saglik
+758	'Previous month'	TR: 'Önceki ay'	@olc_yaz
+759	'Next month'	TR: 'Sonraki ay'	@olc_yaz
+760	'Mo Tu We Th Fr Sa Su'	TR: 'Pt Sa Ça Pe Cu Ct Pz'	@olc_yaz
+761	'This is your only reading, from {0}. Your height stays {1}, the line goes.'	[_ad(k), _cm(k.cm)]	TR: '${_ad(k)} yazdığın tek ölçüm bu. Boyun ${_cm(k.cm)} olarak kalır, çizgisi silinir.'	@olcumler
+762	'The line from {0} leaves the post. Your changes and estimate are worked out again.'	[_ad(k)]	TR: '${_ad(k)} çizgisi direkten silinir, farkların ve tahminin yeniden hesaplanır.'	@olcumler
+763	'Type the right height'	TR: 'Doğrusunu yaz'	@olcumler
+764	'{0} is now {1}'	[ _ad(k), _cm(cm), ]	TR: '${_ad(k)} artık ${_cm(cm)}'	@olcumler
+765	'Correct the height'	TR: 'Boyu düzelt'	@olcumler
+766	'Delete the reading'	TR: 'Ölçümü sil'	@olcumler
+767	'One line on the post'	TR: 'Direkte bir çizgin var'	@olcumler
+768	'{0} lines, {1} since the first'	[n, bosluksuz(u.formatHeightAmount(f))]	TR: '${n} çizgi, ${aydanBeri(context, l.last.t)} ${bosluksuz(u.formatHeightAmount(f))}'	@olcumler
+769	'{0} lines on the post'	[n]	TR: 'Direkte ${n} çizgin var'	@olcumler
+770	'Draw your first line'	TR: 'İlk çizgini çek'	@olcumler
+771	'New reading'	TR: 'Yeni ölçüm'	@olcumler
+772	'The post is bare'	TR: 'Direk bomboş'	@olcumler
+773	'Every height you measure becomes a dated line here. Measure in the morning, you shrink about 1 cm through the day.'	TR: 'Ölçtüğün her boy buraya tarihiyle bir çizgi olur. Sabah ölç, gün içinde boy 1 cm kadar kısalır.'	@olcumler
+774	'first line'	TR: 'ilk çizgi'	@olcumler
+775	'same'	TR: 'aynı'	@olcumler
+776	'Your height at {0}'	[yas]	TR: '${yas} yaşındaki boyun'	@olcumler_gecmis
+777	'Past heights saved'	TR: 'Eski boyların kaydedildi'	@olcumler_gecmis
+778	'Taller than today'	TR: 'Bugünkünden uzun'	@olcumler_gecmis
+779	'Shorter than at {0}'	[once]	TR: '${once} yaştakinden kısa'	@olcumler_gecmis
+780	'{0}\xa0{1}\nsince {2}'	[isaretli(u.heightNumber(f)), u.heightLabel, once]	TR: '${isaretli(u.heightNumber(f))}\xa0${u.heightLabel}\n${once} yaştan beri'	@olcumler_gecmis
+781	'Age {0}'	[a]	TR: '${a} yaş'	@olcumler_gecmis
+782	'Add'	TR: 'Ekle'	@olcumler_gecmis,plan_bugun_alt,saglik
+783	'Add your height at {0}'	[a]	TR: '${a} yaşındaki boyunu ekle'	@olcumler_gecmis
+784	'Remove the height at {0}'	[a]	TR: '${a} yaşındaki boyu kaldır'	@olcumler_gecmis
+785	'Leave without saving?'	TR: 'Kaydetmeden çıkılsın mı?'	@olcumler_gecmis,rutin_kur
+786	'The heights you just typed will be lost.'	TR: 'Az önce yazdığın boylar gider.'	@olcumler_gecmis
+787	'Stay here'	TR: 'Burada kal'	@olcumler_gecmis
+788	'Fill in what you know, leave the rest'	TR: 'Bildiklerini yaz, bilmediğin yaşı boş bırak'	@olcumler_gecmis
+789	'Middle of your age'	TR: 'Yaşıtlarının ortası'	@olcumler_gecmis
+790	'Check school cards, doctor records or the marks on a door frame. You are {0} today.'	[bosluksuz(u.formatHeight(_bugun))]	TR: 'Karnende, sağlık ocağı kaydında ya da kapı pervazındaki çizgilerde yazar. Bugünkü boyun ${bosluksuz(u.formatHeight(_bugun))}.'	@olcumler_gecmis
+791	'Show your mom or dad'	TR: 'Annene ya da babana göster'	@paywall,paywall_sahne
+792	'Pro tells you what to do each day and narrows your prediction with every reading.'	TR: 'Pro sana her gün ne yapacağını söyler, her ölçümde tahminini daraltır.'	@paywall
+793	'This result is yours and stays open. Pro tells you what to do each day and narrows the range with every reading.'	TR: 'Bu sonuç senin ve hep açık. Pro sana her gün ne yapacağını söyler, her ölçümde aralığı daraltır.'	@paywall
+794	'Pick your plan'	TR: 'Paketini seç'	@paywall
+795	'Weekly and monthly plans renew on their own until you cancel. You can cancel any day from your {0} account.'	[magazaAdi]	TR: 'Haftalık ve aylık paket, sen iptal edene kadar kendiliğinden yenilenir. ${magazaAdi} hesabından istediğin gün iptal edersin.'	@paywall
+796	'Could not open the page'	TR: 'Sayfa açılmadı'	@paywall
+797	'The store did not answer'	TR: 'Mağazaya ulaşılamadı'	@paywall
+798	'Getting prices'	TR: 'Fiyatlar geliyor'	@paywall
+799	'{0} days free, then {1} a week'	[t.deneme, f]	TR: '${t.deneme} gün ücretsiz, sonra haftada ${f}'	@paywall
+800	'{0} a week, cancel any day'	[f]	TR: 'Haftada ${f}, istediğin gün iptal edersin'	@paywall
+801	'{0} days free, then {1} a month'	[t.deneme, f]	TR: '${t.deneme} gün ücretsiz, sonra ayda ${f}'	@paywall
+802	'{0} a month, cancel any day'	[f]	TR: 'Ayda ${f}, istediğin gün iptal edersin'	@paywall
+803	'Pay {0} once, no subscription'	[f]	TR: 'Bir kez ${f} ödersin, abonelik yok'	@paywall
+804	'Try again'	TR: 'Yeniden dene'	@paywall
+805	'  Plans'	TR: '  Paketler'	@paywall
+806	'Today is {0}: {1} moves, {2}\xa0min.'	[planKindLabel(l, a.gun.kind), a.kac, a.dakika]	TR: 'Bugün ${planKindLabel(l, a.gun.kind)}: ${a.kac} hareket, ${a.dakika}\xa0dk.'	@paywall
+807	'Pro is on'	TR: 'Pro açıldı'	@paywall_acik
+808	'It is all yours from today.'	TR: 'Bugünden itibaren hepsi senin.'	@paywall_acik
+809	"Today's workout is ready: {0}, {1}\xa0min."	[planKindLabel(l, a.gun.kind), a.dakika]	TR: 'Bugünün antrenmanı hazır: ${planKindLabel(l, a.gun.kind)}, ${a.dakika}\xa0dk.'	@paywall_acik
+810	'First payment {0}, {1}'	[gunAy(context, son), widget.fiyat]	TR: 'İlk ödeme ${gunAy(context, son)}, ${widget.fiyat}'	@paywall_acik
+811	"We'll let you know on {0}"	[gundeYaz(l, h)]	TR: '${gundeYaz(l, h)} haber veririz'	@paywall_acik
+812	'Notifications are off. Turn them on in the Me tab to hear from us before the trial ends.'	TR: 'Bildirimlerin kapalı. Ben sekmesinden açarsan deneme bitmeden haber gelir.'	@paywall_acik
+813	'Yearly'	TR: 'Yıllık'	@paywall_acik
+814	'Ends {0}'	[g]	TR: 'Bitiş: ${g}'	@paywall_acik
+815	'Renews {0}'	[g]	TR: 'Yenilenme: ${g}'	@paywall_acik
+816	'Program'	TR: 'Program'	@paywall_acik,plan
+817	'Day {0}'	[g.index + 1]	TR: '${p.currentProgramDay + 1}. gün' / '${d.index + 1}. gün' / '${g.index + 1}. gün'	@paywall_acik,plan_program
+818	'Meal plan'	TR: 'Yemek planı'	@paywall_acik
+819	'{0} recipes'	[kRecipes.length]	TR: '${kRecipes.length} tarif'	@paywall_acik
+820	'Growth speed'	TR: 'Büyüme hızın'	@paywall_acik
+821	'{0} a year'	[birim]	TR: 'yılda ${p.units.formatHeightAmount(hiz)}' / '${birim} yılda'	@paywall_acik,paywall_parca
+822	'Posture check'	TR: 'Duruş kontrolü'	@paywall_acik,paywall_parca
+823	'Do your first'	TR: 'İlkini yap'	@paywall_acik
+824	'Your score'	TR: 'Puanın'	@paywall_acik,skor
+825	'Weekly report'	TR: 'Haftalık rapor'	@paywall_acik
+826	'{0} of {1} read'	[okunan, yazilar.length]	TR: '${yazilar.length} yazıdan ${okunan} okundu'	@paywall_acik
+827	'Your own moves'	TR: 'Kendi hareketlerin'	@paywall_acik
+828	'Caffeine, stress and journal'	TR: 'Kafein, stres ve günlük'	@paywall_acik
+829	'Your Pro is on'	TR: "Pro'n açık"	@paywall_acik
+830	'Every part is yours.'	TR: 'Bütün bölümler senin.'	@paywall_acik
+831	'Manage subscription'	TR: 'Aboneliği yönet'	@paywall_acik
+832	'Turn Pro off, show the sales page'	TR: "Pro'yu kapat, satış sayfasını göster"	@paywall_acik
+833	"Notifications are off, so we can't remind you. You can allow them in your phone settings."	TR: 'Bildirim izni kapalı, haber gönderemeyiz. Telefon ayarlarından açabilirsin.'	@paywall_guven
+834	'Remind me before the trial ends'	TR: 'Deneme bitmeden bana haber ver'	@paywall_guven
+835	"{0}, we'll let you know"	[g]	TR: '${g}, haber veririz'	@paywall_guven
+836	'Translated from Turkish'	TR: 'Türkçeden çevrildi'	@paywall_guven
+837	'For your parents'	TR: 'Annen ve baban için'	@paywall_guven
+838	"There are no ads, no chat and no account to sign up for, and your child's height and birth date never leave this phone. You pay through your {0} account and can cancel the subscription any day."	[magazaAdi]	TR: 'Çocuğunuz burada hesap açmadan, reklam görmeden ve kimseyle yazışmadan ilerler, boyu ve doğum tarihi bu telefondan çıkmaz. Ödeme ${magazaAdi} hesabınızdan yapılır, aboneliği istediğiniz gün iptal edersiniz.'	@paywall_guven
+839	'Show them my result'	TR: 'Sonucumu onlara göster'	@paywall_guven
+840	'A new workout every day'	TR: 'Her gün değişen antrenman'	@paywall_parca
+841	'A range that narrows with each reading'	TR: 'Her ölçümde daralan aralık'	@paywall_parca
+842	'A meal plan for your age'	TR: 'Yaşına göre yemek planı'	@paywall_parca
+843	'Weekly and family reports'	TR: 'Haftalık rapor, aile raporu'	@paywall_parca
+844	'All articles and recipes'	TR: 'Bütün yazılar ve tarifler'	@paywall_parca
+845	'Today: {0}'	[ad]	TR: 'Bugün: ${ad}'	@paywall_parca
+846	'Today in Pro: {0}'	[ad]	TR: "Pro'da bugün: ${ad}"	@paywall_parca
+847	'{0} moves, {1}\xa0min'	[a.kac, a.dakika]	TR: '${a.kac} hareket, ${a.dakika}\xa0dk'	@paywall_parca
+848	'{0} moves, {1}\xa0min. Tomorrow: {2}'	[a.kac, a.dakika, yAd]	TR: '${a.kac} hareket, ${a.dakika}\xa0dk. Yarın: ${yAd}'	@paywall_parca
+849	'g protein'	TR: 'g protein'	@paywall_parca
+850	'What your weight and training need each day. Pro splits it into {0} meals.'	[menu.meals.length]	TR: 'Kilona ve antrenmanına göre günlük ihtiyacın. Pro bunu ${menu.meals.length} öğüne böler.'	@paywall_parca
+851	'Your first reading is {0}. Measure again in a month and Pro works out how fast you grow in a year.'	[u.formatHeight(p.latestHeight)]	TR: 'İlk ölçümün ${u.formatHeight(p.latestHeight)}. Bir ay sonra yeniden ölç, Pro yılda kaç santim uzadığını hesaplar.'	@paywall_parca
+852	'a year'	TR: 'yılda'	@paywall_parca
+853	'inches a year'	TR: 'in yılda'	@paywall_parca
+854	'Your growth speed from {0} readings {1}.'	[p.heightRecords.length, kucukBas(aydanBeri(context, ilk))]	TR: '${aydanBeri(context, ilk)} ${p.heightRecords.length} ölçümünden çıkan büyüme hızın.'	@paywall_parca
+855	'Your readings and chart'	TR: 'Ölçüm ve çizgilerin'	@paywall_parca
+856	'Your place among your age'	TR: 'Yaşıtların arasındaki yerin'	@paywall_parca
+857	'Your prediction'	TR: 'Tahminin'	@paywall_parca
+858	'Water and sleep log'	TR: 'Su ve uyku kaydın'	@paywall_parca
+859	'1 workout a week'	TR: 'Haftada 1 antrenman'	@paywall_parca
+860	'Free'	TR: 'Ücretsiz'	@paywall_parca
+861	'Side by side photos, your own moves, the details of your score, and caffeine, stress and journal logs come with Pro too.'	TR: "Fotoğraflarını yan yana koymak, kendi hareketlerini eklemek, puanının ayrıntısı, kafein, stres ve günlük kaydı da Pro'da."	@paywall_parca
+862	'{0} days free'	[t.deneme]	TR: '${t.deneme} gün ücretsiz'	@paywall_parca
+863	'every week'	TR: 'haftada bir'	@paywall_parca
+864	'every month'	TR: 'ayda bir'	@paywall_parca
+865	'one payment'	TR: 'tek ödeme'	@paywall_parca
+866	'Today\n'	TR: 'Bugün\n'	@paywall_parca
+867	'Everything opens'	TR: 'Hepsi açılır'	@paywall_parca
+868	'First payment, {0}'	[ t.fiyat, ]	TR: 'İlk ödeme, ${t.fiyat}'	@paywall_parca
+869	'Every day has a plan'	TR: 'Her gün ne yapacağın belli'	@paywall_sahne
+870	'Your height standing tall'	TR: 'Dik durunca ulaşacağın boy'	@paywall_sahne
+871	'Your most likely adult height'	TR: 'En olası yetişkin boyun'	@paywall_sahne
+872	'Between {0} and {1}'	[az, cok]	TR: '${az} ile ${cok} arası'	@paywall_sahne
+873	'Between {0} and {1}\xa0cm'	[ az, cok, ]	TR: '${az} ile ${cok}\xa0cm arası'	@paywall_sahne
+874	'{0} today'	[ u.formatHeight(p.latestHeight), ]	TR: 'Bugün ${u.formatHeight(p.latestHeight)}'	@paywall_sahne
+875	'Most likely adult height'	TR: 'En olası yetişkin boyu'	@paywall_sahne
+876	'This is the card they get.'	TR: 'Bu kart gider.'	@paywall_sahne
+877	'My most likely adult height: {0}'	[widget.sonuc.sayi]	TR: 'En olası yetişkin boyum ${widget.sonuc.sayi}'	@paywall_sahne
+878	'Could not share the card, try again'	TR: 'Kart gönderilemedi, bir daha dene'	@paywall_sahne
+879	'{0} days, 10 levels. It gets harder as you go.'	[kProgramDays]	TR: '${kProgramDays} gün, 10 seviye. Gittikçe zorlaşır.'	@plan
+880	'A day built for age {0} and your weight'	[p.profile?.age ?? 16]	TR: '${p.profile?.age ?? 16} yaşına ve kilona göre bir gün'	@plan
+881	'Plan'	TR: 'Plan'	@plan,kabuk
+882	"You have all of today's protein"	TR: 'Bugünün proteini tamam'	@plan_beslenme
+883	'{0}\xa0g to go. {1} at {2} brings {3}\xa0g.'	[ kalan, mealSlotLabel(l, siradaki.slot), siradaki.time, siradaki.protein.round(), ]	TR: '${kalan}\xa0g kaldı. ${siradaki.time} ${mealSlotLabel(l, siradaki.slot).toLowerCase()} ${siradaki.protein.round()}\xa0g getiriyor.'	@plan_beslenme
+884	'{0}\xa0g to go. Tick the meals you ate below.'	[kalan]	TR: '${kalan}\xa0g kaldı. Yediğin öğünleri aşağıda işaretle.'	@plan_beslenme
+885	'Protein you ate today'	TR: 'Bugün yediğin protein'	@plan_beslenme
+886	"Today's meals"	TR: 'Bugünün öğünleri'	@plan_beslenme
+887	'Times'	TR: 'Saatler'	@plan_beslenme
+888	'Ticking off your meals is part of Pro'	TR: "Yediklerini işaretlemek Pro'da"	@plan_beslenme
+889	'Now {0}'	[saat]	TR: 'Şimdi ${saat}'	@plan_beslenme
+890	'{0}, untick'	[ad]	TR: '${ad}, işareti kaldır'	@plan_beslenme,plan_bugun,plan_gun
+891	'{0}, eaten'	[ad]	TR: '${ad}, yedim'	@plan_beslenme
+892	'Before the day ends'	TR: 'Gün bitmeden'	@plan_beslenme_alt
+893	'All four done'	TR: 'Dördü de tamam'	@plan_beslenme_alt
+894	'Nothing ticked yet'	TR: 'Henüz işaret koymadın'	@plan_beslenme_alt
+895	'{0} of 4 done'	[ biten, ]	TR: '4 maddeden ${biten} tanesi tamam'	@plan_beslenme_alt
+896	'Targets for the day'	TR: 'Günün hedefi'	@plan_beslenme_alt
+897	'Based on your age, weight and training'	TR: 'Yaşın, kilon ve antrenmanın hesaba katıldı'	@plan_beslenme_alt
+898	'Target'	TR: 'Hedefin'	@plan_beslenme_alt
+899	'On menu'	TR: 'Menüde'	@plan_beslenme_alt
+900	"The totals of today's menu are part of Pro"	TR: "Bugünkü menünün toplamı Pro'da"	@plan_beslenme_alt
+901	"The week's menu"	TR: 'Haftanın menüsü'	@plan_beslenme_alt,plan_hafta_menu
+902	'Tomorrow, {0}'	[haftaGunu(context, yarin.weekday)]	TR: 'Yarın, ${haftaGunu(context, yarin.weekday)}'	@plan_beslenme_alt
+903	'{0}, {1}\xa0g protein'	[recipeCopy(dil, r.id).name, r.protein]	TR: '${recipeCopy(dil, r.id).name}, ${r.protein}\xa0g protein'	@plan_beslenme_alt
+904	'Guide'	TR: 'Rehber'	@plan_beslenme_alt
+905	'What is in your food, and do you need supplements'	TR: 'Hangi besinde ne var, takviye gerekir mi'	@plan_beslenme_alt
+906	'You finished all {0} days'	[kProgramDays]	TR: '${kProgramDays} günün hepsini bitirdin'	@plan_bugun
+907	'Day {0} is closed. Day {1} opens tomorrow.'	[p.todayProgramDay + 1, p.todayProgramDay + 2]	TR: '${p.todayProgramDay + 1}. gün kapandı. ${p.todayProgramDay + 2}. gün yarın açılıyor.'	@plan_bugun
+908	'Do it again'	TR: 'Tekrar yap'	@plan_bugun
+909	'Rest day. Two light stretches are enough while your muscles recover.'	TR: 'Bugün dinlenme günü. İki hafif esneme yeter, kasların bu arada toparlanıyor.'	@plan_bugun
+910	"One workout a week is free. This week's is still yours."	TR: 'Haftada bir antrenman ücretsiz. Bu haftanınki duruyor.'	@plan_bugun
+911	"This week's free workout is done"	TR: 'Bu haftanın ücretsiz antrenmanı bitti'	@plan_bugun
+912	'{0}, done'	[ad]	TR: '${ad}, yaptım' / '${ad}, tamam'	@plan_bugun,plan_gun
+913	'Tomorrow '	TR: 'Yarın '	@plan_bugun
+914	'. Reminder at {0}.'	[saat]	TR: '. Saat ${saat} haber vereceğim.'	@plan_bugun
+915	'Drink {0} {1}'	[u.waterTargetValue(p.waterGoal), u.waterUnit]	TR: '${u.waterTargetValue(p.waterGoal)} ${u.waterUnit} iç'	@plan_bugun
+916	'Eat {0}\xa0g of protein'	[t.proteinG]	TR: '${t.proteinG}\xa0g protein ye'	@plan_bugun
+917	'{0}\xa0g from your meals'	[yenenProtein(p, menu).round()]	TR: 'Öğünlerinden ${yenenProtein(p, menu).round()}\xa0g geldi'	@plan_bugun
+918	'Sleep {0}'	[ sureYaz(context, t.sleepH), ]	TR: '${sureYaz(context, t.sleepH)} uyu'	@plan_bugun
+919	'You slept {0} last night'	[sureYaz(context, p.todaySleep)]	TR: 'Dün gece ${sureYaz(context, p.todaySleep)} uyudun'	@plan_bugun
+920	'Habits'	TR: 'Alışkanlıklar'	@plan_bugun,plan_gun
+921	'All done for today'	TR: 'Bugünkülerin hepsi tamam'	@plan_bugun
+922	'Your discipline tier: {0}'	[ ad, ]	TR: 'Disiplin kademen ${ad}'	@plan_bugun_alt
+923	'Your discipline tier'	TR: 'Disiplin kademen'	@plan_bugun_alt
+924	'1 more day to {0}'	[sonraki, kalan]	TR: '${sonraki} için ${kalan} gün daha'	@plan_bugun_alt
+925	'{1} more days to {0}'	[sonraki, kalan]	TR: '${sonraki} için ${kalan} gün daha'	@plan_bugun_alt
+926	'Goals'	TR: 'Hedefler'	@plan_bugun_alt
+927	'This month'	TR: 'Bu ay'	@plan_bugun_alt
+928	'Open its page'	TR: 'Sayfasını aç'	@plan_bugun_alt
+929	'Ticks on past days stay.'	TR: 'Geçmiş günlerdeki işaretleri kalır.'	@plan_bugun_alt
+930	'Your own routines'	TR: 'Kendi rutinlerin'	@plan_bugun_alt
+931	'School team, swimming, a morning run. Add what you already do and tick it here.'	TR: 'Okul takımı, yüzme, sabah koşusu. Yaptığın ne varsa ekle, buradan işaretle.'	@plan_bugun_alt
+932	'Add a routine'	TR: 'Rutin ekle'	@plan_bugun_alt
+933	'Library'	TR: 'Kitaplık'	@plan_bugun_alt
+934	'{0} moves and how to do them'	[kLibraryMoves.length]	TR: '${kLibraryMoves.length} hareket, nasıl yapıldığıyla'	@plan_bugun_alt
+935	'You ticked nothing that day'	TR: 'O gün hiç işaret koymadın'	@plan_gun
+936	'You did {0} of {1}'	[g.yapilan.length, g.toplam]	TR: '${g.toplam} işten ${g.yapilan.length} tanesini yaptın'	@plan_gun
+937	'That day was: {0}, {1}'	[tur, hareketDakika(c, g.hareketler)]	TR: 'O günün planı: ${tur}, ${hareketDakika(c, g.hareketler)}'	@plan_gun
+938	'Today is done. 1 full day this week.'	[tam]	TR: 'Bugün tamam. Bu hafta ${tam} günü tam boyadın.'	@plan_hafta
+939	'Today is done. {0} full days this week.'	[tam]	TR: 'Bugün tamam. Bu hafta ${tam} günü tam boyadın.'	@plan_hafta
+940	'{0} of {1} done today'	[b.yapilan.length, b.toplam]	TR: 'Bugün ${b.toplam} işten ${b.yapilan.length} tanesi tamam'	@plan_hafta
+941	'Around your meal times and {0}\xa0g of protein'	[t.proteinG]	TR: 'Öğün saatlerin ve ${t.proteinG}\xa0g proteinine göre'	@plan_hafta_menu
+942	'Next week'	TR: 'Gelecek hafta' / 'Sonraki hafta'	@plan_hafta_menu,rapor
+943	'{0}\xa0g protein, {1}\xa0mg calcium, {2}\xa0kcal in total'	[ m.protein.round(), binlik(context, m.calcium), binlik(context, m.kcal), ]	TR: 'Toplam ${m.protein.round()}\xa0g protein, ${binlik(context, m.calcium)}\xa0mg kalsiyum, ${binlik(context, m.kcal)}\xa0kcal'	@plan_hafta_menu
+944	'The other days of the week are part of Pro'	TR: "Haftanın öteki günleri Pro'da"	@plan_hafta_menu
+945	' each side'	TR: ' her taraf'	@plan_parca
+946	'{0}\xa0reps'	[ d.amount, ]	TR: '${d.amount}\xa0tekrar'	@plan_parca
+947	'{0}\xa0s'	[d.amount]	TR: '${d.amount}\xa0sn'	@plan_parca
+948	'{0}\xa0min'	[dk]	TR: '${dk}\xa0dk'	@plan_parca
+949	'1 move, {0}'	[dakikaYaz(context, dk), l.length]	TR: '${l.length} hareket, ${dakikaYaz(context, dk)}'	@plan_parca
+950	'{1} moves, {0}'	[dakikaYaz(context, dk), l.length]	TR: '${l.length} hareket, ${dakikaYaz(context, dk)}'	@plan_parca
+951	'Options'	TR: 'Seçenekler'	@plan_parca
+952	'Week {0} of this level'	[hafta]	TR: 'Seviyenin ${hafta}. haftası'	@plan_program
+953	'The days of this level'	TR: 'Bu seviyenin günleri'	@plan_program
+954	'{0} over {1} days, minutes on top'	[dakikaYaz(context, toplam), gunler.length]	TR: '${gunler.length} günde ${dakikaYaz(context, toplam)}, üstte günün dakikası'	@plan_program
+955	'You finished all {0} days. The Today tab goes on at the last level.'	[kProgramDays]	TR: '${kProgramDays} günün hepsini bitirdin. Bugün sekmesi son seviyenin dozuyla sürüyor.'	@plan_program
+956	'Tomorrow, day {0}'	[ g.index + 1, ]	TR: 'Yarın ${g.index + 1}. gün'	@plan_program
+957	'Today, day {0}'	[ g.index + 1, ]	TR: 'Bugün ${g.index + 1}. gün'	@plan_program
+958	'Day {0} is closed. The next one opens tomorrow'	[g.index]	TR: '${g.index}. günü kapattın, sıradaki yarın açılıyor'	@plan_program
+959	'Complete the day'	TR: 'Günü tamamla'	@plan_program
+960	'Tick every move and you can complete the day.'	TR: 'Hareketlerin hepsi işaretlenince günü tamamlarsın.'	@plan_program
+961	'The daily program is part of Pro. Every move here was picked for your age.'	TR: "Günlük program Pro'da. Buradaki her hareket senin yaşına göre seçildi."	@plan_program
+962	'Where it goes'	TR: 'Nereden nereye'	@plan_program
+963	'Level 1, where you are, and level 10. A taller bar is more work.'	TR: 'Seviye 1, senin yerin ve seviye 10. Çubuk uzadıkça iş artar.'	@plan_program
+964	'All {0} days done'	[kProgramDays]	TR: '${kProgramDays} günün hepsi bitti'	@plan_seviye
+965	'{0} days to the finish'	[kalan]	TR: 'Programın bitmesine ${kalan} gün'	@plan_seviye
+966	'1 day to level {0}'	[simdi + 2, kalan]	TR: '${kalan} gün sonra seviye ${simdi + 2}'	@plan_seviye
+967	'{1} days to level {0}'	[simdi + 2, kalan]	TR: '${kalan} gün sonra seviye ${simdi + 2}'	@plan_seviye
+968	'You finished this level'	TR: 'Bu seviyeyi bitirdin'	@plan_seviye
+969	'You get here in {0} days'	[ilk - 1 - p.completedProgramDays.length]	TR: '${ilk - 1 - p.completedProgramDays.length} gün sonra buradasın'	@plan_seviye
+970	'Your program'	TR: 'Programın'	@plan_seviye
+971	'Level'	TR: 'Seviye'	@plan_seviye
+972	'/ {0} days'	[kProgramDays]	TR: '. gün'	@plan_seviye
+973	'Level {0}, {1}'	[seviye + 1, programLevelName(l, seviye)]	TR: 'Seviye ${simdi + 1}, ${programLevelName(l, simdi)}' / 'Seviye ${seviye + 1}, ${programLevelName(l, seviye)}'	@plan_seviye
+974	'Days {0} to {1}'	[ ilk, son, ]	TR: '${ilk}. ile ${son}. gün arası'	@plan_seviye
+975	'See its days'	TR: 'Günlerini gör'	@plan_seviye
+976	'Your age has to be between {0} and {1}'	[_enAzYas, _enCokYas]	TR: 'Yaşın ${_enAzYas} ile ${_enCokYas} arasında olmalı'	@profil_duzenle
+977	'Your last reading was {0}, {1} apart.'	[ u.formatHeight(_ilkBoy), u.formatHeightAmount((_boy - _ilkBoy).abs()), ]	TR: 'Son ölçümün ${u.formatHeight(_ilkBoy)}. Arada ${u.formatHeightAmount((_boy - _ilkBoy).abs())} var.'	@profil_duzenle
+978	'Yes, save'	TR: 'Doğru, kaydet'	@profil_duzenle
+979	'Let me fix it'	TR: 'Düzelteyim'	@profil_duzenle
+980	"Saved, today's reading is {0}"	[u.formatHeight(_boy)]	TR: 'Kaydedildi, bugünün ölçümü ${u.formatHeight(_boy)}'	@profil_duzenle
+981	'Saved'	TR: 'Kaydedildi'	@profil_duzenle
+982	'You have unsaved changes'	TR: 'Değişiklikler kaydedilmedi'	@profil_duzenle
+983	'Leave without saving'	TR: 'Kaydetmeden çık'	@profil_duzenle
+984	"It becomes today's reading."	TR: 'Kaydedince bugünün ölçümü olur.'	@profil_duzenle
+985	'When were you born?'	TR: 'Ne zaman doğdun?'	@profil_duzenle
+986	'Your estimate and daily goals come from these.'	TR: 'Tahminin ve günlük hedeflerin bu sayılardan çıkar.'	@profil_duzenle
+987	'Weight'	TR: 'Kilon'	@profil_duzenle
+988	'Your name'	TR: 'Adın'	@profil_duzenle
+989	'What should we call you?'	TR: 'Sana ne diyelim?'	@profil_duzenle
+990	'Sex'	TR: 'Cinsiyetin'	@profil_duzenle
+991	'Male'	TR: 'Erkek'	@profil_duzenle
+992	'Female'	TR: 'Kız'	@profil_duzenle
+993	'Birthday'	TR: 'Doğum günün'	@profil_duzenle
+994	"Mom's height"	TR: 'Annenin boyu'	@profil_duzenle
+995	"Dad's height"	TR: 'Babanın boyu'	@profil_duzenle
+996	'Share the week'	TR: 'Haftayı paylaş'	@rapor
+997	'Nothing checked off yet this week'	TR: 'Bu hafta henüz bir şey işaretlemedin'	@rapor
+998	'No records from this week'	TR: 'Bu haftadan kayıt yok'	@rapor
+999	'All seven days full'	TR: 'Yedi gün de tam'	@rapor
+1000	'1 full day'	[h.tamGun]	TR: '${h.tamGun} gün tam'	@rapor
+1001	'{0} full days'	[h.tamGun]	TR: '${h.tamGun} gün tam'	@rapor
+1002	'No full day yet'	TR: 'Henüz tam biten gün yok'	@rapor
+1003	'last week'	TR: 'geçen haftadan'	@rapor
+1004	'the week before'	TR: 'önceki haftadan'	@rapor
+1005	'same as {0}'	[once]	TR: 'geçen haftayla aynıönceki haftayla aynı'	@rapor
+1006	'{0} points up on {1}'	[f, once]	TR: '${once} ${f} puan iyi'	@rapor
+1007	'{0} points behind {1}'	[-f, once]	TR: '${once} ${-f} puan geride'	@rapor
+1008	'Previous week'	TR: 'Önceki hafta'	@rapor
+1009	'Last week'	TR: 'Geçen hafta'	@rapor
+1010	'{0} weeks ago'	[h]	TR: '${geri} hafta önce' / '${h} hafta önce'	@rapor,gun
+1011	'1\xa0move'	[g.hareket]	TR: '${g.hareket}\xa0hareket'	@rapor
+1012	'{0}\xa0moves'	[g.hareket]	TR: '${g.hareket}\xa0hareket'	@rapor
+1013	'{0} of sleep'	[ sureYaz(context, g.uyku), ]	TR: '${sureYaz(context, g.uyku)} uyku'	@rapor
+1014	'Everything done through yesterday'	TR: 'Düne kadar planın hepsi bitti'	@rapor
+1015	'The whole plan is done'	TR: 'Planın hepsi bitti'	@rapor
+1016	'Almost all of the plan is done'	TR: 'Planın neredeyse hepsi bitti'	@rapor
+1017	'Most of the plan is done'	TR: 'Planın çoğu bitti'	@rapor
+1018	'Half of the plan is still open'	TR: 'Planın yarısı duruyor'	@rapor
+1019	'Most of the plan is still open'	TR: 'Planın çoğu duruyor'	@rapor
+1020	'No records'	TR: 'Kayıt yok'	@rapor
+1021	'Best day {0}'	[haftaGunu(context, h.enIyi! + 1)]	TR: 'En iyi gün ${haftaGunu(context, h.enIyi! + 1)}'	@rapor
+1022	'{0}\xa0day streak'	[seri]	TR: 'serin ${seri}\xa0gün'	@rapor
+1023	'Not measured yet this week'	TR: 'Bu hafta henüz ölçmedin'	@rapor
+1024	'No reading this week'	TR: 'Bu hafta ölçüm yok'	@rapor
+1025	'Your first reading'	TR: 'Bu hafta ilk ölçümün'	@rapor
+1026	'{0} taller in 1 day'	[boyFarkYaz(u, f), h.farkGun]	TR: '${h.farkGun} günde ${boyFarkYaz(u, f)} uzadın'	@rapor
+1027	'{0} taller in {1} days'	[boyFarkYaz(u, f), h.farkGun]	TR: '${h.farkGun} günde ${boyFarkYaz(u, f)} uzadın'	@rapor
+1028	'Latest reading is {0} shorter'	[boyFarkYaz(u, f)]	TR: 'Son ölçüm ${boyFarkYaz(u, f)} kısa çıktı'	@rapor
+1029	'Your height held steady'	TR: 'Boyun aynı kaldı'	@rapor
+1030	'{0} to your estimate'	[boyFarkYaz(u, kalan)]	TR: 'Tahmin edilen boyuna ${boyFarkYaz(u, kalan)} var'	@rapor
+1031	'You reached your estimated height'	TR: 'Tahmin edilen boyuna ulaştın'	@rapor
+1032	'Goals for the week'	TR: 'Haftanın hedefleri'	@rapor
+1033	'All three done'	TR: 'Üçü de tamam'	@rapor
+1034	'{0} of 3 done'	[n]	TR: '3 hedeften ${n} tamam'	@rapor
+1035	'Full days'	TR: 'Tam biten gün'	@rapor
+1036	'{0} days, goal {1}'	[h.tamGun, kWeeklyPerfectDays]	TR: '${h.tamGun} gün, hedef ${kWeeklyPerfectDays}'	@rapor
+1037	'Workout moves'	TR: 'Antrenman hareketi'	@rapor
+1038	'{0} done, goal {1}'	[h.olcum, kWeeklyMeasurements]	TR: '${h.hareket} yaptın, hedef ${kWeeklyWorkouts}' / '${h.olcum} yaptın, hedef ${kWeeklyMeasurements}'	@rapor
+1039	'Height reading'	TR: 'Boy ölçümü'	@rapor
+1040	'Finish {0} full days'	[kWeeklyPerfectDays]	TR: '${kWeeklyPerfectDays} günü tam bitir'	@rapor
+1041	'{0} full this week. A day is full once everything in its plan is checked.'	[h.tamGun]	TR: 'Bu hafta ${h.tamGun} gün tam bitti. O günkü planın hepsini işaretleyince gün tam sayılır.'	@rapor
+1042	'Go to the plan'	TR: 'Plana git'	@rapor
+1043	'Do {0} workout moves'	[kWeeklyWorkouts]	TR: '${kWeeklyWorkouts} antrenman hareketi yap'	@rapor
+1044	"{0} done this week. You can start with today's workout."	[h.hareket]	TR: 'Bu hafta ${h.hareket} hareket bitirdin. Bugünkü antrenmandan başlayabilirsin.'	@rapor
+1045	'Start the workout'	TR: 'Antrenmana başla'	@rapor
+1046	'Measure once'	TR: 'Boyunu bir kez ölç'	@rapor
+1047	'Morning, barefoot, same spot. That way the weeks compare.'	TR: 'Sabah, çıplak ayak, hep aynı yerde. Haftaları böyle karşılaştırırsın.'	@rapor
+1048	'Measure me'	TR: 'Boyumu ölç'	@rapor
+1049	'Keep the same plan'	TR: 'Aynı planla devam'	@rapor
+1050	'Fill {0} too'	[haftaGunu(context, zayif + 1)]	TR: '${haftaGunu(context, zayif + 1)} gününü de doldur'	@rapor
+1051	'All three goals met and every day is full.'	TR: 'Üç hedef de tamam, bütün günler dolu.'	@rapor
+1052	'All three goals are met. That was your emptiest day, at {0}.'	[(h.gunler[zayif].oran! * 100).round().pctL()]	TR: 'Üç hedef de tamam. En boş günün ${(h.gunler[zayif].oran! * 100).round().pctL()} ile oydu.'	@rapor
+1053	'No records yet'	TR: 'Henüz kayıt yok'	@rapor
+1054	'{0}\xa0{1} a day, goal {2}\xa0{1}'	[ u.waterValue(su), u.waterUnit, u.waterTargetValue(p.waterGoal), ]	TR: 'Günde ${u.waterValue(su)}\xa0${u.waterUnit}, hedef ${u.waterTargetValue(suHedef)}\xa0${u.waterUnit}' / 'Günde ${u.waterValue(su)}\xa0${u.waterUnit}, hedef ${u.waterTargetValue(p.waterGoal)}\xa0${u.waterUnit}'	@rapor
+1055	'Add water'	TR: 'Su ekle'	@rapor
+1056	'{0} a night'	[ sureYaz(context, uyku), ]	TR: 'Gecede ${sureYaz(context, uyku)}'	@rapor
+1057	'goal {0}'	[bagla(sureYaz(context, _hedef))]	TR: 'hedef ${sureYaz(context, uykuHedef)}' / 'hedef ${bagla(u.formatWaterTarget(hedef))}' / 'hedef ${bagla(sureYaz(context, _hedef))}'	@rapor,yapraklar_su,yapraklar_uyku
+1058	'Log sleep'	TR: 'Uyku yaz'	@rapor
+1059	'Workouts'	TR: 'Antrenman'	@rapor
+1060	'No moves yet'	TR: 'Henüz hareket yok'	@rapor
+1061	'{0} moves on 1 day'	[yapilan, gunSayi]	TR: '${gunSayi} günde ${yapilan} hareket'	@rapor
+1062	'{0} moves on {1} days'	[yapilan, gunSayi]	TR: '${gunSayi} günde ${yapilan} hareket'	@rapor
+1063	'Go to workout'	TR: 'Antrenmana git'	@rapor
+1064	'Top level, {0}\xa0XP'	[sayi]	TR: 'Son seviye, ${sayi}\xa0XP'	@rapor
+1065	'{0}\xa0XP to level {1}'	[kalan.fixedL(0), p.level + 1]	TR: '${p.level + 1}. seviyeye ${kalan.fixedL(0)}\xa0XP'	@rapor
+1066	'Active challenges'	TR: 'Süren görevler'	@rapor
+1067	'Weekly'	TR: 'Haftalık'	@rapor
+1068	'Sleep, workouts, weekly goals and earlier weeks are in the rest of the report.'	TR: 'Uyku, antrenman, haftanın hedefleri ve önceki haftalar raporun devamında.'	@rapor
+1069	'Open the full report'	TR: 'Raporun tamamını aç'	@rapor
+1070	'First reading {0}, now {1}, estimate {2}'	[ birim.formatHeight(bas), birim.formatHeight(simdi), birim.formatHeight(tahmin), ]	TR: 'İlk ölçüm ${birim.formatHeight(bas)}, şimdi ${birim.formatHeight(simdi)}, tahmin ${birim.formatHeight(tahmin)}'	@rapor_cizim
+1071	'The image could not be made, try again'	TR: 'Görsel hazırlanamadı, bir daha dene'	@rapor_paylas
+1072	'Show my height too'	TR: 'Boyum da görünsün'	@rapor_paylas
+1073	'Share'	TR: 'Paylaş'	@rapor_paylas
+1074	'{0} is in your plan'	[ad]	TR: "${ad} Plan'a eklendi"	@rutin_kur
+1075	'What you wrote will be lost.'	TR: 'Yazdıkların silinir.'	@rutin_kur
+1076	'Keep writing'	TR: 'Yazmaya devam et'	@rutin_kur
+1077	'Your own move'	TR: 'Kendi hareketin'	@rutin_kur
+1078	'Add to plan'	TR: "Plan'a ekle"	@rutin_kur
+1079	'This is how it looks in Plan'	TR: "Plan'da böyle duracak"	@rutin_kur
+1080	'What is it called?'	TR: 'Adı ne?'	@rutin_kur
+1081	'Basketball'	TR: 'Basketbol'	@rutin_kur
+1082	'Give it a name'	TR: 'Bir ad yaz'	@rutin_kur
+1083	'What kind?'	TR: 'Hangi türden?'	@rutin_kur
+1084	'Pick one'	TR: 'Birini seç'	@rutin_kur
+1085	'Symbol'	TR: 'Simgesi' / 'Simge'	@rutin_kur
+1086	'How long does it take?'	TR: 'Ne kadar sürer?'	@rutin_kur
+1087	'Add if you like'	TR: 'İstersen ekle'	@rutin_kur
+1088	'Count sets?'	TR: 'Set sayılsın mı?'	@rutin_kur
+1089	'No'	TR: 'Hayır'	@rutin_kur
+1090	'Reps'	TR: 'Tekrar'	@rutin_kur
+1091	'Sets'	TR: 'Set'	@rutin_kur
+1092	'Reps per set'	TR: 'Bir sette tekrar'	@rutin_kur
+1093	'Seconds per set'	TR: 'Bir sette saniye'	@rutin_kur
+1094	'Short note'	TR: 'Kısa not'	@rutin_kur
+1095	'Court after school'	TR: 'Okul çıkışı saha'	@rutin_kur
+1096	'How do you do it?'	TR: 'Nasıl yapılıyor?'	@rutin_kur
+1097	'Warm up, then play for 20 minutes'	TR: 'Önce ısın, sonra 20 dakika maç'	@rutin_kur
+1098	"Clear today's caffeine?"	TR: 'Bugünün kafeini silinsin mi?'	@saglik
+1099	'The count starts again at 0 mg.'	TR: "Sayaç 0 mg'dan başlar."	@saglik
+1100	'Clear'	TR: 'Sil'	@saglik
+1101	'Today is saved, 5 XP'	TR: 'Bugün kaydedildi, 5 XP'	@saglik
+1102	'Wellness'	TR: 'Sağlık takibi'	@saglik
+1103	'Why track this?'	TR: 'Neden takip ediyoruz?'	@saglik
+1104	'Finish caffeine before {0} and sleep well tonight.'	[s]	TR: "Kafeini ${s}'${ek}n önce bitir, gece rahat uyu."	@saglik
+1105	'Coffee time is over. A cup now would break up your sleep.'	TR: 'Kahve saati geçti. Şimdi içersen uykun bölünür.'	@saglik
+1106	'It is past your bedtime. Time to put the phone down.'	TR: 'Yatış saatin geçti, telefonu bırakma vakti.'	@saglik
+1107	'Logging is part of Pro'	TR: "Kayıt tutmak Pro'da"	@saglik
+1108	'Caffeine, stress and your day'	TR: 'Kafein, stres ve günün havası'	@saglik
+1109	'No caffeine today'	TR: 'Bugün hiç kafein yok'	@saglik
+1110	'Well under your limit'	TR: 'Sınırın çok altındasın'	@saglik
+1111	'{0}\xa0mg left to your limit'	[sinir - mg]	TR: 'Sınırına ${sinir - mg}\xa0mg kaldı'	@saglik
+1112	'{0}\xa0mg over your limit, enough for today'	[mg - sinir]	TR: 'Sınırını ${mg - sinir}\xa0mg geçtin, bugünlük yeter'	@saglik
+1113	'Caffeine'	TR: 'Kafein'	@saglik,saglik_grafik
+1114	'Your limit {0}'	[sinir]	TR: 'Sınırın ${sinir}'	@saglik
+1115	'Other'	TR: 'Başka'	@saglik
+1116	'Undo'	TR: 'Geri al'	@saglik
+1117	'How much caffeine?'	TR: 'Kaç mg kafein?'	@saglik
+1118	'It is printed on the can or the pack.'	TR: 'Kutunun ya da paketin üstünde yazar.'	@saglik
+1119	'{0} mg added'	[mg]	TR: '${mg} mg eklendi'	@saglik
+1120	'How tense are you today?'	TR: 'Bugün ne kadar gerginsin?'	@saglik
+1121	'Calmest on the left, most tense on the right'	TR: 'Soldaki en sakin, sağdaki en gergin'	@saglik
+1122	'What is your weather today?'	TR: 'Bugün içinde hava nasıl?'	@saglik
+1123	'No note'	TR: 'Not yazmadın'	@saglik
+1124	'Change'	TR: 'Değiştir'	@saglik
+1125	'Pick the weather first'	TR: 'Önce havayı seç'	@saglik
+1126	'How was today?'	TR: 'Bugün nasıldı?'	@saglik
+1127	'Three logs are enough for a weekly note. You have {0} so far.'	[kayit]	TR: 'Haftanın yorumu için 3 kayıt yeter. Şu an ${kayit} kaydın var.'	@saglik
+1128	'Your caffeine is high this week. Drop the second cup and you will fall asleep faster.'	TR: 'Bu hafta kafeinin yüksek. İkinci bardağı bırakırsan daha kolay uyursun.'	@saglik
+1129	'You are tense this week. A few minutes of evening stretching slows you down.'	TR: 'Bu hafta gerginsin. Akşam birkaç dakika esnemek seni yavaşlatır.'	@saglik
+1130	'Your last days were grey. Daylight, sleep and some movement help.'	TR: 'Son günlerin kapalı geçmiş. Gün ışığı, uyku ve biraz hareket iyi gelir.'	@saglik
+1131	'Low caffeine and a clear head this week. Keep it up.'	TR: 'Bu hafta kafeinin az, kafan rahat. Böyle devam et.'	@saglik
+1132	'A normal week. Log every day and you will see what wears you out.'	TR: 'Haftan normal geçiyor. Her gün yazarsan neyin seni yorduğunu görürsün.'	@saglik
+1133	'Your last days'	TR: 'Son günlerin'	@saglik
+1134	'7 days'	TR: '7 gün'	@saglik
+1135	'14 days'	TR: '14 gün'	@saglik
+1136	'Average of 7 days'	TR: '7 günün ortalaması'	@saglik
+1137	'Stress'	TR: 'Stres'	@saglik,saglik_grafik
+1138	'Mood'	TR: 'Hava'	@saglik,saglik_grafik
+1139	'None'	TR: 'Yok'	@saglik
+1140	'Most growth hormone is released in deep sleep. Caffeine still breaks that sleep up 6 hours later, so your last coffee is at {0}. At your age the daily limit is {1}\xa0mg.'	[son, p.caffeineLimit]	TR: 'Büyüme hormonu en çok derin uykuda salgılanır. Kafein içtikten 6 saat sonra bile o uykuyu böler, o yüzden son kahven ${son}. Yaşına göre günlük sınırın ${p.caffeineLimit}\xa0mg.'	@saglik
+1141	'Long stretches of tension spoil sleep and appetite. Seeing which days it rises makes the cause easier to find.'	TR: 'Uzun süren gerginlik uykuyu ve iştahı bozar. Hangi günlerde arttığını görünce nedenini bulmak kolaylaşır.'	@saglik
+1142	'One word and one note. In two weeks you see whether bad days follow poor sleep or coffee.'	TR: 'Bir kelime ve bir not. İki hafta sonra kötü günlerin uykuyla mı kahveyle mi geldiğini görürsün.'	@saglik
+1143	'Last coffee'	TR: 'Son kahve'	@saglik_gok
+1144	'caffeine'	TR: 'kafein'	@saglik_grafik
+1145	'{0} mood'	[adKucuk(context, havaAdi(context, g.hava!))]	TR: 'hava ${havaAdi(context, g.hava!).toLowerCase()}'	@saglik_grafik
+1146	'Nothing logged that day'	TR: 'O gün kayıt yok'	@saglik_grafik
+1147	'Stormy'	TR: 'Fırtınalı'	@saglik_isaret
+1148	'Rainy'	TR: 'Yağmurlu'	@saglik_isaret
+1149	'Cloudy'	TR: 'Bulutlu'	@saglik_isaret
+1150	'Fair'	TR: 'Parçalı'	@saglik_isaret
+1151	'Clear§clear skin'	TR: 'Açık'	@saglik_isaret
+1152	'Very calm'	TR: 'Çok sakin'	@saglik_isaret
+1153	'Calm'	TR: 'Sakin'	@saglik_isaret
+1154	'Normal'	TR: 'Normal'	@saglik_isaret
+1155	'Stressed'	TR: 'Stresli'	@saglik_isaret
+1156	'Very stressed'	TR: 'Çok stresli'	@saglik_isaret
+1157	'What counts'	TR: 'Neler sayılıyor'	@skor
+1158	'A longer ruler moves your score more'	TR: 'Uzun cetvel puanı daha çok etkiler'	@skor
+1159	'See all {0} signals'	[sirali.length]	TR: '${sirali.length} sinyalin hepsini gör'	@skor
+1160	'Comparison starts next week'	TR: 'Gelecek hafta kıyaslamaya başlarız'	@skor
+1161	'Log this and your score shows up.'	TR: 'Bunu girince puanın çıkar.'	@skor
+1162	'Log these two and your score shows up.'	TR: "Şu ${g.length == 2 ? 'ikisini' : 'üçünü'} girince puanın çıkar."	@skor
+1163	'Log these three and your score shows up.'	TR: "Şu ${g.length == 2 ? 'ikisini' : 'üçünü'} girince puanın çıkar."	@skor
+1164	'{0} adds the most'	[sinyalAdi(l, r.factor)]	TR: 'En çok ${sinyalAdi(l, r.factor).toLowerCase()} kazandırır'	@skor
+1165	'Last 8 weeks'	TR: 'Son 8 hafta'	@skor
+1166	'7 weeks ago'	TR: '7 hafta önce'	@skor
+1167	'worth {0}'	[r.weight]	TR: '${r.weight} puanlık'	@skor
+1168	'Your streak'	TR: 'Serin'	@skor_seri
+1169	'The top tier: {0}'	[ simdi, ]	TR: 'En üstteki kademe: ${simdi}'	@skor_seri
+1170	'1 day to {0}'	[disciplineTierName(l, sonraki.key), sonraki.days - seri]	TR: '${disciplineTierName(l, sonraki.key)} kademesine ${sonraki.days - seri} gün'	@skor_seri
+1171	'{1} days to {0}'	[disciplineTierName(l, sonraki.key), sonraki.days - seri]	TR: '${disciplineTierName(l, sonraki.key)} kademesine ${sonraki.days - seri} gün'	@skor_seri
+1172	'Now at {0}'	[simdi]	TR: 'Şu an ${simdi}'	@skor_seri
+1173	'Now at {0}. Then {1}.'	[ simdi, [ for (final t in ileride) '${disciplineTierName(l, t.key)} at day ${t.days}', ].join(', '), ]	TR: "Şu an ${simdi}. Sonra ${[for (final t in ileride) '${t.days}. günde ${disciplineTierName(l, t.key)}'].join(', ')}."	@skor_seri
+1174	'Last 5 weeks'	TR: 'Son 5 hafta'	@skor_seri
+1175	'A painted box is a day with everything done'	TR: 'Boyalı kutu, bütün işleri biten gün'	@skor_seri
+1176	'{0} days in a row, best {1}'	[seri, enUzun]	TR: '${seri} gün üst üste, en uzunu ${enUzun}'	@skor_seri
+1177	'best'	TR: 'en uzun'	@skor_seri
+1178	'Today is painted'	TR: 'Bugünün bandı boyandı'	@skor_seri
+1179	"{0} to go for today's band"	[kalan]	TR: 'Bugünün bandına ${kalan} iş kaldı'	@skor_seri
+1180	'Tomorrow you paint the next one.'	TR: 'Yarın sıradaki bandı boyarsın.'	@skor_seri
+1181	'Continue workout, {0} moves'	[a.kac - a.biten.length]	TR: 'Antrenmana devam et, ${a.kac - a.biten.length} hareket'	@skor_seri
+1182	'{0}, {1} min'	[planKindLabel(l, a.gun.kind), a.dakika]	TR: '${planKindLabel(l, a.gun.kind)}, ${a.dakika} dk'	@skor_seri
+1183	'Rich in what'	TR: 'Hangisi bol olsun'	@tarif
+1184	'Anything'	TR: 'Fark etmez'	@tarif
+1185	'The big number is the protein in one serving. Your daily goal is {0}\xa0g.'	[hedef]	TR: 'Büyük sayı bir porsiyondaki protein. Senin günlük hedefin ${hedef}\xa0g.'	@tarif
+1186	'15\xa0min or less'	TR: '15\xa0dk ve altı'	@tarif
+1187	'Nutrient'	TR: 'Besin ögesi'	@tarif
+1188	'No recipe like that'	TR: 'Böyle bir tarif yok'	@tarif
+1189	'Drop one of the filters and the list comes back.'	TR: 'Süzgeçlerden birini kaldırınca liste geri gelir.'	@tarif
+1190	'Clear filters'	TR: 'Süzgeçleri kaldır'	@tarif
+1191	'This morning'	TR: 'Bu sabah'	@tarif
+1192	'For lunch'	TR: 'Bu öğlen'	@tarif
+1193	'Tonight'	TR: 'Bu akşam'	@tarif
+1194	'If you are hungry'	TR: 'Acıktıysan'	@tarif
+1195	'See the recipe'	TR: 'Tarife bak'	@tarif
+1196	'{0}% of your daily goal. {1}\xa0kcal. {2}'	[ (r.protein / hedef * 100).round(), r.calories, _bol(context, r), ]	TR: 'Günlük hedefinin %${(r.protein / hedef * 100).round()} kadarı burada. ${r.calories}\xa0kcal. ${_bol(context, r)}'	@tarif_ayrinti
+1197	'All set.'	TR: 'Hepsi hazır.'	@tarif_ayrinti
+1198	'{0} to go.'	[kalan]	TR: '${kalan} tane kaldı.'	@tarif_ayrinti
+1199	'Done, enjoy. That is {0}\xa0g of protein on your plate.'	[r.protein]	TR: 'Bitti, afiyet olsun. ${r.protein}\xa0g protein tabağında.'	@tarif_ayrinti
+1200	'Last step done'	TR: 'Son adım da bitti'	@tarif_ayrinti
+1201	'Step {0} done'	[ _h.adim + 1, ]	TR: '${_h.adim + 1}. adım bitti'	@tarif_ayrinti
+1202	' and '	TR: ' ve '	@tarif_ayrinti
+1203	'Rich in {0}.'	[_orta(c, hepsi)]	TR: '${hepsi} bol.'	@tarif_ayrinti
+1204	'The app has a new look'	TR: 'Uygulama yenilendi'	@tur
+1205	'Your height, readings and settings are all still here. Let me show you where things moved.'	TR: 'Boyun, ölçümlerin ve ayarların yerinde duruyor. Yeni yerlerini kısaca göstereyim.'	@tur
+1206	'Show me'	TR: 'Göster'	@tur
+1207	'Next'	TR: 'İleri'	@tur
+1208	'Protein today'	TR: 'Bugünkü protein'	@yapraklar_ogun
+1209	'All in for today'	TR: 'Bugünkü protein tamam'	@yapraklar_ogun
+1210	'Every meal is ticked'	TR: 'Bütün öğünler bitti'	@yapraklar_ogun
+1211	'{0} is next, {1}'	[ mealSlotLabel(l, m.meals[ilk].slot), m.meals[ilk].time, ]	TR: 'Sırada ${mealSlotLabel(l, m.meals[ilk].slot).toLowerCase()}, ${m.meals[ilk].time}'	@yapraklar_ogun
+1212	'Every meal with its amounts is in Pro'	TR: "Bütün öğünler ve gramları Pro'da"	@yapraklar_ogun
+1213	'Open the meal plan'	TR: 'Yemek planını aç'	@yapraklar_ogun
+1214	'Enter 1 to 100'	TR: '1 ile 100 arasında yaz'	@yapraklar_su
+1215	'Enter 1 to 3000'	TR: '1 ile 3000 arasında yaz'	@yapraklar_su
+1216	'That is all your water for today'	TR: 'Bugünkü suyun tamam'	@yapraklar_su
+1217	'Add {0}'	[_miktar(u, u.waterQuickAmounts[s * 2 + i])]	TR: '${_miktar(u, u.waterQuickAmounts[s * 2 + i])} ekle'	@yapraklar_su
+1218	'How many oz?'	TR: 'Kaç oz?'	@yapraklar_su
+1219	'How many ml?'	TR: 'Kaç ml?'	@yapraklar_su
+1220	'Type an amount'	TR: 'Kendim yazayım'	@yapraklar_su
+1221	'Undo {0}'	[_miktar(u, _sonEklenen(p))]	TR: '${_miktar(u, _sonEklenen(p))} geri al'	@yapraklar_su
+1222	'Last 7 days'	TR: 'Son 7 gün'	@yapraklar_su
+1223	'goal'	TR: 'hedef'	@yapraklar_su
+1224	'{0} logged'	[ sureYaz(context, saat), ]	TR: '${sureYaz(context, saat)} yazıldı'	@yapraklar_uyku
+1225	'{0} logged, you got {1} back'	[sureYaz(context, saat), p.formatHeightAmount(cm)]	TR: '${sureYaz(context, saat)} yazıldı, ${p.formatHeightAmount(cm)} geri aldın'	@yapraklar_uyku
+1226	'Too short to bring your height back'	TR: 'Bu kadarı boyunu geri getirmez'	@yapraklar_uyku
+1227	'Gave you {0} back'	[bagla(p.formatHeightAmount(cm))]	TR: 'Boyunun ${bagla(p.formatHeightAmount(cm))} kadarı geri geldi'	@yapraklar_uyku
+1228	'{0} back, you need {1}'	[ bagla(p.formatHeightAmount(cm)), bagla(sureYaz(context, _hedef)), ]	TR: '${bagla(p.formatHeightAmount(cm))} geri geldi, ihtiyacın ${bagla(sureYaz(context, _hedef))}'	@yapraklar_uyku
+1229	'Last 7 nights'	TR: 'Son 7 gece'	@yapraklar_uyku
+1230	' h '	TR: ' sa '	@yapraklar_uyku
+1231	' min'	TR: ' dk'	@yapraklar_uyku
+1232	'Wake time'	TR: 'Kalkış saati'	@yapraklar_uyku
+1233	'Asleep'	TR: 'Yattın'	@yapraklar_uyku
+1234	'Awake'	TR: 'Kalktın'	@yapraklar_uyku
+1235	'The bedtime reminder is part of Pro.'	TR: "Yatış hatırlatması Pro'da."	@yapraklar_yatis
+1236	'Bedtime {0}, we remind you {1}'	[saatYaz(yatis), saatteYaz(context, haber)]	TR: 'Yatışın ${saatYaz(yatis)}, ${saatteYaz(context, haber)} haber veririz'	@yapraklar_yatis
+1237	'Bedtime set to {0}'	[ saatYaz(yatis), ]	TR: 'Yatışın ${saatYaz(yatis)} oldu'	@yapraklar_yatis
+1238	'{0} of sleep has you up {1}'	[ bagla(sureYaz(context, ihtiyac)), saatteYaz( context, (v + (ihtiyac * 60).round()) % 1440, ), ]	TR: '${bagla(sureYaz(context, ihtiyac))} uyursan ${saatteYaz(context, (v + (ihtiyac * 60).round()) % 1440)} kalkarsın'	@yapraklar_yatis
+1239	'Comes with Pro'	TR: "Pro'da açılır"	@yapraklar_yatis
+1240	'Every evening {0}'	[saatteYaz(context, h)]	TR: 'Her akşam ${saatteYaz(context, h)} haber veririz'	@yapraklar_yatis
+1241	'Off'	TR: 'Kapalı'	@yapraklar_yatis
+1242	'Bedtime reminder'	TR: 'Yatış hatırlatması'	@yapraklar_yatis
+1243	'Notifications are blocked. Open Settings on your phone, find BeTaller, allow Notifications, then try again.'	TR: "Bildirim izni kapalı. Telefonunun Ayarlar bölümünde BeTaller'ı bul, Bildirimler'i aç, sonra yeniden dene."	@yapraklar_yatis
+1244	'15 min'	TR: '15 dk önce'	@yapraklar_yatis
+1245	'30 min'	TR: '30 dk önce'	@yapraklar_yatis
+1246	'1 hour§before bed'	TR: '1 saat önce'	@yapraklar_yatis
+1247	'Day {0} complete'	[gun + 1]	TR: '${gun + 1}. gün bitti'	@eylem
+1248	'Your trial ends on {0}'	[gundeYaz(l, son)]	TR: 'Denemen ${gundeYaz(l, son)} bitiyor'	@eylem
+1249	'If you stay, it is {0} a week. If not, you can cancel in the App Store in a minute.'	[fiyat]	TR: "Devam edersen haftada ${fiyat}. İstemezsen App Store'dan bir dakikada iptal edersin."	@eylem
+1250	'If you stay, it is {0} a month. If not, you can cancel in the App Store in a minute.'	[fiyat]	TR: "Devam edersen ayda ${fiyat}. İstemezsen App Store'dan bir dakikada iptal edersin."	@eylem
+1251	'at {0}'	[s]	TR: "${s}'${sayiEki(dk % 60 == 0 ? dk ~/ 60 % 24 : dk % 60)}"	@gun
+1252	'Since {0} {1}'	[ay, t.year]	TR: "${_aylar[t.month - 1]} ${t.year}'${sayiEki(t.year % 100)}n beri"	@gun
+1253	'Since {0}'	[ay]	TR: '${_aydan[t.month - 1]} beri'	@gun
+1254	'in {0}'	[DateFormat('LLLL', dateLocaleOf(context)).format(t)]	TR: ''	@gun
+1255	'Yesterday'	TR: 'Dün'	@gun
+1256	'{0} days ago'	[gun]	TR: '${gun} gün önce'	@gun
+1257	'{0} months ago'	[a]	TR: '${a} ay önce'	@gun
+1258	'h'	TR: 'sa'	@gun
+1259	'1 hour'	[h]	TR: '${h} saat'	@gun
+1260	'{0} hours'	[h]	TR: '${h} saat'	@gun
+1261	"This week's free workout is done. Pro has a new one every day."	TR: "Bu haftanın ücretsiz antrenmanı bitti. Pro'da her gün yenisi var."	@kilit
+1262	'The daily program is part of Pro.'	TR: "Günlük program Pro'da."	@kilit
+1263	'The meal plan for your age is part of Pro.'	TR: "Yaşına göre yemek planı Pro'da."	@kilit
+1264	'Your growth speed is part of Pro.'	TR: "Büyüme hızın Pro'da."	@kilit
+1265	'The range that narrows with every reading is part of Pro.'	TR: "Her ölçümde daralan aralık Pro'da."	@kilit
+1266	'The posture check is part of Pro.'	TR: "Duruş kontrolü Pro'da."	@kilit
+1267	'Side by side photos are part of Pro.'	TR: "Fotoğrafları yan yana koymak Pro'da."	@kilit
+1268	'The weekly report is part of Pro.'	TR: "Haftalık rapor Pro'da."	@kilit
+1269	'The report for your family is part of Pro.'	TR: "Ailene göndereceğin rapor Pro'da."	@kilit
+1270	'The details of your score are part of Pro.'	TR: "Puanının ayrıntısı Pro'da."	@kilit
+1271	'All articles are part of Pro.'	TR: "Bütün yazılar Pro'da."	@kilit
+1272	'Adding your own moves is part of Pro.'	TR: "Kendi hareketlerini eklemek Pro'da."	@kilit
+1273	'Caffeine, stress and journal logs are part of Pro.'	TR: "Kafein, stres ve günlük kaydı Pro'da."	@kilit
+1274	'Reminders built around your day are part of Pro.'	TR: "Gününe göre gelen hatırlatmalar Pro'da."	@kilit
+1275	'This part belongs to Pro.'	TR: "Bu bölüm Pro'da."	@kilit
+1276	'Our App Store rating'	TR: 'App Store puanımız'	@puan
+1277	'Back to {0} tomorrow'	[widget.yaz(g.sabah)]	TR: 'Yarın sabah yeniden ${widget.yaz(g.sabah)}'	@sahne
+1278	'{0} {1} {2}'	[widget.yaz(yuvarla), widget.birim, saatteYaz(c, dk)]	TR: "${saatteYaz(c, dk)} ${widget.yaz(yuvarla)}${widget.birim.isEmpty ? '' : ' ${widget.birim}'}"	@sahne
+1279	'Your tallest moment of the day'	TR: 'Günün en uzun anı'	@sahne
+1280	'You settled {0} since morning'	[widget.fark(indi)]	TR: 'Sabahtan beri ${widget.fark(indi)} indin'	@sahne
+1281	'You will have settled {0}'	[widget.fark(indi)]	TR: 'Sabahtan beri ${widget.fark(indi)} inmiş olursun'	@sahne
+1282	'You get {0} back overnight'	[widget.fark(g.kayip)]	TR: 'Gece ${widget.fark(g.kayip)} geri alırsın'	@sahne
+1283	'Sleep will have returned {0}'	[widget.fark(g.kayip - indi)]	TR: 'Uykuda ${widget.fark(g.kayip - indi)} geri almış olursun'	@sahne
+1284	'1 cup'	TR: '1 bardak'	@ek
+1285	'1 bowl'	TR: '1 kase'	@ek
+1286	'1 slice'	TR: '1 dilim'	@ek
+1287	'half a bowl'	TR: 'yarım kase'	@ek
+1288	'1 piece'	TR: '1 parça'	@ek
+1289	'1 steak'	TR: '1 dilim'	@ek
+1290	'1 serving'	TR: '1 porsiyon'	@ek
+1291	'1 chop'	TR: '1 pirzola'	@ek
+1292	'1 fillet'	TR: '1 fileto'	@ek
+1293	'1 can'	TR: '1 kutu'	@ek
+1294	'1 egg'	TR: '1 yumurta'	@ek
+1295	'half a cup'	TR: 'yarım bardak'	@ek
+1296	'1 medium'	TR: '1 orta boy'	@ek
+1297	'half'	TR: 'yarısı'	@ek
+1298	'1 fruit'	TR: '1 tane'	@ek
+1299	'1 handful'	TR: '1 avuç'	@ek
+1300	'1 tablespoon'	TR: '1 yemek kaşığı'	@ek
+1301	'i had no confidence about my height, thanks to this app i became a completely different person, thank you'	TR: 'boy konusunda cok özgüvensizdim bu uygulama sayesinde bambaska biri oldum tesekkür ederim'	@ek
+1302	'September 2026'	TR: 'Eylül 2026'	@ek
+1303	'When you follow the plan to the letter you will definitely see the change'	TR: 'Verilen plana harfiyen uyduğunuzda değişimi kesinlikle göreceksiniz'	@ek
+1304	'May 2026'	TR: 'Mayıs 2026'	@ek
+1305	'I can say it really had an effect on my height'	TR: 'Boyuma etki etti diyebilirim geççekten'	@ek
+1306	'I really liked the app, thanks'	TR: 'Uygulama gerçekten çok hoşuma gitti teşekkürşer'	@ek
+1307	'If you are having trouble with your height, download it'	TR: 'Boyunuz konusunda sorun yaşıyorsanız eğer indirin'	@ek
+1308	'This is your height right now'	TR: 'Boyun şu an bu'	@ek
+1309	'You shrink through the day and get it back in your sleep. The number and the sky follow the clock.'	TR: 'Gün içinde kısalırsın, uyuyunca geri gelir. Sayı ve gökyüzü saate göre değişir.'	@ek
+1310	'Measure your height here'	TR: 'Boyunu buradan ölçersin'	@ek
+1311	'Once a week, right after you get up. Same time each week keeps the change real.'	TR: 'Haftada bir, sabah kalkınca. Aynı saatte ölçersen fark gerçek olur.'	@ek
+1312	"Today's workout"	TR: 'Bugünün antrenmanı'	@ek
+1313	'Press start. It walks you through each move and keeps the time.'	TR: "Başla'ya bas, hareketleri sırayla gösterip süreyi tutar."	@ek
+1314	'Water, meals and sleep'	TR: 'Su, öğün ve uyku'	@ek
+1315	'Log all three here. Hit the target and the habit ticks itself.'	TR: 'Üçünü de buradan yazarsın. Hedefine varınca o iş kendiliğinden tiklenir.'	@ek
+1316	'Your readings build up here'	TR: 'Ölçümlerin burada birikir'	@ek
+1317	'My height shows how fast you grow and where you are heading.'	TR: "Yılda kaç santim uzadığını ve hangi boya gittiğini Boyum'da görürsün."	@ek
+1318	'Your week'	TR: 'Haftanın programı'	@ek
+1319	'Plan shows what each day holds. You can change the days and the moves.'	TR: "Hangi gün ne var, Plan'da yazar. Günleri ve hareketleri değiştirebilirsin."	@ek
+1320	'Power Protein Oatmeal'	@tarif
+1321	'1 cup oats'	@tarif
+1322	'1 cup milk'	@tarif
+1323	'2 scoops whey protein'	@tarif
+1324	'1 banana'	@tarif
+1325	'20 g almonds'	@tarif
+1326	'1 tbsp honey'	@tarif
+1327	'Cook the oats in milk over low heat. Stir the protein in off the heat so it stays smooth. Top with sliced banana, almonds and honey.'	@tarif
+1328	'Turkish Menemen'	@tarif
+1329	'3 eggs'	@tarif
+1330	'2 tomatoes'	@tarif
+1331	'1 green pepper'	@tarif
+1332	'1 tbsp butter'	@tarif
+1333	'Salt, pepper, chili flakes'	@tarif
+1334	'Soften the pepper in butter, add the diced tomatoes and cook until thick. Pour in the beaten eggs and fold gently until just set.'	@tarif
+1335	'Greek Yogurt Parfait'	@tarif
+1336	'1 cup Greek yogurt'	@tarif
+1337	'1/4 cup granola'	@tarif
+1338	'1/2 cup berries'	@tarif
+1339	'Layer yogurt, granola and berries in a glass. Finish with honey.'	@tarif
+1340	'Egg and Avocado Toast'	@tarif
+1341	'2 slices whole-wheat bread'	@tarif
+1342	'2 eggs'	@tarif
+1343	'1/2 avocado'	@tarif
+1344	'Lemon juice'	@tarif
+1345	'Salt, pepper'	@tarif
+1346	'Toast the bread and mash the avocado onto it with lemon and salt. Top with fried or poached eggs.'	@tarif
+1347	'Huevos Rancheros'	@tarif
+1348	'2 corn tortillas'	@tarif
+1349	'1/2 cup black beans'	@tarif
+1350	'Tomato salsa'	@tarif
+1351	'30 g cheese'	@tarif
+1352	'Warm the tortillas, spread the beans and top with fried eggs. Spoon salsa over and scatter the cheese.'	@tarif
+1353	'Tofu Scramble'	@tarif
+1354	'200 g firm tofu'	@tarif
+1355	'1/2 onion'	@tarif
+1356	'Handful spinach'	@tarif
+1357	'Turmeric, salt, pepper'	@tarif
+1358	'1 tbsp olive oil'	@tarif
+1359	'Crumble the tofu into softened onion. Season with turmeric and cook three minutes, then fold the spinach through.'	@tarif
+1360	'Mushroom Cheese Omelette'	@tarif
+1361	'100 g mushrooms'	@tarif
+1362	'40 g cheese'	@tarif
+1363	'Parsley'	@tarif
+1364	'Brown the mushrooms in butter. Pour the beaten eggs over, add the cheese, fold once the base is set.'	@tarif
+1365	'Sardine Toast'	@tarif
+1366	'1 tin sardines'	@tarif
+1367	'2 slices sourdough'	@tarif
+1368	'1 tomato'	@tarif
+1369	'Lemon, olive oil'	@tarif
+1370	'Black pepper'	@tarif
+1371	'Toast the bread, layer tomato slices and sardines on top. Finish with lemon, oil and pepper.'	@tarif
+1372	'Salmon Quinoa Bowl'	@tarif
+1373	'150 g salmon fillet'	@tarif
+1374	'1 cup cooked quinoa'	@tarif
+1375	'Avocado'	@tarif
+1376	'Cucumber'	@tarif
+1377	'Pan-sear the salmon skin-side down. Build the bowl on quinoa with avocado and cucumber, dress with lemon and oil.'	@tarif
+1378	'Red Lentil Soup'	@tarif
+1379	'1 cup red lentils'	@tarif
+1380	'1 onion'	@tarif
+1381	'1 carrot'	@tarif
+1382	'Cumin, salt, lemon'	@tarif
+1383	'Soften the onion and carrot, add the lentils and water and simmer until soft. Blend, then serve with cumin and lemon.'	@tarif
+1384	'Chicken Bulgur Pilaf'	@tarif
+1385	'200 g chicken breast'	@tarif
+1386	'1 cup bulgur'	@tarif
+1387	'Olive oil, salt'	@tarif
+1388	'Brown the chicken, set aside and cook the bulgur with onion and tomato. Return the chicken and steam together five minutes.'	@tarif
+1389	'Tuna Chickpea Salad'	@tarif
+1390	'1 tin tuna'	@tarif
+1391	'1 cup chickpeas'	@tarif
+1392	'Red onion'	@tarif
+1393	'Fold everything together and dress with lemon and olive oil. Rest it ten minutes before eating.'	@tarif
+1394	'Palak Paneer'	@tarif
+1395	'200 g paneer'	@tarif
+1396	'300 g spinach'	@tarif
+1397	'Garlic, ginger'	@tarif
+1398	'Yogurt'	@tarif
+1399	'Garam masala'	@tarif
+1400	'Blanch and blend the spinach. Cook it with garlic, ginger and spices, then fold the cubed paneer through.'	@tarif
+1401	'Beef Soba Noodles'	@tarif
+1402	'150 g beef strips'	@tarif
+1403	'100 g soba noodles'	@tarif
+1404	'Spring onion'	@tarif
+1405	'Soy sauce, sesame oil'	@tarif
+1406	'Sesame seeds'	@tarif
+1407	'Boil the noodles. Sear the beef hard and fast, add soy and sesame, then toss the noodles through.'	@tarif
+1408	'Falafel Bowl'	@tarif
+1409	'6 falafel'	@tarif
+1410	'Tomato, cucumber'	@tarif
+1411	'Tahini sauce'	@tarif
+1412	'Build the bowl on bulgur, add the falafel and chopped salad, then spoon tahini over.'	@tarif
+1413	'Tuna Rice Bowl'	@tarif
+1414	'150 g tuna'	@tarif
+1415	'1 cup rice'	@tarif
+1416	'Nori'	@tarif
+1417	'Soy sauce, sesame'	@tarif
+1418	'Season the warm rice, top with tuna and avocado, and finish with nori and sesame.'	@tarif
+1419	'Chicken and Sweet Potato'	@tarif
+1420	'250 g chicken breast'	@tarif
+1421	'1 sweet potato'	@tarif
+1422	'Broccoli'	@tarif
+1423	'Olive oil'	@tarif
+1424	'Paprika, salt'	@tarif
+1425	'Roast the cubed sweet potato twenty minutes. Add the chicken and broccoli and roast fifteen more.'	@tarif
+1426	'Baked Mackerel'	@tarif
+1427	'1 mackerel'	@tarif
+1428	'Lemon'	@tarif
+1429	'Onion'	@tarif
+1430	'Thyme, salt'	@tarif
+1431	'Stuff the fish with lemon and onion, oil it well and bake at 200°C for 25 minutes.'	@tarif
+1432	'Beef Stir Fry'	@tarif
+1433	'200 g beef'	@tarif
+1434	'Pepper, broccoli, carrot'	@tarif
+1435	'Soy sauce'	@tarif
+1436	'Sesame oil'	@tarif
+1437	'Sear the beef in a very hot pan and remove it. Stir-fry the vegetables, return the beef and sauce for one minute.'	@tarif
+1438	'Salmon Teriyaki'	@tarif
+1439	'180 g salmon'	@tarif
+1440	'Soy sauce, mirin, honey'	@tarif
+1441	'Rice'	@tarif
+1442	'Sear the salmon, pour the sauce in and reduce until it glazes. Serve on rice with sesame.'	@tarif
+1443	'Dal Tadka'	@tarif
+1444	'1 cup yellow lentils'	@tarif
+1445	'Onion, tomato'	@tarif
+1446	'Garlic, cumin'	@tarif
+1447	'Ghee or butter'	@tarif
+1448	'Coriander'	@tarif
+1449	'Simmer the lentils until soft. Fry cumin and garlic in ghee and pour that over the dal.'	@tarif
+1450	'Turkey Meatballs'	@tarif
+1451	'300 g turkey mince'	@tarif
+1452	'Breadcrumbs'	@tarif
+1453	'Tomato sauce'	@tarif
+1454	'Oregano, garlic'	@tarif
+1455	'Shape the mince with egg and breadcrumbs, brown the balls, then simmer in tomato sauce fifteen minutes.'	@tarif
+1456	'Garlic Shrimp and Broccoli'	@tarif
+1457	'200 g shrimp'	@tarif
+1458	'Garlic'	@tarif
+1459	'Lemon, chili'	@tarif
+1460	'Blanch the broccoli. Cook the shrimp with garlic two minutes a side, toss together with lemon.'	@tarif
+1461	'Stuffed Peppers'	@tarif
+1462	'4 peppers'	@tarif
+1463	'200 g mince'	@tarif
+1464	'1/2 cup rice'	@tarif
+1465	'Mint, salt'	@tarif
+1466	'Mix the filling raw, stuff the peppers, and simmer covered for 40 minutes.'	@tarif
+1467	'Cheese and Walnut Plate'	@tarif
+1468	'60 g white cheese'	@tarif
+1469	'30 g walnuts'	@tarif
+1470	'Olives'	@tarif
+1471	'Plate everything and finish with olive oil. Best with whole-wheat bread.'	@tarif
+1472	'Milk Banana Smoothie'	@tarif
+1473	'1 tbsp peanut butter'	@tarif
+1474	'1 tbsp oats'	@tarif
+1475	'Cinnamon'	@tarif
+1476	'Blend everything for thirty seconds and drink it cold.'	@tarif
+1477	'Pumpkin Seed Mix'	@tarif
+1478	'30 g pumpkin seeds'	@tarif
+1479	'20 g sunflower seeds'	@tarif
+1480	'20 g raisins'	@tarif
+1481	'10 g dark chocolate'	@tarif
+1482	'Mix and keep a portion in a jar for the day.'	@tarif
+1483	'Hummus and Veggies'	@tarif
+1484	'1 cup hummus'	@tarif
+1485	'Carrot, cucumber, pepper'	@tarif
+1486	'Paprika'	@tarif
+1487	'Spread the hummus, dust with paprika and dip the raw vegetables.'	@tarif
+1488	'Cottage Cheese and Fruit'	@tarif
+1489	'150 g cottage cheese'	@tarif
+1490	'Strawberries'	@tarif
+1491	'10 g walnuts'	@tarif
+1492	'Spoon the fruit over the cheese, add honey and walnuts.'	@tarif
+1493	'Dark Chocolate and Almonds'	@tarif
+1494	'20 g dark chocolate (70%)'	@tarif
+1495	'Eat together, slowly. Magnesium without the sugar crash.'	@tarif
+1496	'Boiled Eggs'	@tarif
+1497	'Cumin (optional)'	@tarif
+1498	'Boil eight minutes for a firm yolk, cool under water and season.'	@tarif
+1499	'Kefir Oat Cup'	@tarif
+1500	'1 cup kefir'	@tarif
+1501	'3 tbsp oats'	@tarif
+1502	'1 tsp honey'	@tarif
+1503	'Stir the oats into the kefir and rest it ten minutes so they soften.'	@tarif
+1504	'What is Growth Hormone?'	@makale
+1505	'Meet Your Growth Engine: HGH'	@makale
+1506	'Human Growth Hormone (HGH) is a small protein produced by the pituitary gland at the base of your brain. HGH is the single most important hormone for increasing your height during childhood and adolescence. It tells your bones, muscles, and organs to grow.'	@makale
+1507	'How the Pituitary Gland Works'	@makale
+1508	'The pituitary gland releases HGH in pulses throughout the day, but the largest bursts happen during deep sleep and right after intense exercise. The hypothalamus controls these pulses using GHRH (stimulates HGH) and somatostatin (suppresses HGH).'	@makale
+1509	'When Does HGH Peak?'	@makale
+1510	'HGH levels are highest during puberty. For boys, the peak typically occurs between ages 13–15; for girls, between ages 11–13. After the growth-spurt years, HGH production gradually declines by about 14% per decade after age 20.'	@makale
+1511	'How to Boost HGH Naturally'	@makale
+1512	'1. Sleep 8–10 hours every night (deep sleep = biggest HGH pulses).\n2. Exercise intensely — sprints and resistance training trigger large HGH releases.\n3. Eat enough protein — arginine and ornithine stimulate HGH.\n4. Avoid sugar spikes before bed — high blood sugar suppresses HGH release during sleep.'	@makale
+1513	'What Lowers HGH?'	@makale
+1514	'• Chronic sleep deprivation.\n• Excess body fat, especially around the belly.\n• High sugar and processed food intake.\n• Chronic stress (raises cortisol, suppresses HGH).\n• Sedentary lifestyle with little physical activity.'	@makale
+1515	'references'	@makale
+1516	'Veldhuis JD et al. J Neuroendocrinol. 2012;24(12):1365-71.'	@makale
+1517	'Takahashi Y et al. J Clin Invest. 1968;47(9):2079-90.'	@makale
+1518	'Wideman L et al. Sports Med. 2002;32(15):987-1004.'	@makale
+1519	'relatedRoutineIds'	@makale
+1520	'morning_stretch'	@makale
+1521	'quality_sleep'	@makale
+1522	'How Do Growth Plates Work?'	@makale
+1523	'What Are Growth Plates?'	@makale
+1524	'Growth plates (epiphyseal plates) are thin layers of cartilage located near the ends of your long bones. These plates are the only areas where new bone tissue is added to increase length. As long as they remain open (unfused), you can still grow taller.'	@makale
+1525	'How Bones Get Longer'	@makale
+1526	'Inside each growth plate, chondrocytes constantly divide. New cartilage cells push older ones toward the bone shaft, where they are replaced by hard bone tissue through ossification. This cycle makes your legs and spine longer over time.'	@makale
+1527	'When Do Growth Plates Close?'	@makale
+1528	'Growth plate closure is triggered mainly by sex hormones:\n\n• Girls: plates begin fusing around age 14–16.\n• Boys: plates begin fusing around age 16–18.\n• Some plates may not fully close until age 25.\n\nA hand/wrist X-ray (bone age test) can show remaining potential.'	@makale
+1529	'Factors That Affect Plate Closure'	@makale
+1530	'• Early puberty → earlier closure (less total growth time).\n• Malnutrition → delayed closure but also slower growth rate.\n• Obesity → higher estrogen can accelerate closure.\n• Adequate nutrition and sleep maintain healthy plate activity.'	@makale
+1531	'Nilsson O et al. Horm Res. 2005;64(4):157-65.'	@makale
+1532	'Weise M et al. PNAS. 2001;98(12):6871-6.'	@makale
+1533	'protein'	@makale
+1534	'Sleep & Growth: The Science'	@makale
+1535	'Why Sleep Is Non-Negotiable'	@makale
+1536	'Up to 75% of daily growth hormone is released during sleep. No amount of exercise or nutrition can fully compensate for poor sleep. Your body literally builds bone and repairs tissue while you are asleep.'	@makale
+1537	'Sleep Cycles and GH Release'	@makale
+1538	'A typical night contains 4–6 sleep cycles of about 90 minutes each. The largest HGH pulses occur during stage 3 deep sleep, especially in the first 1–2 cycles. Going to bed late or waking frequently means missing these critical pulses.'	@makale
+1539	'How Much Sleep Do You Need?'	@makale
+1540	'• Ages 6–12: 9–12 hours per night.\n• Ages 13–15: 9–10 hours per night.\n• Ages 16–18: 8–10 hours per night.\n• Ages 19–25: 7–9 hours per night.\n\nAim for the higher end if you are actively growing.'	@makale
+1541	'Tips for Better Sleep'	@makale
+1542	'1. Go to bed and wake at the same time every day.\n2. Stop screens 30 minutes before bed (blue light suppresses melatonin).\n3. Keep your room cool (18–20 °C) and dark.\n4. Avoid caffeine after 2 PM and heavy meals 2 hours before bed.\n5. Light stretching before bed helps relax your body.'	@makale
+1543	'Van Cauter E, Plat L. J Pediatr. 1996;128(5):S32-7.'	@makale
+1544	'Paruthi S et al. J Clin Sleep Med. 2016;12(6):785-786.'	@makale
+1545	'Nutrition for Maximum Growth'	@makale
+1546	'Why Diet Matters for Height'	@makale
+1547	'Genetics set your height potential, but nutrition determines whether you reach it. Improved nutrition over the past century has increased average height by up to 10 cm in many countries.'	@makale
+1548	'Calcium — The Bone Builder'	@makale
+1549	'Calcium makes up about 70% of bone tissue. During peak growth years, you need 1,000–1,300 mg daily. Top sources: milk, yogurt, cheese, broccoli, almonds. Pair with vitamin D for best absorption.'	@makale
+1550	'Protein — The Growth Fuel'	@makale
+1551	'Teenagers need about 1.0–1.5 g of protein per kg of body weight daily. Arginine especially stimulates HGH secretion. Great sources: eggs, chicken, fish, lean beef, lentils, Greek yogurt, tofu.'	@makale
+1552	'Key Vitamins and Minerals'	@makale
+1553	'• Vitamin D: 600–1,000 IU daily for calcium absorption.\n• Zinc: 8–11 mg/day for cell division and growth.\n• Vitamin A: Supports bone remodeling (carrots, sweet potatoes).\n• Iron: 8–15 mg/day, carries oxygen to growing tissues.\n• Phosphorus & Magnesium: Mineralize bone with calcium.'	@makale
+1554	'What to Avoid'	@makale
+1555	'• Excess sugar and soda — leaches calcium and suppresses HGH.\n• Extreme dieting — stunts growth.\n• Too much caffeine — interferes with calcium absorption.\n• Highly processed food — low in micronutrients.'	@makale
+1556	'Golden NH et al. Pediatrics. 2014;134(4):e1229-43.'	@makale
+1557	'Prentice A. Public Health Nutr. 2004;7(1A):227-243.'	@makale
+1558	'Exercise & Height: The Science'	@makale
+1559	'Can Exercise Make You Taller?'	@makale
+1560	'Exercise alone cannot change your genetic height ceiling, but it helps you reach your full potential. Physical activity stimulates HGH release, strengthens bones, and improves posture.'	@makale
+1561	'Impact Exercise and Growth Plates'	@makale
+1562	'Running, jumping, and basketball create mechanical stress on growth plates, stimulating chondrocyte activity and encouraging more bone growth. Athletes in jumping sports tend to have greater bone mineral density.'	@makale
+1563	'Best Exercises for Growth'	@makale
+1564	'1. Jumping: jump rope, box jumps — stimulates leg growth plates.\n2. Sprinting: triggers large HGH releases.\n3. Swimming: full-body stretch with low impact.\n4. Hanging & pull-ups: decompress the spine.\n5. Yoga/dynamic stretching: improve posture.\n6. Moderate resistance training: supports bone growth.'	@makale
+1565	'HGH Response to Exercise'	@makale
+1566	'High-intensity exercise can raise HGH by 300–500% for 1–2 hours post-workout. Key factors:\n\n• Intensity > 70% of max effort.\n• Duration of at least 10–20 minutes.\n• Rest 60–90 seconds between sets.'	@makale
+1567	'Godfrey RJ et al. Sports Med. 2003;33(8):599-613.'	@makale
+1568	'Behringer M et al. Pediatrics. 2014;133(5):e1121.'	@makale
+1569	'posture_check'	@makale
+1570	'Posture & Hidden Centimeters'	@makale
+1571	'How Posture Affects Your Height'	@makale
+1572	'Poor posture can make you appear 2–5 cm shorter than your actual skeletal height. Rounded shoulders and forward head position compress your spine. Standing properly can instantly "add" centimeters to your measured height.'	@makale
+1573	'Spinal Compression During the Day'	@makale
+1574	'Gravity compresses the discs between your vertebrae throughout the day. You are tallest in the morning and shortest in the evening — the difference can be 1.5–2.5 cm. Poor posture and weak core muscles make it worse.'	@makale
+1575	'Decompression Exercises'	@makale
+1576	"1. Dead hang (30–60 sec) — stretch the spine with gravity.\n2. Cat-cow stretch — arch and round your back on all fours.\n3. Cobra stretch — push chest up from face-down position.\n4. Child's pose — kneel and reach forward.\n5. Wall angels — strengthen postural muscles."	@makale
+1577	'Long-Term Posture Habits'	@makale
+1578	'• Ergonomic desk setup — screen at eye level.\n• 2-minute posture break every 30 minutes of sitting.\n• Strengthen core and back (planks, rows).\n• Imagine a string pulling the top of your head upward.\n• Sleep on your back with a thin pillow.'	@makale
+1579	'Kim D et al. J Phys Ther Sci. 2015;27(6):1791-4.'	@makale
+1580	'Reilly T et al. Ergonomics. 1984;27(1):11-16.'	@makale
+1581	'Height Growth: Myths vs Facts'	@makale
+1582	'Myth: "Genetics Is Everything"'	@makale
+1583	'FACT: Genetics accounts for 60–80% of final height. The remaining 20–40% depends on nutrition, sleep, and exercise. In South Korea and the Netherlands, average height rose 10–15 cm in just a few generations with improved nutrition.'	@makale
+1584	'Myth: "Stretching Makes You Permanently Taller"'	@makale
+1585	'FACT: Stretching improves posture and reduces spinal compression, which can make you measure 1–3 cm taller. But it does not lengthen bones. Gains come from posture correction, not bone growth.'	@makale
+1586	'Myth: "Milk Alone Makes You Tall"'	@makale
+1587	'FACT: Milk provides calcium, protein, and vitamin D — all great. But you also need zinc, vitamin A, iron, and phosphorus. Growth requires a full team of nutrients, not a single food.'	@makale
+1588	'Myth: "You Stop Growing at 18"'	@makale
+1589	'FACT: Most people finish growing by 18, but some — especially late-puberty males — continue until age 20–22. Growth plate closure varies. A bone age X-ray can reveal remaining potential.'	@makale
+1590	'Myth: "Weights Stunt Teen Growth"'	@makale
+1591	'FACT: Properly supervised resistance training is safe for teens and supports growth by increasing HGH and strengthening bones. The myth comes from rare injuries caused by improper heavy lifting.'	@makale
+1592	'Silventoinen K. J Biosoc Sci. 2003;35(2):263-85.'	@makale
+1593	'Faigenbaum AD et al. J Strength Cond Res. 2009;23(5):S60-79.'	@makale
+1594	'Maximize Your Growth Window'	@makale
+1595	'Understanding Growth Spurts'	@makale
+1596	'Height growth happens in bursts. Two major growth spurts:\n\n1. Infancy to age 2 (~25 cm in year one).\n2. Puberty (girls: ~8–10 cm/year peak; boys: ~10–12 cm/year).\n\nBetween spurts, children grow about 5–6 cm per year.'	@makale
+1597	'Puberty Timing Matters'	@makale
+1598	'Early bloomers grow fast but stop sooner. Late bloomers grow slower initially but often end up taller with more years of growth. If friends are taller now, you may not have hit your peak spurt yet — and may ultimately grow more.'	@makale
+1599	'What to Do at Each Age'	@makale
+1600	'Ages 8–12: Build the foundation.\n• Balanced diet with calcium and protein. 10+ hours sleep.\n\nAges 13–16: The critical window.\n• Prioritize 9+ hours sleep. Sprint and jump exercises.\n• 1,300 mg calcium, 1.2–1.5 g/kg protein daily.\n\nAges 17–20: Final opportunity.\n• Excellent nutrition, sleep, posture exercises.'	@makale
+1601	'Signs a Growth Spurt Is Coming'	@makale
+1602	'• Shoe size increases before height.\n• Hands and feet seem disproportionately large.\n• Increased appetite and hunger.\n• Growing pains (aching legs at night).\n• Rapid changes in clothing fit.\n\nWhen you notice these signs, double down on sleep and nutrition.'	@makale
+1603	'Tanner JM. Growth at Adolescence. Blackwell, 1962.'	@makale
+1604	'Rogol AD et al. J Adolesc Health. 2002;31(6):192-200.'	@makale
+1605	'Vitamin A'	@besin
+1606	'Iron'	@besin
+1607	'Phosphorus'	@besin
+1608	'Magnesium'	@besin
+1609	'L-Arginine'	@besin
+1610	"Calcium is the primary structural mineral in bones and teeth. About 99% of your body's calcium is stored in your skeleton. During growth spurts, your bones need large amounts of calcium to build new bone tissue. Insufficient calcium forces the body to pull from existing bone, weakening your skeleton."	@besin
+1611	'Protein supplies the amino acids that build and repair every tissue in your body — bones, muscles, cartilage, and skin. During adolescence, protein needs increase significantly to support rapid growth. Amino acids like arginine and lysine also directly stimulate growth hormone release.'	@besin
+1612	'Zinc is essential for cell division, DNA synthesis, and immune function — all critical during growth. Zinc deficiency is one of the most common causes of growth retardation worldwide. It also plays a role in growth hormone signaling and bone mineralization.'	@besin
+1613	'Vitamin D is critical for calcium absorption — without it, your body absorbs only 10-15% of dietary calcium (vs. 30-40% with adequate vitamin D). It also directly influences growth plate chondrocyte activity and bone mineralization. Many teens are deficient, especially those who spend most of their time indoors.'	@besin
+1614	'Vitamin A plays a key role in bone remodeling — the process where old bone is broken down and replaced with new, stronger tissue. It is also essential for growth plate function and cell differentiation. Both deficiency and excess can impair growth, so balance is important.'	@besin
+1615	'Iron carries oxygen in your blood to every cell in your body, including growing bone and muscle tissue. During puberty, iron needs increase sharply — especially for girls after the onset of menstruation. Iron deficiency anemia is linked to stunted growth and delayed development.'	@besin
+1616	'Phosphorus is the second most abundant mineral in your body after calcium, and about 85% of it is in your bones and teeth. It works together with calcium to form hydroxyapatite, the mineral crystal that gives bones their hardness and strength. It is also essential for energy production (ATP) in growing cells.'	@besin
+1617	'Magnesium is involved in over 300 enzymatic reactions, including bone formation and calcium metabolism. It helps convert vitamin D into its active form, which is needed for calcium absorption. Magnesium deficiency can impair bone growth and reduce bone density. It also supports muscle relaxation and sleep quality.'	@besin
+1618	'L-Arginine is an amino acid that directly stimulates the release of growth hormone from the pituitary gland. It is also a precursor to nitric oxide, which improves blood flow to growing tissues. Studies show that arginine supplementation can increase HGH secretion, especially when combined with exercise.'	@besin
+1619	'Milk (1 cup / 240 ml)'	@besin
+1620	'Yogurt (1 cup / 245 g)'	@besin
+1621	'Cheddar cheese (30 g)'	@besin
+1622	'Sardines with bones (85 g)'	@besin
+1623	'Fortified orange juice (1 cup)'	@besin
+1624	'Chicken breast (100 g)'	@besin
+1625	'Eggs (2 large)'	@besin
+1626	'Greek yogurt (170 g)'	@besin
+1627	'Lentils, cooked (1 cup)'	@besin
+1628	'Salmon fillet (100 g)'	@besin
+1629	'Oysters (6 medium)'	@besin
+1630	'Beef steak (100 g)'	@besin
+1631	'Pumpkin seeds (30 g)'	@besin
+1632	'Chickpeas, cooked (1 cup)'	@besin
+1633	'Cashews (30 g)'	@besin
+1634	'Salmon (100 g)'	@besin
+1635	'Fortified milk (1 cup)'	@besin
+1636	'Egg yolk (1 large)'	@besin
+1637	'Fortified cereal (1 serving)'	@besin
+1638	'Sunlight (15 min, midday)'	@besin
+1639	'Sweet potato (1 medium)'	@besin
+1640	'Carrots (1 medium)'	@besin
+1641	'Spinach, cooked (1/2 cup)'	@besin
+1642	'Beef liver (85 g)'	@besin
+1643	'Red bell pepper (1 medium)'	@besin
+1644	'Dark chocolate (30 g)'	@besin
+1645	'Milk (1 cup)'	@besin
+1646	'Sunflower seeds (30 g)'	@besin
+1647	'Almonds (30 g)'	@besin
+1648	'Banana (1 medium)'	@besin
+1649	'Turkey breast (100 g)'	@besin
+1650	'Soybeans, cooked (1 cup)'	@besin
+1651	'Peanuts (30 g)'	@besin
+1652	'Whole Milk'	@besin
+1653	'Greek Yogurt'	@besin
+1654	'Cheddar Cheese'	@besin
+1655	'Cottage Cheese'	@besin
+1656	'Mozzarella'	@besin
+1657	'Chicken Breast'	@besin
+1658	'Turkey Breast'	@besin
+1659	'Beef Steak (Sirloin)'	@besin
+1660	'Lean Ground Beef'	@besin
+1661	'Lamb Chop'	@besin
+1662	'Beef Liver'	@besin
+1663	'Salmon'	@besin
+1664	'Sardines (canned)'	@besin
+1665	'Tuna (canned in water)'	@besin
+1666	'Shrimp'	@besin
+1667	'Mackerel'	@besin
+1668	'Whole Egg'	@besin
+1669	'Lentils (cooked)'	@besin
+1670	'Chickpeas (cooked)'	@besin
+1671	'Black Beans (cooked)'	@besin
+1672	'Soybeans (cooked)'	@besin
+1673	'Tofu (firm)'	@besin
+1674	'Spinach (cooked)'	@besin
+1675	'Kale (cooked)'	@besin
+1676	'Sweet Potato'	@besin
+1677	'Carrots'	@besin
+1678	'Red Bell Pepper'	@besin
+1679	'Edamame'	@besin
+1680	'Banana'	@besin
+1681	'Orange'	@besin
+1682	'Blueberries'	@besin
+1683	'Kiwi'	@besin
+1684	'Oats (dry)'	@besin
+1685	'Quinoa (cooked)'	@besin
+1686	'Brown Rice (cooked)'	@besin
+1687	'Whole Wheat Bread'	@besin
+1688	'Almonds'	@besin
+1689	'Pumpkin Seeds'	@besin
+1690	'Peanuts'	@besin
+1691	'Cashews'	@besin
+1692	'Sunflower Seeds'	@besin
+1693	'Chia Seeds'	@besin
+1694	'Walnuts'	@besin

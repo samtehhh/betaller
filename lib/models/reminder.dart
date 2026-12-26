@@ -1,3 +1,5 @@
+import '../utils/saat.dart';
+
 /// A reminder the user controls: one of the built-in categories, or one they
 /// created themselves.
 class Reminder {
@@ -32,8 +34,7 @@ class Reminder {
   bool get isCustom => category == 'custom';
   bool get isDaily => weekdays.isEmpty || weekdays.length == 7;
 
-  String get timeLabel =>
-      '${hour.toString().padLeft(2, '0')}:${minute.toString().padLeft(2, '0')}';
+  String get timeLabel => saatGoster(hour * 60 + minute);
 
   Reminder copyWith({
     bool? enabled,

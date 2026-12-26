@@ -30,5 +30,6 @@ String dateLocaleFor(Locale app, List<Locale> deviceLocales) {
     if (DateFormat.localeExists(full)) return full;
     break;
   }
-  return app.languageCode;
+  // Traditional Chinese without a region writes weekdays the Taiwan way (週一).
+  return app.scriptCode == 'Hant' ? 'zh_TW' : app.languageCode;
 }

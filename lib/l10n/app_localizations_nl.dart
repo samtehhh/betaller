@@ -29,7 +29,7 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get disciplineCompleteDay => 'Rond de dag af';
+  String get disciplineCompleteDay => 'Dag afronden';
 
   @override
   String disciplineDayN(int n) {
@@ -201,7 +201,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get analysisSubtitle =>
-      'Krijg voorspellingen op basis van eerdere lengtes + gewoontes';
+      'Voorspelling op basis van eerdere lengtes en gewoontes';
 
   @override
   String get dailyRoutines => 'Dagelijkse routines';
@@ -396,7 +396,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get noMeasurements =>
-      'Nog geen lengtemetingen. Voeg je eerste toe voor nauwkeurige voorspellingen.';
+      'Nog geen metingen. Voeg je eerste toe voor een betere voorspelling.';
 
   @override
   String fewMeasurements(int count) {
@@ -410,7 +410,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get keepMeasuring =>
-      'Blijf metingen toevoegen. Elk nieuw meetpunt verbetert de voorspellingen.';
+      'Blijf meten. Elke nieuwe meting maakt je voorspelling beter.';
 
   @override
   String get heightPrediction => 'Lengtevoorspelling';
@@ -457,7 +457,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String growthRate(String rating) {
-    return 'Groeitempo: $rating';
+    return 'Groeisnelheid: $rating';
   }
 
   @override
@@ -557,7 +557,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get all => 'Alle';
 
   @override
-  String get exercise => 'Oefening';
+  String get exercise => 'Training';
 
   @override
   String get posture => 'Houding';
@@ -763,22 +763,22 @@ class AppLocalizationsNl extends AppLocalizations {
   String get bestStreakLabel => 'Langste reeks';
 
   @override
-  String get achievementLabel => 'Prestatie';
+  String get achievementLabel => 'Badge';
 
   @override
-  String get achievements => 'Prestaties';
+  String get achievements => 'Badges';
 
   @override
-  String get achievementUnlockedTitle => '🏆 Prestatie ontgrendeld!';
+  String get achievementUnlockedTitle => '🏆 Badge verdiend!';
 
   @override
   String get reminderTapHint => 'Tik erop om de tijd en dagen te wijzigen';
 
   @override
-  String get earned => 'Behaald!';
+  String get earned => 'Verdiend!';
 
   @override
-  String get notEarned => 'Nog niet behaald';
+  String get notEarned => 'Nog niet verdiend';
 
   @override
   String get ok => 'OK';
@@ -839,7 +839,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get habitsInfo =>
-      'Je leefstijl heeft direct invloed op de voorspellingen.';
+      'Je leefstijl heeft direct invloed op je voorspelling.';
 
   @override
   String get weeklyExercise => 'Wekelijkse beweging';
@@ -961,7 +961,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tipVitaminD =>
-      'Elke dag 15 minuten zon verhoogt de aanmaak van vitamine D. Vitamine D is essentieel voor de opname van calcium.';
+      'Elke dag 15 minuten zon helpt je lichaam vitamine D te maken. Zonder vitamine D neem je calcium slecht op.';
 
   @override
   String get tipBarHanging =>
@@ -1081,7 +1081,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Korte sprints met herstelwandelingen verbeteren je conditie en beenkracht.';
 
   @override
-  String get routineHiitWorkout => 'HIIT-workout';
+  String get routineHiitWorkout => 'HIIT-training';
 
   @override
   String get routineHiitWorkoutDesc =>
@@ -1186,7 +1186,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Je schouders openen corrigeert een voorovergebogen houding en kan je er 1-2 cm langer laten uitzien.';
 
   @override
-  String get achieveCommitment => 'Toewijding';
+  String get achieveCommitment => 'Volle inzet';
 
   @override
   String get achieveCommitmentDesc =>
@@ -1247,7 +1247,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get achieveThreeMeasuresDesc => 'Leg 3 lengtemetingen vast';
 
   @override
-  String get achieveFiveMeasures => 'Vaste tracker';
+  String get achieveFiveMeasures => 'Regelmatig gemeten';
 
   @override
   String get achieveFiveMeasuresDesc => 'Leg 5 lengtemetingen vast';
@@ -1570,7 +1570,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get categoryNutrition => 'Voeding';
 
   @override
-  String get categoryExercise => 'Oefening';
+  String get categoryExercise => 'Training';
 
   @override
   String get categorySleep => 'Slaap';
@@ -1594,14 +1594,14 @@ class AppLocalizationsNl extends AppLocalizations {
   String get sectionNutrients => 'Voedingsstoffen';
 
   @override
-  String get sectionFoods => 'Producten';
+  String get sectionFoods => 'Eten';
 
   @override
   String get sectionSupplements => 'Supplementen';
 
   @override
   String todaysPlan(String day) {
-    return 'Plan van vandaag — $day';
+    return 'Plan van vandaag: $day';
   }
 
   @override
@@ -1634,7 +1634,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String agePrefix(String range) {
-    return 'Leeftijd $range';
+    return '$range jaar';
   }
 
   @override
@@ -1765,7 +1765,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get featureProgress => 'Voortgang en metingen';
 
   @override
-  String get featureAchievements => 'Prestaties en reeksen';
+  String get featureAchievements => 'Badges en reeksen';
 
   @override
   String get planMonthly => 'Maandelijks';
@@ -1839,7 +1839,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get levelImmortal => 'Onsterfelijk';
 
   @override
-  String get levelTranscendent => 'Transcendent';
+  String get levelTranscendent => 'Buitenaards';
 
   @override
   String get levelUltimate => 'Ultiem';
@@ -2038,7 +2038,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get quickRecipes => 'Recepten';
 
   @override
-  String get wellnessTitle => 'Welzijnstracker';
+  String get wellnessTitle => 'Welzijnslog';
 
   @override
   String get wellnessHeader => 'WELZIJN';
@@ -2238,7 +2238,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get postureCoachHeader => 'HOUDINGSCOACH';
 
   @override
-  String get postureCoachSubtitle => 'Check jezelf met een foto van opzij';
+  String get postureCoachSubtitle => 'Houdingscheck met een foto van opzij';
 
   @override
   String get latestScore => 'LAATSTE SCORE';
@@ -2298,7 +2298,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get postureChinTucksDesc =>
-      'Corrigeert een naar voren hangend hoofd — 3×10 herhalingen.';
+      'Corrigeert een naar voren hangend hoofd. 3×10 herhalingen.';
 
   @override
   String get postureDeadbug => 'Dead bug';
@@ -2417,7 +2417,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get animHintFullBodyStretch =>
-      'Wakker worden met een full-body stretch';
+      'Je hele lichaam uitrekken na het opstaan';
 
   @override
   String get animHintSpinalExtension => 'Rugstrekking';
@@ -2432,7 +2432,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get animHintFullBodyMotion => 'Volledige beweging';
 
   @override
-  String get animHintPosteriorChain => 'Stretch voor de achterkant';
+  String get animHintPosteriorChain => 'Stretch voor rug en hamstrings';
 
   @override
   String get animHintMuscleGrowth => 'Brandstof voor spiergroei';
@@ -2489,7 +2489,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get animHintSleepOpt => 'Slaapoptimalisatie';
 
   @override
-  String get animHintExercise => 'Oefening';
+  String get animHintExercise => 'Training';
 
   @override
   String get formMorningStretch =>
@@ -2825,7 +2825,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get diffAdvanced => 'Gevorderd';
 
   @override
-  String get catExercise => 'Oefening';
+  String get catExercise => 'Training';
 
   @override
   String get catNutrition => 'Voeding';
@@ -2896,12 +2896,12 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String routineProteinAmountDesc(int grams) {
-    return 'Eet vandaag minstens $grams g eiwit — berekend op basis van je gewicht.';
+    return 'Eet vandaag minstens $grams g eiwit, berekend op basis van je gewicht.';
   }
 
   @override
   String routineWaterAmountDesc(String liters) {
-    return 'Drink vandaag minstens $liters L water — berekend op basis van je gewicht.';
+    return 'Drink vandaag minstens $liters L water, berekend op basis van je gewicht.';
   }
 
   @override
@@ -2911,7 +2911,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String routineVitaminDAmountDesc(int iu) {
-    return 'Neem vandaag $iu IU vitamine D — uit zonlicht, voeding of een supplement.';
+    return 'Neem vandaag $iu IE vitamine D, uit zonlicht, voeding of een supplement.';
   }
 
   @override
@@ -2930,7 +2930,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get supplementVitaminDName => 'Vitamine D3';
 
   @override
-  String get supplementVitaminDDose => '3.000 IU';
+  String get supplementVitaminDDose => '3.000 IE';
 
   @override
   String get supplementVitaminDBenefit =>
@@ -3146,16 +3146,16 @@ class AppLocalizationsNl extends AppLocalizations {
   String get exploreLabel => 'ONTDEKKEN';
 
   @override
-  String get explorePosture => 'Houdingsanalyse';
+  String get explorePosture => 'Houdingscheck';
 
   @override
-  String get explorePostureSub => 'Houdingsanalyse en tips om te corrigeren';
+  String get explorePostureSub => 'Houdingscheck en tips om te corrigeren';
 
   @override
   String get explorePhotos => 'Voortgangsfoto\'s';
 
   @override
-  String get explorePhotosSub => 'Volg je transformatie met foto\'s';
+  String get explorePhotosSub => 'Volg je verandering met foto\'s';
 
   @override
   String get exploreNutrition => 'Voeding';
@@ -3182,7 +3182,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get educationTitle => 'De wetenschap\nvan lengtegroei';
 
   @override
-  String get educationSubtitle => 'Expertcontent, onderzoek en gidsen';
+  String get educationSubtitle => 'Kennis van experts, onderzoek en gidsen';
 
   @override
   String get aiAnalysisLabel => 'GROEIANALYSE';
@@ -3362,7 +3362,7 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get paywallStat1 => 'cm — je potentieel is vergrendeld';
+  String get paywallStat1 => 'cm, je potentieel is vergrendeld';
 
   @override
   String get paywallTitle1 => 'Hoeveel cm\nkun je groeien?';
@@ -3384,11 +3384,10 @@ class AppLocalizationsNl extends AppLocalizations {
   String get paywallTitle2 => 'Je plan\nstaat klaar';
 
   @override
-  String get paywallBullet2a =>
-      'Elke ochtend 8 minuten — gemaakt voor je wervelkolom';
+  String get paywallBullet2a => 'Elke ochtend 8 minuten voor je wervelkolom';
 
   @override
-  String get paywallBullet2b => 'Slaap, voeding, water — alles bijgehouden';
+  String get paywallBullet2b => 'Slaap, voeding, water: alles bijgehouden';
 
   @override
   String get paywallBullet2c =>
@@ -3402,29 +3401,29 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get paywallBullet3a =>
-      'Maandelijkse metingen — zie je groei met eigen ogen';
+      'Maandelijkse metingen: zie je groei met eigen ogen';
 
   @override
-  String get paywallBullet3b => 'Win direct 2 cm met de houdingsanalyse';
+  String get paywallBullet3b => 'Win direct 2 cm met de houdingscheck';
 
   @override
-  String get paywallBullet3c => 'Voortgangsfoto\'s — je gaat het verschil zien';
+  String get paywallBullet3c => 'Voortgangsfoto\'s: je gaat het verschil zien';
 
   @override
-  String get paywallStat4 => 'dagprogramma — level up';
+  String get paywallStat4 => 'dagprogramma, level voor level';
 
   @override
   String get paywallTitle4 => 'Elke dag\nsterker';
 
   @override
   String get paywallBullet4a =>
-      'Verdien XP, ontgrendel levels — gewoontes worden een game';
+      'Verdien XP, ontgrendel levels: gewoontes worden een game';
 
   @override
   String get paywallBullet4b => 'Wie zijn doel bereikte, begon hier';
 
   @override
-  String get paywallBullet4c => 'Begin nu — eerste week gratis';
+  String get paywallBullet4c => 'Begin nu, eerste week gratis';
 
   @override
   String get paywallRestore => 'Geen eerdere aankoop gevonden';
@@ -3627,14 +3626,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tourProgressPhotosDesc =>
-      'Volg je transformatie in beeld met foto\'s die je regelmatig maakt.';
+      'Volg je verandering met foto\'s die je regelmatig maakt.';
 
   @override
-  String get tourProgressPostureTitle => 'Houdingsanalyse';
+  String get tourProgressPostureTitle => 'Houdingscheck';
 
   @override
   String get tourProgressPostureDesc =>
-      'Laat je houding analyseren met een foto en ontdek waar je aan moet werken.';
+      'Check je houding met een foto en ontdek waar je aan moet werken.';
 
   @override
   String get tourAnalysisScoreTitle => 'Je BeTaller-score';
@@ -3711,14 +3710,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tourPlanProgramHeaderDesc =>
-      'Zie in deze ring je totale voortgang, je huidige niveau en dag.';
+      'Zie in deze ring je totale voortgang, je huidige level en dag.';
 
   @override
-  String get tourPlanProgramLevelsTitle => 'Niveaus';
+  String get tourPlanProgramLevelsTitle => 'Levels';
 
   @override
   String get tourPlanProgramLevelsDesc =>
-      'Zie op welk van de 10 niveaus je zit en welke nog vergrendeld zijn.';
+      'Zie op welk van de 10 levels je zit en welke nog vergrendeld zijn.';
 
   @override
   String get tourPlanNutritionHeaderTitle => 'Je voedingsvoortgang';
@@ -3886,7 +3885,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String resultGrowthLeft(String amount) {
-    return 'Geschatte groei nog te gaan: $amount';
+    return 'Nog te groeien (schatting): $amount';
   }
 
   @override
@@ -4005,7 +4004,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get heightPotentialFading => 'De feiten over je';
 
   @override
-  String get fadingAway => 'lengtepotentieel..';
+  String get fadingAway => 'lengtepotentieel';
 
   @override
   String get painHookDesc =>
@@ -4104,7 +4103,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get whiteCaucasian => 'Wit / Europees';
 
   @override
-  String get blackAfricanAmerican => 'Zwart / Afrikaans';
+  String get blackAfricanAmerican => 'Zwart / Afro-Amerikaans';
 
   @override
   String get hispanicLatino => 'Hispanic / Latino';
@@ -4447,7 +4446,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get paywallSlidePostureCaption =>
-      'Een foto van opzij, een snelle zelfcheck, een duidelijke routine.';
+      'Een foto van opzij, een snelle check, een duidelijke routine.';
 
   @override
   String paywallTrialHeadline(String days) {
@@ -4668,7 +4667,7 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get trophyContinue => 'Ga door';
+  String get trophyContinue => 'Doorgaan';
 
   @override
   String get guideSteps => 'Stap voor stap';
@@ -4788,7 +4787,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get anFMeasuring => 'Meten';
 
   @override
-  String get anFGrowth => 'Groeitempo';
+  String get anFGrowth => 'Groeisnelheid';
 
   @override
   String get anFHeadroom => 'Groeiruimte';
@@ -4862,12 +4861,12 @@ class AppLocalizationsNl extends AppLocalizations {
       other: '$days dagen',
       one: '$days dag',
     );
-    return 'Muurcheck $raw/90, $_temp0 geleden';
+    return 'Muurcheck $raw/100, $_temp0 geleden';
   }
 
   @override
   String anBPostureToday(int raw) {
-    return 'Muurcheck $raw/90, vandaag';
+    return 'Muurcheck $raw/100, vandaag';
   }
 
   @override
@@ -4897,11 +4896,11 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get anBGrowthNone =>
-      'Heeft twee metingen nodig met minstens 30 dagen ertussen.';
+      'Heeft twee metingen nodig met ongeveer zes maanden ertussen.';
 
   @override
   String get anBGrowthAdult =>
-      'Groeischijven sluiten meestal rond je 21e, dus groeitempo telt voor jou niet mee.';
+      'Groeischijven sluiten meestal rond je 21e, dus groeisnelheid telt voor jou niet mee.';
 
   @override
   String anBHeadroom(String cm) {
@@ -5219,7 +5218,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get pgHeadMeaning0 =>
-      'Je hoofd staat recht boven je schouders. Houd dat zo met een korte dagelijkse reset.';
+      'Je hoofd staat recht boven je schouders. Houd dat zo met een korte dagelijkse oefening.';
 
   @override
   String get pgHeadMeaning1 =>
@@ -5541,7 +5540,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String plDeleteRoutineQ(String name) {
-    return '\"$name\" verwijderen?';
+    return '“$name” verwijderen?';
   }
 
   @override
@@ -5577,7 +5576,7 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get plLastMove => 'Slotoefening';
+  String get plLastMove => 'Laatste oefening';
 
   @override
   String get plWorkoutComplete => 'Training voltooid';
@@ -5626,7 +5625,7 @@ class AppLocalizationsNl extends AppLocalizations {
       other: '$days dagen',
       one: '$days dag',
     );
-    return 'Nog $_temp0 tot niveau $level';
+    return 'Nog $_temp0 tot level $level';
   }
 
   @override
@@ -5635,11 +5634,11 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String plDayCompleteToast(int day) {
-    return 'Dag $day voltooid';
+    return 'Dag $day afgerond';
   }
 
   @override
-  String get plLevelWeek => 'Week van dit niveau';
+  String get plLevelWeek => 'Week van dit level';
 
   @override
   String get plProgressionTitle => 'Zo wordt het zwaarder';
@@ -5649,7 +5648,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String plLevelN(int n) {
-    return 'Niv. $n';
+    return 'Lv. $n';
   }
 
   @override
@@ -5657,7 +5656,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get plProgramPitch =>
-      '10 niveaus, één per week. Elk niveau voegt seconden toe aan je houdoefeningen, herhalingen aan je sprongen en een set als je er klaar voor bent.';
+      '10 levels, één per week. Elk level voegt seconden toe aan je houdoefeningen, herhalingen aan je sprongen en een set als je er klaar voor bent.';
 
   @override
   String plDayLocked(int day) {
@@ -5705,7 +5704,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String plCheckVitaminD(String iu) {
-    return 'Vitamine D $iu IU';
+    return 'Vitamine D $iu IE';
   }
 
   @override
@@ -5932,7 +5931,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Korte dagelijkse trainingen met video-uitleg.';
 
   @override
-  String get pwSlideProgramTitle => '70 dagen, 10 niveaus';
+  String get pwSlideProgramTitle => '70 dagen, 10 levels';
 
   @override
   String get pwSlideProgramCaption =>
@@ -6009,7 +6008,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get tv3ProgramDesc =>
-      'Elke dag een stap, verdeeld over 10 niveaus. Elke dag bouwt voort op de vorige.';
+      'Elke dag een stap, verdeeld over 10 levels. Elke dag bouwt voort op de vorige.';
 
   @override
   String get tv3NutritionTitle => 'Je dagdoelen';
@@ -6347,10 +6346,10 @@ class AppLocalizationsNl extends AppLocalizations {
       'Je doelen en maaltijden blijven hier staan om te lezen. Afvinken hoort bij Pro.';
 
   @override
-  String get ftPreviewTag => 'Preview';
+  String get ftPreviewTag => 'Voorproefje';
 
   @override
-  String get ftPreviewTitle => 'Dat was je preview';
+  String get ftPreviewTitle => 'Dat was je voorproefje';
 
   @override
   String get ftPreviewBody =>
@@ -6372,7 +6371,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get ftReportLockedBody =>
-      'Elke dag gescoord tegen je plan, je doelen, je lengte en één focuspunt voor volgende week.';
+      'Elke dag beoordeeld aan de hand van je plan, je doelen, je lengte en één focuspunt voor volgende week.';
 
   @override
   String get ftPhotosLockedTitle => 'Vergelijk deze twee';
@@ -6537,7 +6536,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get obEthnicityWhy =>
-      'Alleen gebruikt om de lengte te schatten van de ouder die je niet weet.';
+      'Alleen gebruikt om de onbekende lengte van je ouder te schatten.';
 
   @override
   String get resultNoParentNote =>
@@ -6582,11 +6581,11 @@ class AppLocalizationsNl extends AppLocalizations {
       'Geen grote betaling vooraf. Altijd op te zeggen in je Apple ID-instellingen.';
 
   @override
-  String get obBudgetAllTitle => 'Alles in één abonnement';
+  String get obBudgetAllTitle => 'Alles in één pakket';
 
   @override
   String get obBudgetAllDesc =>
-      'Workouts, slaap, voeding, houding en voortgangsrapporten.';
+      'Training, slaap, voeding, houding en voortgangsrapporten.';
 
   @override
   String get obRateTitle => 'BeTaller is gemaakt om je echt te helpen';
@@ -6729,7 +6728,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String nStreakHookTitle(int streak) {
-    return 'Je reeks van $streak dagen sterft vanavond';
+    return 'Je reeks van $streak dagen eindigt vanavond';
   }
 
   @override
@@ -6796,7 +6795,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get rsProgressTitle => 'Je sets en vooruitgang';
 
   @override
-  String get rsStageStart => 'Start';
+  String get rsStageStart => 'Begin';
 
   @override
   String get rsStageNow => 'Sterker';
@@ -6808,13 +6807,13 @@ class AppLocalizationsNl extends AppLocalizations {
   String get rsLevelLine => 'Sets, vooruitgang en sterker worden';
 
   @override
-  String get pwBuyWeekly => 'Weekplan starten';
+  String get pwBuyWeekly => 'Weekpakket starten';
 
   @override
-  String get pwBuyMonthly => 'Maandplan starten';
+  String get pwBuyMonthly => 'Maandpakket starten';
 
   @override
-  String get pwBuyLifetime => 'Levenslang kopen';
+  String get pwBuyLifetime => 'Levenslange toegang kopen';
 
   @override
   String get obGenderSub =>
@@ -6842,7 +6841,7 @@ class AppLocalizationsNl extends AppLocalizations {
       'Op deze leeftijd worden botten zelden nog langer. Je plan draait om houding: daar komen de centimeters terug die je door onderuitzakken verliest.';
 
   @override
-  String get obHwSub => 'De schatting begint bij je lengte van nu.';
+  String get obHwSub => 'De voorspelling begint bij je lengte van nu.';
 
   @override
   String get obFootSub =>
@@ -6954,15 +6953,15 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String obDaySleep(String time) {
-    return 'Je slaapherinnering van $time';
+    return 'Je slaapherinnering om $time';
   }
 
   @override
-  String get obDaySleepSub => 'De herinnering die je avontuur gaande houdt';
+  String get obDaySleepSub => 'Zodat je morgen genoeg energie hebt';
 
   @override
   String get obParentsSub =>
-      'Het grootste deel van je lengte komt van je ouders. Deze twee getallen zijn de basis van de schatting.';
+      'Het grootste deel van je lengte komt van je ouders. Deze twee getallen zijn de basis van je voorspelling.';
 
   @override
   String get obSleepSub =>
@@ -7114,14 +7113,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get nFw1Body =>
-      'De workout van vandaag is anders dan die van gisteren. Het kost maar een paar minuten.';
+      'De training van vandaag is anders dan die van gisteren. Hij duurt maar een paar minuten.';
 
   @override
-  String get nFw2Title => 'Je eerste reeksmedaille is dichtbij';
+  String get nFw2Title => 'Je eerste reeksbadge is dichtbij';
 
   @override
   String get nFw2Body =>
-      'Rond drie dagen op rij af en de medaille voor 3 dagen op rij gaat open.';
+      'Rond drie dagen op rij af en je krijgt de badge voor 3 dagen op rij.';
 
   @override
   String get nFw3Title => 'Meetdag';
@@ -7243,7 +7242,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get libHang => 'Hangen';
 
   @override
-  String get libStretch => 'Rekken';
+  String get libStretch => 'Stretchen';
 
   @override
   String get libStrength => 'Kracht';
@@ -7306,7 +7305,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get mgTip3 => 'Meet \'s ochtends. Overdag word je iets korter.';
 
   @override
-  String get mgLater => 'Ik kan vandaag niet meten';
+  String get mgLater => 'Vandaag kan ik niet meten';
 
   @override
   String get paTitle => 'Je planantwoorden';

@@ -1,1 +1,4 @@
 CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller आपकी प्रगति और पोस्चर की फ़ोटो लेने के लिए कैमरे का इस्तेमाल करता है।";
+NSPhotoLibraryUsageDescription = "BeTaller आपकी फ़ोटो लाइब्रेरी खोलता है ताकि आप प्रगति या पोस्चर की फ़ोटो चुन सकें।";
+NSPhotoLibraryAddUsageDescription = "BeTaller आपकी फ़ोटो लाइब्रेरी खोलता है ताकि आप प्रगति या पोस्चर की फ़ोटो चुन सकें।";

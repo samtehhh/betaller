@@ -1,7 +1,7 @@
 name: boyuzatma_app
 description: "BeTaller - Büyüme Potansiyelini Keşfet"
 publish_to: 'none'
-version: 1.7.7+38
+version: 1.8.0+143
 
 environment:
   sdk: ^3.10.3
@@ -46,7 +46,7 @@ flutter_launcher_icons:
   remove_alpha_ios: true
   ios_content_mode: scaleAspectFill
   adaptive_icon_foreground: "assets/icon.png"
-  adaptive_icon_background: "#0A0A14"
+  adaptive_icon_background: "#5B27C4"
 
 flutter:
   generate: true
@@ -63,6 +63,10 @@ flutter:
     # Before/after shots for the debug demo-data seeder, and for the paywall's
     # posture slide — which means they now ship, not just seed.
     - assets/demo/
+    # Yeni tasarım (lib/gokyuzu): gök, kişi, direk ve levha görselleri.
+    - assets/gokyuzu/
+    - assets/gokyuzu/hareket/
+    - assets/gokyuzu/yemek/
 
   fonts:
     - family: Inter
@@ -79,3 +83,7 @@ flutter:
           weight: 800
         - asset: assets/fonts/Inter-Black.ttf
           weight: 900
+    # Yeni tasarımın tek ailesi; ağırlık ve genişlik eksenli (SIL OFL 1.1).
+    - family: Archivo
+      fonts:
+        - asset: assets/fonts/Archivo.ttf

@@ -1,6 +1,8 @@
 // Education articles about height growth for the BeTaller app.
 // Returns localized articles based on language code.
 
+import '../gokyuzu/dil/ceviri.dart';
+
 List<Map<String, dynamic>> getEducationArticles(String languageCode) {
   switch (languageCode) {
     case 'tr':
@@ -23,8 +25,25 @@ List<Map<String, dynamic>> getEducationArticles(String languageCode) {
       return _articlesPl;
     case 'sv':
       return _articlesSv;
-    default:
+    case 'en':
       return _articlesEn;
+    default:
+      return [
+        for (final a in _articlesEn)
+          {
+            ...a,
+            'title': veriCevir(languageCode, a['title'] as String),
+            'sections': [
+              for (final s in a['sections'] as List)
+                {
+                  for (final e in (s as Map).entries)
+                    e.key as String: e.value is String
+                        ? veriCevir(languageCode, e.value as String)
+                        : e.value,
+                },
+            ],
+          },
+      ];
   }
 }
 
@@ -3075,7 +3094,7 @@ const List<Map<String, dynamic>> _articlesHi = [
   },
   {
     'id': 'article_growth_window',
-    'title': 'अपनी विकास खिड़की को अधिकतम करें',
+    'title': 'बढ़ने की उम्र का पूरा फ़ायदा उठाओ',
     'icon': '📈',
     'category': 'science',
     'sections': [

@@ -31,6 +31,7 @@ Map<String, dynamic> _blob({Map<String, dynamic> extra = const {}}) => {
   ],
   'journeyProgress': 3,
   'seenV3Tour': true,
+  'seenV4Tour': true,
   ...extra,
 };
 

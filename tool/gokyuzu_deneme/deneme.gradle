@@ -1,0 +1,17 @@
+// Yeni tasarımın deneme uygulamasını ayrı paket kimliğiyle derler; depodaki derleme dosyalarına dokunmaz.
+def klasor = buildscript.sourceFile.parentFile
+gradle.beforeProject { p ->
+    if (p.name != 'app') return
+    p.pluginManager.withPlugin('com.android.application') {
+        p.androidComponents.onVariants(p.androidComponents.selector().all()) { v ->
+            v.applicationId.set('com.samettondes.betaller.yeni')
+        }
+        ['release', 'profile'].each { tur ->
+            p.android.sourceSets.maybeCreate(tur).manifest.srcFile(new File(klasor, 'AndroidManifest.xml'))
+            p.android.sourceSets.maybeCreate(tur).res.srcDir(new File(klasor, 'res'))
+        }
+    }
+    p.tasks.configureEach { t ->
+        if (t.name =~ /GoogleServices|[Cc]rashlytics/) t.enabled = false
+    }
+}

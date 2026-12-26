@@ -1,0 +1,4 @@
+CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller menggunakan kamera untuk mengambil foto kemajuan dan postur anda.";
+NSPhotoLibraryUsageDescription = "BeTaller membuka galeri supaya anda boleh memilih foto kemajuan atau postur.";
+NSPhotoLibraryAddUsageDescription = "BeTaller membuka galeri supaya anda boleh memilih foto kemajuan atau postur.";

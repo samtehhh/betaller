@@ -158,20 +158,91 @@ class Calculations {
 
   // ── Gelişmiş Tahmin Sistemi ─────────────────────────────────────
 
-  /// Büyüme hızı (cm/yıl) - son ölçümlere göre
+  /// One height a day, oldest first, for anything that compares days.
+  ///
+  /// People are tallest on waking and lose 1 to 2 cm by evening, so when days
+  /// carry hours the line keeps to the part of the day measured most often
+  /// and takes the day's own height where that part is missing. A reading
+  /// more than 3 cm from the day's height is a slip, not the time of day.
+  static List<(DateTime, double)> growthLine(List<HeightRecord> records) {
+    int? part(HeightReading r) => switch (r.minute) {
+      null => null,
+      < 12 * 60 => 0,
+      < 18 * 60 => 1,
+      _ => 2,
+    };
+    final days = [0, 0, 0];
+    for (final r in records) {
+      for (final p in {for (final x in r.readings) ?part(x)}) {
+        days[p]++;
+      }
+    }
+    final usual = days.indexOf(days.reduce(math.max));
+    return [
+      for (final r in records)
+        if (DateTime.tryParse(r.date) case final d?)
+          (
+            d,
+            r.readings
+                    .where(
+                      (x) =>
+                          part(x) == usual && (x.height - r.height).abs() <= 3,
+                    )
+                    .lastOrNull
+                    ?.height ??
+                r.height,
+          ),
+    ]..sort((a, b) => a.$1.compareTo(b.$1));
+  }
+
+  /// The shortest span a growth speed is read from at all: twelve weeks.
+  static const int speedBandDays = 84;
+
+  /// From here the speed is a number rather than a band: 26 weeks, less a
+  /// week so somebody measuring every week or month is not held back a turn.
+  static const int speedNumberDays = 175;
+
+  /// How fast the readings of the last year went up, or null before
+  /// [speedBandDays]. The speed is the median of the slopes between readings
+  /// at least twelve weeks apart, which one bad reading cannot move far.
+  static GrowthSpeed? growthSpeed(List<HeightRecord> records) {
+    final all = growthLine(records);
+    if (all.length < 2) return null;
+    int days(DateTime a, DateTime b) => (b.difference(a).inHours / 24).round();
+    final last = all.last.$1;
+    var from = all.indexWhere((e) => days(e.$1, last) <= 366);
+    // A year with nothing at its start reaches back one reading more.
+    if (from > 0 && days(all[from].$1, last) < speedNumberDays) from--;
+    final line = all.sublist(from);
+    final slopes = <double>[
+      for (var i = 0; i < line.length; i++)
+        for (var j = i + 1; j < line.length; j++)
+          if (days(line[i].$1, line[j].$1) case final d when d >= speedBandDays)
+            (line[j].$2 - line[i].$2) / d * 365.25,
+    ];
+    if (slopes.isEmpty) return null;
+    final span = days(line.first.$1, last);
+    return GrowthSpeed(
+      perYear: _median(slopes).clamp(0.0, 15.0),
+      // Two readings of the same person differ by about a centimetre with
+      // no growth at all; over a short span that is a large yearly speed.
+      error: 365.25 / span,
+      days: span,
+      middle: line.first.$1.add(Duration(days: span ~/ 2)),
+    );
+  }
+
+  /// Büyüme hızı (cm/yıl), 26 haftayı bulan ölçümlerden; öncesinde null.
+  /// On iki haftadan sonra bant olarak [growthSpeed] okunur.
   static double? growthVelocity(List<HeightRecord> records) {
-    if (records.length < 2) return null;
-    final first = records.first;
-    final last = records.last;
-    final firstDate = DateTime.tryParse(first.date);
-    final lastDate = DateTime.tryParse(last.date);
-    if (firstDate == null || lastDate == null) return null;
-    final days = lastDate.difference(firstDate).inDays;
-    if (days < 30) return null; // En az 1 ay veri lazım (kısa aralık abartılı sonuç veriyor)
-    final heightDiff = last.height - first.height;
-    final velocity = (heightDiff / days) * 365; // cm/yıl
-    // Negatif veya mantıksız yüksek değerleri sınırla
-    return velocity.clamp(0.0, 15.0);
+    final s = growthSpeed(records);
+    return s == null || s.days < speedNumberDays ? null : s.perYear;
+  }
+
+  static double _median(List<double> v) {
+    final s = [...v]..sort();
+    final m = s.length ~/ 2;
+    return s.length.isOdd ? s[m] : (s[m - 1] + s[m]) / 2;
   }
 
   /// Büyüme hızı değerlendirmesi
@@ -188,28 +259,23 @@ class Calculations {
     return _averageGrowthVelocity(age, gender) * 0.95;
   }
 
-  /// Typical growth speed (cm a year) at [age], from the same table the
-  /// prediction uses.
-  static double expectedGrowthVelocity(int age, String gender) =>
-      _averageGrowthVelocity(age, gender);
-
-  static double _averageGrowthVelocity(int age, String gender) {
-    if (gender == 'male') {
-      if (age <= 10) return 5.5;
-      if (age <= 12) return 6.0;
-      if (age <= 14) return 8.5; // Ergenlik hızlanması
-      if (age <= 16) return 6.0;
-      if (age <= 18) return 3.0;
-      return 1.0;
-    } else {
-      if (age <= 9) return 5.5;
-      if (age <= 11) return 7.5; // Ergenlik hızlanması
-      if (age <= 13) return 6.0;
-      if (age <= 15) return 3.0;
-      if (age <= 17) return 1.5;
-      return 0.5;
-    }
+  /// Typical growth speed (cm a year) at [age], or at the exact [ageMonths]:
+  /// how far the CDC median height moves over the year around that age. The
+  /// same table the percentiles and the prediction read, so the three agree.
+  static double expectedGrowthVelocity(
+    int age,
+    String gender, {
+    double? ageMonths,
+  }) {
+    final isMale = gender == 'male';
+    final m = ageMonths ?? HeightReference.monthsForAge(age);
+    double median(double at) =>
+        HeightReference.getMean(age, isMale, ageMonths: at);
+    return math.max(0.0, median(m + 6) - median(m - 6));
   }
+
+  static double _averageGrowthVelocity(int age, String gender) =>
+      expectedGrowthVelocity(age, gender);
 
   /// The path from [startHeight] today up to [potential], one point a month.
   ///
@@ -237,163 +303,218 @@ class Calculations {
     return out;
   }
 
-  /// Unified boy tahmini — tek formül, tutarlı sonuç
+  /// How much the child's own curve says about the adult height, against the
+  /// parents, by age in years. Before puberty height for age and the parents
+  /// both carry news; the curve says least in the years when some have had
+  /// their spurt and others have not, and everything once growth is over.
+  static const Map<int, double> _curveWeightMale = {
+    9: .65, 11: .64, 12: .60, 13: .58, 14: .60, //
+    15: .70, 16: .82, 17: .92, 18: .97, 19: 1,
+  };
+  static const Map<int, double> _curveWeightFemale = {
+    9: .63, 10: .60, 11: .58, 12: .65, 13: .76, //
+    14: .88, 15: .95, 16: .98, 17: 1,
+  };
+
+  /// Half the width of the range after one reading, in cm, by age in years.
+  /// Sized on how far published predictions from height and parents miss
+  /// (Khamis and Roche 1994: nine in ten within 5.3 cm for boys and 4.3 for
+  /// girls over all ages), wider through the spurt and closing after it.
+  static const Map<int, double> _rangeMale = {
+    9: 6.5, 13: 6.5, 14: 6.0, 15: 4.5, 16: 3.0, 17: 2.0, 18: 1.3, 20: .8, //
+  };
+  static const Map<int, double> _rangeFemale = {
+    9: 5.5, 11: 5.5, 12: 4.5, 13: 3.2, 14: 2.2, 15: 1.5, 16: 1.1, 18: .8, //
+  };
+
+  static double _atAge(Map<int, double> table, double years) {
+    MapEntry<int, double>? before;
+    for (final e in table.entries) {
+      if (years <= e.key) {
+        if (before == null) return e.value;
+        final t = (years - before.key) / (e.key - before.key);
+        return before.value + (e.value - before.value) * t;
+      }
+      before = e;
+    }
+    return before!.value;
+  }
+
+  /// Where the readings sit on the CDC chart, as a z-score, each judged at
+  /// the age it was taken.
   ///
-  /// Genetik pay: yaşa bağlı %60-70 (genç → daha az ağırlık, olgun → daha fazla)
-  /// Çevre/yaşam tarzı payı: %30-40
+  /// Readings of one week count once, so measuring ten times in a day moves
+  /// nothing. Newer weeks weigh more (half every four months), and a week far
+  /// from the middle of them all is pulled in before it is averaged, so one
+  /// bad reading cannot carry the estimate with it.
+  static double _curveZ(
+    List<(DateTime, double)> line,
+    double Function(DateTime) ageAt,
+    bool isMale,
+  ) {
+    final last = line.last.$1;
+    final weeks = <int, List<double>>{};
+    for (final (d, h) in line) {
+      final back = (last.difference(d).inHours / 24).round();
+      // Nobody is taller for their age than this: today's height was saved on
+      // a day years back, and would come out as an adult of two and a half
+      // metres. Short has no such limit, a very short adult is what they are.
+      (weeks[back ~/ 7] ??= []).add(
+        math.min(4, HeightReference.zScore(h, ageAt(d), isMale)),
+      );
+    }
+    final points = [
+      for (final e in weeks.entries)
+        (_median(e.value), math.pow(.5, e.key * 7 / 120).toDouble()),
+    ]..sort((a, b) => a.$1.compareTo(b.$1));
+    final total = points.fold(0.0, (t, e) => t + e.$2);
+    var run = 0.0;
+    final middle = points.firstWhere((e) => (run += e.$2) >= total / 2).$1;
+    // .35 is about 2.5 cm, more than a day's swing and a careless reading.
+    return points.fold(
+          0.0,
+          (t, e) => t + e.$1.clamp(middle - .35, middle + .35) * e.$2,
+        ) /
+        total;
+  }
+
+  /// Readings at least 25 days apart, counted back from the last one: what
+  /// narrows the range. More of them in the same week add nothing new.
+  static int _monthlyReadings(List<(DateTime, double)> line) {
+    var n = 0;
+    DateTime? next;
+    for (final (d, _) in line.reversed) {
+      if (next == null || next.difference(d).inHours >= 25 * 24) {
+        n++;
+        next = d;
+      }
+    }
+    return n;
+  }
+
+  /// Boy tahmini: ölçümlerin CDC eğrisindeki yeri 20 yaşa taşınır ve anne
+  /// babadan beklenen boyla yaşa göre karıştırılır ([_curveWeightMale]).
   ///
-  /// Gerçekçi projeksiyon:
-  ///  - 18 yaş altı: 21'e kadar 7-10 cm mümkün
-  ///  - 18-20 yaş:    21'e kadar 4-8 cm mümkün (büyüme yavaşlamış)
-  ///  - 20+ yaş:      postür & disc kazanımı 2-5 cm
+  /// - Yaşının ortasındaki çocuk, boyu ortalama anne babayla yetişkin
+  ///   ortasına çıkar; tahmin yüzdelik ekranıyla çelişmez.
+  /// - Ölçümler kendi tarihlerindeki yaşta okunur: aylarca ölçmeyenin tahmini
+  ///   kendiliğinden düşmez.
+  /// - Sonuç son ölçülen boydan hiçbir zaman kısa olmaz. Büyümesi bitmişte
+  ///   yalnız duruş ve omurga payı kalır (yarım santim kadar).
   static PredictionResult predictFinalHeight(
     UserProfile profile,
     List<HeightRecord> records, {
-    double? lifestyleScore, // 0.0–1.0, GlowUp skoru tabanlı (verilmezse 0.70 varsayılır)
+    double? lifestyleScore, // 0.0–1.0; verilmezse 0.65
   }) {
-    final geneticCeiling = geneticPotentialHeight(profile);
-    final bmi = calculateBMI(profile.currentHeight, profile.weight);
-    final age = profile.age;
     final isMale = profile.gender == 'male';
+    final now = DateTime.now();
+    final ageNow = profile.ageInMonths;
+    double ageAt(DateTime d) =>
+        ageNow - math.max(0, now.difference(d).inHours) / 24 / 30.4375;
 
-    // ── 1. Yaşa göre genetik & çevre ağırlıkları ──────────────────
-    // Younger users have more growth windows → environment matters more.
-    // Older users are closer to final height → genetics lock in heavier.
-    double geneticWeight;
-    double envWeight;
-    if (age <= 13) {
-      geneticWeight = 0.60; envWeight = 0.40;
-    } else if (age <= 16) {
-      geneticWeight = 0.63; envWeight = 0.37;
-    } else if (age <= 18) {
-      geneticWeight = 0.65; envWeight = 0.35;
-    } else if (age <= 20) {
-      geneticWeight = 0.68; envWeight = 0.32;
+    var line = growthLine(records);
+    if (line.isEmpty) line = [(now, profile.currentHeight)];
+    final height = records.isEmpty ? profile.currentHeight : records.last.height;
+    final months = ageAt(line.last.$1);
+    final years = months / 12;
+
+    // ── 1. Eğri ve anne baba ──────────────────────────────────────
+    final z = _curveZ(line, ageAt, isMale);
+    final onCurve = HeightReference.heightAtZ(
+      z,
+      HeightReference.maxMonths,
+      isMale,
+    );
+    // A parent nobody could name stands in at the average, which says less
+    // about this child than a real height does.
+    final parentsShare =
+        1 - _atAge(isMale ? _curveWeightMale : _curveWeightFemale, years);
+    final parentsWeight =
+        parentsShare *
+        switch (unknownParents(profile)) {
+          0 => 1.0,
+          1 => .7,
+          _ => .4,
+        };
+    final blended =
+        onCurve + (geneticPotentialHeight(profile) - onCurve) * parentsWeight;
+
+    // ── 2. Yaşam tarzı ve kilo ────────────────────────────────────
+    final double habitsMax; // cm
+    if (years < 14) {
+      habitsMax = isMale ? 2.4 : 2.0;
+    } else if (years < 17) {
+      habitsMax = isMale ? 1.85 : 1.5;
+    } else if (years < 19) {
+      habitsMax = isMale ? 1.6 : 1.2;
     } else {
-      geneticWeight = 0.70; envWeight = 0.30;
+      habitsMax = years < 21 ? 1.1 : .75;
     }
+    // The adult limits, moved down for children: at 11 a BMI of 16 is normal.
+    final bmi =
+        calculateBMI(height, profile.weight) +
+        ((19 - years) * .46).clamp(0.0, 4.6);
+    final weightFactor = switch (bmi) {
+      < 16 => .65,
+      < 18.5 => .85,
+      > 30 => .75,
+      > 26 => .90,
+      _ => 1.0,
+    };
+    const usual = .65;
+    final compliance = (lifestyleScore ?? usual).clamp(.35, .95);
+    final habits = habitsMax * compliance * weightFactor;
+    // The curve already holds an ordinary life; habits and weight move the
+    // estimate only by how far they are from ordinary.
+    final growing =
+        blended + (years < 21 ? habits - habitsMax * usual : 0);
 
-    // ── 2. Genetik tahmin (temel: mid-parental ± küçük kalan büyüme payı) ──
-    // How much growth remains from current height to genetic ceiling
-    final rawGeneticRemaining = math.max(0.0, geneticCeiling - profile.currentHeight);
+    // ── 3. Alt sınır: son boy ve önündeki yıllar ──────────────────
+    // An early spurt leaves less than the median ahead, never nothing.
+    double medianAt(double at) =>
+        HeightReference.getMean(20, isMale, ageMonths: at);
+    final medianLeft = medianAt(HeightReference.maxMonths) - medianAt(months);
+    final posture = .75 * compliance * weightFactor;
+    final estimate = math.max(
+      growing,
+      height + math.max(posture, medianLeft * .35),
+    );
 
-    // For post-20 (plates mostly closed), genetic gains are near zero
-    final geneticRemainingClamp = age > 20 ? 0.0 : rawGeneticRemaining;
-    final geneticEstimate = profile.currentHeight + geneticRemainingClamp;
+    // ── 4. Kazancın bileşenleri (Büyüme Durumu kartı) ─────────────
+    final gain = estimate - height;
+    final lifestyleGain = math.min(gain, habits);
 
-    // ── 3. Çevre & yaşam tarzı tahmin (posture, sleep, nutrition, exercise) ──
-    // Age-based lifestyle bonus range — realistic, hopeful but not absurd:
-    //  ≤13: up to 6 cm (lots of time)
-    //  14-16: up to 5 cm (peak puberty window)
-    //  17-18: up to 4 cm (slowing)
-    //  19-20: up to 3 cm (posture + disc + mild)
-    //  21+:   up to 2 cm (purely posture/disc compression)
-    double lifestyleMax;
-    if (age <= 13) {
-      lifestyleMax = isMale ? 6.0 : 5.0;
-    } else if (age <= 16) {
-      lifestyleMax = isMale ? 5.0 : 4.0;
-    } else if (age <= 18) {
-      lifestyleMax = isMale ? 4.5 : 3.5;
-    } else if (age <= 20) {
-      lifestyleMax = 3.5;
-    } else {
-      lifestyleMax = 2.5;
-    }
+    // ── 5. Aralık ─────────────────────────────────────────────────
+    final monthly = _monthlyReadings(line);
+    final margin =
+        _atAge(isMale ? _rangeMale : _rangeFemale, years) *
+            (1 - .05 * math.min(6, monthly - 1)) +
+        (targetRangeCm(profile) - knownTargetRangeCm) * parentsShare;
 
-    // BMI modifies lifestyle effectiveness
-    double bmiModifier = 1.0;
-    if (bmi < 16) {
-      bmiModifier = 0.65; // severe underweight → compromised growth
-    } else if (bmi < 18.5) {
-      bmiModifier = 0.85;
-    } else if (bmi > 30) {
-      bmiModifier = 0.75;
-    } else if (bmi > 26) {
-      bmiModifier = 0.90;
-    }
-
-    // Lifestyle compliance: use provided score or default to 0.65 (slightly optimistic baseline)
-    // Range 0.35–0.95 to avoid extreme values
-    final compliance = (lifestyleScore ?? 0.65).clamp(0.35, 0.95);
-    final lifestyleEstimate = profile.currentHeight + (lifestyleMax * compliance * bmiModifier);
-
-    // ── 4. Ağırlıklı birleştirme ──────────────────────────────────
-    double finalEstimate = (geneticEstimate * geneticWeight) +
-        (lifestyleEstimate * envWeight);
-
-    // Safety: never below current height
-    if (finalEstimate < profile.currentHeight) {
-      finalEstimate = profile.currentHeight;
-    }
-
-    // ── 5. Potansiyel bileşenler (Büyüme Durumu kartı için) ──────
-    // Total gain above current height
-    final totalGain = math.max(0.0, finalEstimate - profile.currentHeight);
-    // Split by weighted contribution: geneticWeight% of gain comes from genetics
-    final geneticGain = double.parse((totalGain * geneticWeight).toStringAsFixed(1));
-    // envWeight% of gain comes from lifestyle
-    final lifestyleGain = double.parse((totalGain * envWeight).toStringAsFixed(1));
-    // postureGain: subset of lifestyle (posture/disc compression relief, ~40% of lifestyle)
-    final postureGain = double.parse((lifestyleGain * 0.55).toStringAsFixed(1));
-
-    // ── 6. Güven & aralık ────────────────────────────────────────
-    final confidence = _calculateConfidence(records, age);
-    // A parent's height that was estimated widens the range by the extra
-    // width of the target range, in the share genetics has in the estimate.
-    // Past 20 the genetic part no longer moves the estimate, so neither
-    // does a missing parent.
-    final parentsMargin = age > 20
-        ? 0.0
-        : (targetRangeCm(profile) - knownTargetRangeCm) * geneticWeight;
-    final margin = (100 - confidence) * 0.06 + parentsMargin;
-
-    final resultMin = math.max(finalEstimate - margin, profile.currentHeight);
-    final resultMax = finalEstimate + margin;
-
-    // ── 7. Yıllık projeksiyon ─────────────────────────────────────
-    final yearlyPredictions = <int, double>{};
-    if (age < 21) {
-      double current = profile.currentHeight;
-      final totalRemaining = finalEstimate - current;
-      final yearsRemaining = 21 - age;
-      for (int yr = age + 1; yr <= 21; yr++) {
-        final yearVelocity = _averageGrowthVelocity(yr, profile.gender);
-        final totalAvgVelocity = List.generate(
-          yearsRemaining,
-          (i) => _averageGrowthVelocity(age + 1 + i, profile.gender),
-        ).fold(0.0, (a, b) => a + b);
-        final proportion = totalAvgVelocity > 0
-            ? yearVelocity / totalAvgVelocity
-            : 1.0 / yearsRemaining;
-        current += totalRemaining * proportion;
-        yearlyPredictions[yr] = double.parse(current.toStringAsFixed(1));
-      }
+    // ── 6. Yıllık yol: CDC ortancasının kalan yıllara dağılımı ────
+    final yearly = <int, double>{};
+    for (var y = profile.age + 1; y <= 21; y++) {
+      final grown = medianAt(math.max(months, y * 12.0)) - medianAt(months);
+      yearly[y] = _round1(
+        height + gain * (medianLeft < .05 ? 1 : grown / medianLeft),
+      );
     }
 
     return PredictionResult(
-      finalHeight: double.parse(finalEstimate.toStringAsFixed(1)),
-      minHeight: double.parse(resultMin.toStringAsFixed(1)),
-      maxHeight: double.parse(resultMax.toStringAsFixed(1)),
-      confidence: confidence.round(),
-      yearlyPredictions: yearlyPredictions,
-      geneticEstimate: double.parse(geneticEstimate.toStringAsFixed(1)),
+      finalHeight: _round1(estimate),
+      minHeight: _round1(math.max(estimate - margin, height)),
+      maxHeight: _round1(estimate + margin),
+      confidence: (100 - margin * 3.5).round().clamp(60, 97),
+      yearlyPredictions: yearly,
+      geneticEstimate: _round1(math.max(blended, height)),
       velocityEstimate: null,
-      geneticGain: double.parse(geneticGain.toStringAsFixed(1)),
-      lifestyleGain: double.parse(lifestyleGain.toStringAsFixed(1)),
-      postureGain: double.parse(postureGain.toStringAsFixed(1)),
+      geneticGain: _round1(gain - lifestyleGain),
+      lifestyleGain: _round1(lifestyleGain),
+      postureGain: _round1(lifestyleGain * .55),
     );
   }
 
-  static double _calculateConfidence(List<HeightRecord> records, int age) {
-    double confidence = 78; // Güçlü temel güven (genetik + yaşam tarzı modeli)
-    if (records.length >= 2) confidence += 5;
-    if (records.length >= 5) confidence += 5;
-    if (records.length >= 10) confidence += 5;
-    if (age >= 16) confidence += 4; // Daha az büyüme = daha kesin
-    if (age >= 18) confidence += 4;
-    return confidence.clamp(78, 97);
-  }
+  static double _round1(double v) => double.parse(v.toStringAsFixed(1));
 
   // ── Height Percentile & Growth Plate Analysis ──────────────────
 
@@ -594,6 +715,33 @@ class Calculations {
 }
 
 // ── Veri Modelleri ────────────────────────────────────────────────
+
+/// A growth speed read off the measurements.
+class GrowthSpeed {
+  /// cm a year.
+  final double perYear;
+
+  /// How far either way the true speed can be, cm a year.
+  final double error;
+
+  /// Days between the first and last reading it comes from, and the middle
+  /// of them: the age to compare it with is the age then, not today's.
+  final int days;
+  final DateTime middle;
+
+  const GrowthSpeed({
+    required this.perYear,
+    required this.error,
+    required this.days,
+    required this.middle,
+  });
+
+  double get low => math.max(0, perYear - error);
+  double get high => perYear + error;
+
+  /// Too short a span for one number: show [low] to [high].
+  bool get isBand => days < Calculations.speedNumberDays;
+}
 
 class PredictionResult {
   final double finalHeight;

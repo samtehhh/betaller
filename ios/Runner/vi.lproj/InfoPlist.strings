@@ -1,0 +1,4 @@
+CFBundleDisplayName = "BeTaller";
+NSCameraUsageDescription = "BeTaller dùng camera để chụp ảnh tiến triển và ảnh tư thế của bạn.";
+NSPhotoLibraryUsageDescription = "BeTaller mở thư viện để bạn chọn ảnh tiến triển hoặc ảnh tư thế.";
+NSPhotoLibraryAddUsageDescription = "BeTaller mở thư viện để bạn chọn ảnh tiến triển hoặc ảnh tư thế.";

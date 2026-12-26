@@ -62,3 +62,6 @@ tool/social/konu/_cache/
 
 # Firebase client config (public repo)
 lib/firebase_options.dart
+
+# Teslim çıktıları (mağaza görselleri, raporlar)
+outputs/
