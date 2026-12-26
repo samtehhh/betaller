@@ -2482,6 +2482,7 @@ class AppProvider extends ChangeNotifier {
     }
 
     _initRoutines();
+    _checkAndGenerateChallenges();
     // Language, units and Pro stay, also when the app closes right after.
     await _saveData();
     notifyListeners();

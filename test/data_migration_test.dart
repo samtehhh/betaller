@@ -184,6 +184,7 @@ void main() {
     expect(prefs.getString('glowup_app_data_backup_v2'), contains('Ece'));
 
     await p.resetAllData();
+    expect(p.activeChallenges, isNotEmpty);
     for (final k in prefs.getKeys()) {
       expect('${prefs.get(k)}', isNot(contains('Ece')), reason: k);
       expect('${prefs.get(k)}', isNot(contains('2010-04-02')), reason: k);

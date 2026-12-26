@@ -6,6 +6,7 @@ import 'package:boyuzatma_app/gokyuzu/baslangic/akis.dart';
 import 'package:boyuzatma_app/gokyuzu/baslangic/durum.dart';
 import 'package:boyuzatma_app/gokyuzu/depo.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/ayar.dart';
+import 'package:boyuzatma_app/gokyuzu/ekranlar/ayar_sifirla.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/paywall.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/paywall_guven.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/paywall_parca.dart';
@@ -404,6 +405,27 @@ void main() {
       expect(bildirimAcik.value, isFalse);
       expect(find.textContaining('haber veririz'), findsOneWidget);
       await c.bitir();
+    });
+
+    testWidgets('her şeyi silende yalnız deneme haberi kalır', (t) async {
+      final c = await pro(t);
+      final x = t.element(find.byType(ProEkrani));
+      await satinAl(c);
+      expect(kurulu[7003], isNotNull);
+      await t.runAsync(() => hesabiSil(x, sorular: false));
+      expect(kurulu.keys, [7003]);
+      expect(c.p.profile, isNull);
+      await c.bitir();
+    });
+
+    test('seçili pakete dokunmak seçimi sabitler', () async {
+      final once = Satis.taklitDeneme;
+      Satis.taklitDeneme = 0;
+      final s = Satis()..sec(Paket.aylik);
+      await s.yukle();
+      expect(s.secili, Paket.aylik);
+      s.dispose();
+      Satis.taklitDeneme = once;
     });
 
     testWidgets('izni önceden reddetmiş kişiye söz verilmez', (t) async {

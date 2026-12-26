@@ -16,11 +16,15 @@ class GerceklerSayfasi extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = d.l;
     return SoruSayfasi(
-      baslik_: [
-        l.heightPotentialFading,
-        l.fadingAway,
-        // Japonca ve Çincede iki parça bitişik yazılır.
-      ].join(RegExp('^(ja|zh)').hasMatch(l.localeName) ? '' : ' '),
+      baslik_:
+          [
+                l.heightPotentialFading,
+                l.fadingAway,
+                // Japonca ve Çincede iki parça bitişik yazılır.
+              ]
+              .join(RegExp('^(ja|zh)').hasMatch(l.localeName) ? '' : ' ')
+              // Bazı dillerde metin ".." ile bitiyor, başlıkta nokta durmaz.
+              .replaceAll(RegExp(r'[.…。।]+$'), ''),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

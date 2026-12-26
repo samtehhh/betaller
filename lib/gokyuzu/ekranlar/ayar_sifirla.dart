@@ -120,6 +120,8 @@ Future<void> hesabiSil(BuildContext context, {bool sorular = true}) async {
   }
   try {
     await NotificationService().setEnabled(false, l);
+    // Hepsi silindi; abonelik sürüyorsa ilk ödemeden önceki haber geri kurulur.
+    await denemeHaberiKur(l, izinli: true);
   } catch (_) {}
   bildirimAcik.value = false;
 }

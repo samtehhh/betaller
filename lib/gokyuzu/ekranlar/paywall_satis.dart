@@ -173,10 +173,12 @@ class Satis extends ChangeNotifier {
   }
 
   void sec(Paket p) {
-    if (p == secili || suruyor) return;
+    if (suruyor) return;
+    // Zaten seçili olana dokunmak da seçimdir: fiyatlar gelince yer değiştirmez.
+    _elleSecti = true;
+    if (p == secili) return;
     Analytics.track('paywall_plan', {'plan': p.olcum});
     secili = p;
-    _elleSecti = true;
     _haber();
   }
 
