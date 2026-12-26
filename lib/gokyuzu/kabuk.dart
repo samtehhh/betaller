@@ -341,6 +341,8 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
             ad: m['title'] ?? '',
             aciklama: m['desc'] ?? m['description'] ?? '',
           );
+          // Levhayı gören kişiye aynı haber bildirimle ikinci kez gitmez.
+          continue;
         }
         await NotificationService()
             .sendAchievementNotification(

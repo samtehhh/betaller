@@ -90,6 +90,20 @@ String _yalitSatir(String s) {
   });
 }
 
+final _cogul = RegExp(
+  r'\{(\d)\}([ \u00A0])(day|habit|height|hour|line|meal|month|move|part|photo|'
+  r'point|reading|recipe|set|time|week|workout|year)s\b',
+);
+
+/// İngilizce anahtar çoğul yazılır; sayı 1 ise ad tekil okunur
+/// ("1 reading so far").
+String _tekil(String kalip, List<Object?> d) => kalip.replaceAllMapped(_cogul, (
+  e,
+) {
+  final i = int.parse(e[1]!);
+  return i < d.length && '${d[i]}' == '1' ? '{${e[1]}}${e[2]}${e[3]}' : e[0]!;
+});
+
 /// [yalitli]: sağdan sola dilde değerler ve sayılar [yalit] ile dizilir.
 String doldur(
   String dil,
@@ -101,6 +115,7 @@ String doldur(
   final not = kalip.indexOf('§');
   if (not >= 0) kalip = kalip.substring(0, not);
   if (d.isEmpty || !kalip.contains('{')) return yalitli ? yalit(kalip) : kalip;
+  if (dil == 'en') kalip = _tekil(kalip, d);
   final dolu = kalip.replaceAllMapped(_yer, (e) {
     final i = int.parse(e[1]!);
     if (i >= d.length) return e[0]!;
