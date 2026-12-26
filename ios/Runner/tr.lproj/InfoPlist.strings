@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "BeTaller, gelişim ve duruş fotoğraflarını çekmek için kamerayı kullanır.";
 NSPhotoLibraryUsageDescription = "BeTaller, gelişim ya da duruş fotoğrafı seçebilmen için galerini açar.";
-NSPhotoLibraryAddUsageDescription = "BeTaller, gelişim ya da duruş fotoğrafı seçebilmen için galerini açar.";
+NSPhotoLibraryAddUsageDescription = "BeTaller, paylaştığın sonuç kartını ve raporları galerine kaydeder.";

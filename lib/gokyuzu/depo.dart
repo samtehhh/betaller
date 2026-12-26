@@ -115,7 +115,10 @@ class Depo extends ChangeNotifier {
     _yaz();
   }
 
+  /// [denemeKalsin] süren bedava denemeyi ve haber seçimini korur: veri silinse de
+  /// abonelik sürer, ilk ödemeden önceki haber kaybolmaz.
   Future<void> sifirla({
+    bool denemeKalsin = false,
     Map<String, int> saat = const {},
     List<Map<String, dynamic>> kardes = const [],
   }) {
@@ -125,8 +128,10 @@ class Depo extends ChangeNotifier {
     ];
     _hafta = '';
     _ilkGun = {};
-    _denemeHaberi = true;
-    _deneme = {};
+    if (!denemeKalsin) {
+      _denemeHaberi = true;
+      _deneme = {};
+    }
     return _yaz();
   }
 }

@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "Dengan ukuran ini, tinggi yang bisa kamu capai jadi {0}.",
   "{0} readings so far": "{0} ukuran sejauh ini",
   "Name§routine": "Nama",
-  "Waiting for approval. Pro opens on its own once it comes.": "Menunggu persetujuan. Setelah disetujui, Pro terbuka sendiri."
+  "Waiting for approval. Pro opens on its own once it comes.": "Menunggu persetujuan. Setelah disetujui, Pro terbuka sendiri.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "Program harian ada di Pro. Gerakannya dipilih dari seberapa sering dan di mana kamu latihan.",
+  "A range that narrows month by month": "Rentang yang makin sempit dari bulan ke bulan",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro memberi tahu apa yang perlu kamu lakukan tiap hari dan mempersempit prediksimu di setiap bulan kamu mengukur.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Hasil ini milikmu dan tetap terbuka. Pro memberi tahu apa yang perlu kamu lakukan tiap hari dan mempersempit rentangnya di setiap bulan kamu mengukur.",
+  "The range that narrows month by month is part of Pro.": "Rentang yang makin sempit dari bulan ke bulan ada di Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Setiap bulan kamu mengukur, prediksi ini makin tajam."
 }

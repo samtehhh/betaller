@@ -524,9 +524,18 @@ class _SahneBoya extends CustomPainter {
       if (y < tepe - 20 || y > dip + 20) continue;
       final mavi = maviBant(i.deger.floor());
       final renk = mavi ? Renk.kemik : const Color(0xFF1A2230);
-      fircaCizgisi(c, 0, _w, y, renk: renk.withValues(alpha: .92), kalin: 2.6);
-      // Tarih, tam sayının yazısına değmiyorsa yazılır.
       final f = (i.deger - i.deger.floor()) * px;
+      // Sayının ortasına düşen çizgi onu çizmez, sağından başlar.
+      final bas = !i.one && f > 11 && f < 44 ? 80.0 : 0.0;
+      fircaCizgisi(
+        c,
+        bas,
+        _w,
+        y,
+        renk: renk.withValues(alpha: .92),
+        kalin: 2.6,
+      );
+      // Tarih, tam sayının yazısına değmiyorsa yazılır.
       // Öne çıkan çizginin adı sayı çekildiği için hep yazılır; çok alttaysa
       // sayının dibine değil çizginin altına.
       final alta = f >= 60 || (i.one && f < 7), ustte = f >= 40 || i.one;

@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "この測定で、届く可能性のある身長は{0}になりました。",
   "{0} readings so far": "これまでに{0}回",
   "Name§routine": "名前",
-  "Waiting for approval. Pro opens on its own once it comes.": "承認を待っています。承認されると Pro が自動で開きます。"
+  "Waiting for approval. Pro opens on its own once it comes.": "承認を待っています。承認されると Pro が自動で開きます。",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "毎日のプログラムはProの機能です。種目は、週に何日、どこで運動するかに合わせて選んでいます。",
+  "A range that narrows month by month": "月ごとに狭まる予測の範囲",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Proは毎日やることを教え、測った月が増えるほど予測を絞り込みます。",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "この結果はいつでも見られます。Proは毎日やることを教え、測った月が増えるほど範囲を絞り込みます。",
+  "The range that narrows month by month is part of Pro.": "月ごとに狭まる予測の範囲はProの機能です。",
+  "{0} {1}§height, time": "{1}{0}",
+  "Every month you measure sharpens this estimate.": "測った月が増えるほど、この予測は正確になります。"
 }

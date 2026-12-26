@@ -254,8 +254,8 @@ class AralikBolumu extends StatelessWidget {
               [n],
             )
           : context.m(
-              'Her ölçüm bu tahmini netleştirir.',
-              'Every reading sharpens this estimate.',
+              'Ölçtüğün her ay bu tahmini netleştirir.',
+              'Every month you measure sharpens this estimate.',
             );
     } else if (v.daraldi) {
       alt = context.m(

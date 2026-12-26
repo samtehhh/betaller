@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "بهذا القياس أصبح الطول الذي يمكنك بلوغه {0}.",
   "{0} readings so far": "القياسات حتى الآن: {0}",
   "Name§routine": "الاسم",
-  "Waiting for approval. Pro opens on its own once it comes.": "بانتظار الموافقة. سيُفتح Pro تلقائيًا عند وصولها."
+  "Waiting for approval. Pro opens on its own once it comes.": "بانتظار الموافقة. سيُفتح Pro تلقائيًا عند وصولها.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "البرنامج اليومي جزء من Pro. اختيرت الحركات حسب عدد أيام تمرينك ومكانه.",
+  "A range that narrows month by month": "نطاق يضيق شهرًا بعد شهر",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "يخبرك Pro بما تفعله كل يوم ويضيّق توقعك مع كل شهر تقيس فيه.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "هذه النتيجة لك وتبقى مفتوحة. يخبرك Pro بما تفعله كل يوم ويضيّق النطاق مع كل شهر تقيس فيه.",
+  "The range that narrows month by month is part of Pro.": "النطاق الذي يضيق شهرًا بعد شهر جزء من Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "كل شهر تقيس فيه يجعل هذا التوقع أدق."
 }

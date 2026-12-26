@@ -733,6 +733,21 @@ void main() {
       await c.bitir();
     });
 
+    test('veri silinince süren denemenin haberi korunur', () async {
+      SharedPreferences.setMockInitialValues({});
+      Depo.i
+        ..denemeHaberiYaz(false)
+        ..denemeYaz({'son': '2026-12-30T10:00:00.000', 'paket': 'monthly'})
+        ..ilkGunYaz({'gun': '2026-12-27'});
+      await Depo.i.sifirla(denemeKalsin: true);
+      expect(Depo.i.ilkGun, isEmpty);
+      expect(Depo.i.deneme['paket'], 'monthly');
+      expect(Depo.i.denemeHaberi, isFalse);
+      await Depo.i.sifirla();
+      expect(Depo.i.deneme, isEmpty);
+      expect(Depo.i.denemeHaberi, isTrue);
+    });
+
     testWidgets('haftalık ölçüm günü deneyin önüne geçmez', (t) async {
       Kabuk.saat = () => _bugun(12);
       Future<void> eskiOlcum(AppProvider p) async {

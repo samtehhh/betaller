@@ -90,6 +90,9 @@ class Satis extends ChangeNotifier {
   bool get magazaYok =>
       !yukleniyor && !taklit && !Paket.values.any((p) => teklif(p).alinir);
 
+  /// Mağaza cevap verdi ama seçili paket gelmedi: yeniden denenir.
+  bool get seciliYok => !yukleniyor && !taklit && !teklif(secili).alinir;
+
   Future<void> yukle() async {
     yukleniyor = true;
     _haber();
@@ -102,11 +105,12 @@ class Satis extends ChangeNotifier {
       PurchaseService.weeklyProductId,
     ]);
     if (_bitti) return;
-    _teklifler = t;
-    _urunler = u;
-    _denemeHakki = h;
+    // Boş cevap (anlık bağlantı kopması) eldeki fiyatları silmez.
+    if (t != null && (t.current != null || _teklifler == null)) _teklifler = t;
+    if (u.isNotEmpty) _urunler = u;
+    _denemeHakki = {..._denemeHakki, ...h};
     yukleniyor = false;
-    if (!_elleSecti) secili = _ilkSecim();
+    if (!_elleSecti && !suruyor) secili = _ilkSecim();
     _haber();
   }
 
@@ -141,7 +145,9 @@ class Satis extends ChangeNotifier {
         deneme: p == Paket.aylik ? taklitDeneme : 0,
       );
     }
-    final hak = p != Paket.omur && _denemeHakki[urun.identifier] != false;
+    // Hak kesin bilinmiyorsa iOS'ta bedava gün yazılmaz: ücret o an çekilebilir.
+    final hak =
+        p != Paket.omur && (_denemeHakki[urun.identifier] ?? !Platform.isIOS);
     return Teklif(
       p,
       fiyat: urun.priceString,
@@ -176,7 +182,8 @@ class Satis extends ChangeNotifier {
 
   /// Seçili paketi alır. Dokunuş yok sayıldıysa null döner.
   Future<PurchaseOutcome?> al(BuildContext context) async {
-    if (suruyor || yukleniyor) return null;
+    // Yenilenirken eldeki paket alınabiliyorsa düğme çalışmaya devam eder.
+    if (suruyor || (yukleniyor && !teklif(secili).alinir)) return null;
     if (DateTime.now().difference(_acilis) <
         const Duration(milliseconds: 1200)) {
       return null;

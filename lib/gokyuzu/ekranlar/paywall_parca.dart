@@ -28,7 +28,7 @@ bool buyumeCagi(AppProvider p) => (p.profile?.age ?? 16) < 21;
 List<String> proListesi(BuildContext c, AppProvider p) => [
   c.m('Her gün değişen antrenman', 'A new workout every day'),
   if (buyumeCagi(p)) c.m('Büyüme hızın', 'Your growth speed'),
-  c.m('Her ölçümde daralan aralık', 'A range that narrows with each reading'),
+  c.m('Ay ay daralan aralık', 'A range that narrows month by month'),
   c.m('Yaşına göre yemek planı', 'A meal plan for your age'),
   c.m('Duruş kontrolü', 'Posture check'),
   c.m('Haftalık rapor, aile raporu', 'Weekly and family reports'),

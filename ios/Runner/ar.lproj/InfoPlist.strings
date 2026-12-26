@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "يستخدم BeTaller الكاميرا لالتقاط صور تقدّمك ووضعية جسمك.";
 NSPhotoLibraryUsageDescription = "يفتح BeTaller مكتبة الصور لتختار صورة لتقدّمك أو لوضعية جسمك.";
-NSPhotoLibraryAddUsageDescription = "يفتح BeTaller مكتبة الصور لتختار صورة لتقدّمك أو لوضعية جسمك.";
+NSPhotoLibraryAddUsageDescription = "يحفظ BeTaller بطاقة النتيجة والتقارير التي تشاركها في مكتبة الصور.";

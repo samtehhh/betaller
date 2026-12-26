@@ -1520,5 +1520,12 @@
   "With this reading the height you can reach is {0}.": "Med den här mätningen kan du nå {0}.",
   "{0} readings so far": "{0|one=# mätning|other=# mätningar} hittills",
   "Name§routine": "Namn",
-  "Waiting for approval. Pro opens on its own once it comes.": "Väntar på godkännande. Sedan öppnas Pro av sig självt."
+  "Waiting for approval. Pro opens on its own once it comes.": "Väntar på godkännande. Sedan öppnas Pro av sig självt.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "Dagsprogrammet ingår i Pro. Övningarna är valda efter hur ofta och var du tränar.",
+  "A range that narrows month by month": "Ett spann som blir smalare månad för månad",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro berättar vad du ska göra varje dag och gör prognosen säkrare för varje månad du mäter.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Resultatet är ditt och går alltid att se. Pro berättar vad du ska göra varje dag och gör spannet smalare för varje månad du mäter.",
+  "The range that narrows month by month is part of Pro.": "Spannet som blir smalare månad för månad ingår i Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Varje månad du mäter gör prognosen säkrare."
 }

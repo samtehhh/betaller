@@ -735,8 +735,9 @@ class BaslangicDurum extends ChangeNotifier {
   void kaydet() {
     if (_kaydedildi) return;
     _kaydedildi = true;
-    // Boyun girildiği birim uygulamanın birimi olur.
-    p.setUseImperial(inc);
+    // Boyun girildiği birim uygulamanın birimi olur; değişmediyse kilo ve su
+    // birimi de yerinde kalır.
+    if (inc != p.useImperial) p.setUseImperial(inc);
     p.savePastHeights({
       for (final MapEntry(:key, :value) in gecmis.entries)
         if (value != null && key <= yas && value > 50 && value < 250)

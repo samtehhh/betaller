@@ -142,8 +142,7 @@ void main() {
   });
 
   test('reset clears the seeded v5 state too', () async {
-    provider.resetAllData();
-    await Future<void>.delayed(Duration.zero);
+    await provider.resetAllData();
     expect(provider.completedProgramDays, isEmpty);
     expect(provider.journalByDate, isEmpty);
     expect(provider.caffeineByDate, isEmpty);

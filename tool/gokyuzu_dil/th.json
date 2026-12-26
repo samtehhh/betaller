@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "จากการวัดนี้ ส่วนสูงที่คุณไปถึงได้คือ {0}",
   "{0} readings so far": "วัดไปแล้ว {0} ครั้ง",
   "Name§routine": "ชื่อ",
-  "Waiting for approval. Pro opens on its own once it comes.": "กำลังรอการอนุมัติ เมื่ออนุมัติแล้ว Pro จะเปิดเอง"
+  "Waiting for approval. Pro opens on its own once it comes.": "กำลังรอการอนุมัติ เมื่ออนุมัติแล้ว Pro จะเปิดเอง",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "โปรแกรมประจำวันเป็นส่วนของ Pro ท่าต่างๆ เลือกตามความถี่และสถานที่ที่คุณฝึก",
+  "A range that narrows month by month": "ช่วงคาดการณ์ที่แคบลงทุกเดือน",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro บอกว่าแต่ละวันต้องทำอะไร และทำให้ช่วงคาดการณ์แคบลงทุกเดือนที่คุณวัด",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "ผลนี้เป็นของคุณและเปิดดูได้ตลอด Pro บอกว่าแต่ละวันต้องทำอะไร และทำให้ช่วงแคบลงทุกเดือนที่คุณวัด",
+  "The range that narrows month by month is part of Pro.": "ช่วงคาดการณ์ที่แคบลงทุกเดือนเป็นส่วนของ Pro",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "ทุกเดือนที่คุณวัดทำให้ค่าคาดการณ์นี้แม่นยำขึ้น"
 }

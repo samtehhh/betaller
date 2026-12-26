@@ -1520,5 +1520,12 @@
   "With this reading the height you can reach is {0}.": "Met deze meting kun je {0} halen.",
   "{0} readings so far": "{0|one=# meting|other=# metingen} tot nu toe",
   "Name§routine": "Naam",
-  "Waiting for approval. Pro opens on its own once it comes.": "Wachten op goedkeuring. Daarna gaat Pro vanzelf open."
+  "Waiting for approval. Pro opens on its own once it comes.": "Wachten op goedkeuring. Daarna gaat Pro vanzelf open.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "Het dagprogramma hoort bij Pro. De oefeningen zijn gekozen op hoe vaak en waar je traint.",
+  "A range that narrows month by month": "Een bereik dat maand na maand smaller wordt",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro vertelt je elke dag wat je kunt doen en maakt je voorspelling scherper met elke maand dat je meet.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Dit resultaat is van jou en blijft altijd zichtbaar. Pro vertelt je elke dag wat je kunt doen en maakt het bereik smaller met elke maand dat je meet.",
+  "The range that narrows month by month is part of Pro.": "Het bereik dat maand na maand smaller wordt hoort bij Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Elke maand dat je meet maakt deze voorspelling scherper."
 }

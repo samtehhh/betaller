@@ -198,9 +198,15 @@ class PurchaseService {
   /// StoreKit hands every product its introductory offer whether or not this
   /// Apple ID already used it, so the paywall would promise "3 days free" to
   /// someone about to be charged on day one. Missing ids mean "unknown": the
-  /// check failed or the platform cannot answer, and the store's own offer
-  /// stands.
+  /// check failed twice or the platform cannot answer.
   Future<Map<String, bool>> trialEligibility(List<String> productIds) async {
+    final first = await _trialEligibility(productIds);
+    if (!Platform.isIOS || productIds.every(first.containsKey)) return first;
+    await Future<void>.delayed(const Duration(milliseconds: 600));
+    return {...first, ...await _trialEligibility(productIds)};
+  }
+
+  Future<Map<String, bool>> _trialEligibility(List<String> productIds) async {
     if (!await _ready()) return const {};
     try {
       final result = await Purchases.checkTrialOrIntroductoryPriceEligibility(

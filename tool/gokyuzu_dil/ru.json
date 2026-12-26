@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "С этим замером ты можешь вырасти до {0}.",
   "{0} readings so far": "Замеров: {0}",
   "Name§routine": "Название",
-  "Waiting for approval. Pro opens on its own once it comes.": "Ждём одобрения. После него Pro откроется сам."
+  "Waiting for approval. Pro opens on its own once it comes.": "Ждём одобрения. После него Pro откроется сам.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "Программа на каждый день входит в Pro. Упражнения подобраны по тому, как часто и где ты тренируешься.",
+  "A range that narrows month by month": "Диапазон, который сужается с каждым месяцем",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro говорит, что делать каждый день, и уточняет прогноз с каждым месяцем замеров.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Этот результат твой и останется открытым. Pro говорит, что делать каждый день, и сужает диапазон с каждым месяцем замеров.",
+  "The range that narrows month by month is part of Pro.": "Диапазон, который сужается с каждым месяцем, входит в Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Каждый месяц замеров уточняет этот прогноз."
 }

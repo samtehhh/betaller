@@ -2850,9 +2850,9 @@
   ],
   "deger": "[n]"
  },
- "Every reading sharpens this estimate.": {
+ "Every month you measure sharpens this estimate.": {
   "tr": [
-   "Her ölçüm bu tahmini netleştirir."
+   "Ölçtüğün her ay bu tahmini netleştirir."
   ],
   "yer": [
    "ekranlar/boyum_bolum.dart"
@@ -7465,18 +7465,18 @@
   ],
   "deger": ""
  },
- "Pro tells you what to do each day and narrows your prediction with every reading.": {
+ "Pro tells you what to do each day and narrows your prediction with each month you measure.": {
   "tr": [
-   "Pro sana her gün ne yapacağını söyler, her ölçümde tahminini daraltır."
+   "Pro sana her gün ne yapacağını söyler, ölçtüğün her ay tahminini daraltır."
   ],
   "yer": [
    "ekranlar/paywall.dart"
   ],
   "deger": ""
  },
- "This result is yours and stays open. Pro tells you what to do each day and narrows the range with every reading.": {
+ "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": {
   "tr": [
-   "Bu sonuç senin ve hep açık. Pro sana her gün ne yapacağını söyler, her ölçümde aralığı daraltır."
+   "Bu sonuç senin ve hep açık. Pro sana her gün ne yapacağını söyler, ölçtüğün her ay aralığı daraltır."
   ],
   "yer": [
    "ekranlar/paywall.dart"
@@ -7920,9 +7920,9 @@
   ],
   "deger": ""
  },
- "A range that narrows with each reading": {
+ "A range that narrows month by month": {
   "tr": [
-   "Her ölçümde daralan aralık"
+   "Ay ay daralan aralık"
   ],
   "yer": [
    "ekranlar/paywall_parca.dart"
@@ -9018,9 +9018,9 @@
   ],
   "deger": ""
  },
- "The daily program is part of Pro. Every move here was picked for your age.": {
+ "The daily program is part of Pro. The moves were picked by how often and where you train.": {
   "tr": [
-   "Günlük program Pro'da. Buradaki her hareket senin yaşına göre seçildi."
+   "Günlük program Pro'da. Hareketler haftada kaç gün ve nerede çalıştığına göre seçildi."
   ],
   "yer": [
    "ekranlar/plan_program.dart"
@@ -11684,7 +11684,7 @@
   "yer": [
    "gun.dart"
   ],
-  "deger": "[_ayCumlede(context, t, 'LLLL')]"
+  "deger": "[_ayCumlede(context, t, yalin: true)]"
  },
  "Yesterday": {
   "tr": [
@@ -11776,9 +11776,9 @@
   ],
   "deger": ""
  },
- "The range that narrows with every reading is part of Pro.": {
+ "The range that narrows month by month is part of Pro.": {
   "tr": [
-   "Her ölçümde daralan aralık Pro'da."
+   "Ay ay daralan aralık Pro'da."
   ],
   "yer": [
    "kilit.dart"
@@ -11893,14 +11893,14 @@
   ],
   "deger": "[widget.yaz(g.sabah)]"
  },
- "{0} {1} {2}": {
+ "{0} {1}§height, time": {
   "tr": [
-   "${saatteYaz(c, dk)} ${widget.yaz(yuvarla)}${widget.birim.isEmpty ? '' : ' ${widget.birim}'}"
+   "${saatteYaz(c, dk)} ${boy}"
   ],
   "yer": [
    "sahne.dart"
   ],
-  "deger": "[widget.yaz(yuvarla), widget.birim, saatteYaz(c, dk)]"
+  "deger": "[boy, saatteYaz(c, dk)]"
  },
  "Your tallest moment of the day": {
   "tr": [

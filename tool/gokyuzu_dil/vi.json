@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "Với lần đo này, chiều cao bạn có thể đạt là {0}.",
   "{0} readings so far": "Đã đo {0} lần",
   "Name§routine": "Tên",
-  "Waiting for approval. Pro opens on its own once it comes.": "Đang chờ phê duyệt. Khi được duyệt, Pro sẽ tự mở."
+  "Waiting for approval. Pro opens on its own once it comes.": "Đang chờ phê duyệt. Khi được duyệt, Pro sẽ tự mở.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "Chương trình mỗi ngày có trong Pro. Các động tác được chọn theo số buổi và nơi bạn tập.",
+  "A range that narrows month by month": "Khoảng hẹp dần theo từng tháng",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro cho bạn biết mỗi ngày cần làm gì và thu hẹp dự đoán sau mỗi tháng bạn đo.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Kết quả này là của bạn và luôn mở. Pro cho bạn biết mỗi ngày cần làm gì và thu hẹp khoảng sau mỗi tháng bạn đo.",
+  "The range that narrows month by month is part of Pro.": "Khoảng hẹp dần theo từng tháng có trong Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Mỗi tháng bạn đo giúp dự đoán này sát hơn."
 }

@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "加上这次测量，你能达到的身高是 {0}。",
   "{0} readings so far": "目前 {0} 次",
   "Name§routine": "名称",
-  "Waiting for approval. Pro opens on its own once it comes.": "正在等待批准。批准后 Pro 会自动开启。"
+  "Waiting for approval. Pro opens on its own once it comes.": "正在等待批准。批准后 Pro 会自动开启。",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "每日计划是 Pro 功能。动作按你每周练几天、在哪里练来挑选。",
+  "A range that narrows month by month": "逐月缩小的范围",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro 会告诉你每天做什么，每多测一个月，预测范围就更小。",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "这个结果是你的，会一直开放。Pro 会告诉你每天做什么，每多测一个月，范围就更小。",
+  "The range that narrows month by month is part of Pro.": "逐月缩小的范围是 Pro 功能。",
+  "{0} {1}§height, time": "{1} {0}",
+  "Every month you measure sharpens this estimate.": "每多测一个月，这个预测就更准。"
 }

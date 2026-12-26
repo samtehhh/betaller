@@ -122,9 +122,9 @@ class _ProEkraniState extends State<ProEkrani> with WidgetsBindingObserver {
 
   Future<void> _al() async {
     final l = AppLocalizations.of(context)!;
-    if (_satis.magazaYok) {
+    if (_satis.seciliYok) {
       await _satis.yukle();
-      if (mounted && _satis.magazaYok) _haber(l.paywallLoadError);
+      if (mounted && _satis.seciliYok) _haber(l.paywallLoadError);
       return;
     }
     final t = _satis.teklif(_satis.secili);
@@ -303,12 +303,12 @@ class _ProEkraniState extends State<ProEkrani> with WidgetsBindingObserver {
             child: Text(
               sonuc.sayi.isEmpty
                   ? context.m(
-                      'Pro sana her gün ne yapacağını söyler, her ölçümde tahminini daraltır.',
-                      'Pro tells you what to do each day and narrows your prediction with every reading.',
+                      'Pro sana her gün ne yapacağını söyler, ölçtüğün her ay tahminini daraltır.',
+                      'Pro tells you what to do each day and narrows your prediction with each month you measure.',
                     )
                   : context.m(
-                      'Bu sonuç senin ve hep açık. Pro sana her gün ne yapacağını söyler, her ölçümde aralığı daraltır.',
-                      'This result is yours and stays open. Pro tells you what to do each day and narrows the range with every reading.',
+                      'Bu sonuç senin ve hep açık. Pro sana her gün ne yapacağını söyler, ölçtüğün her ay aralığı daraltır.',
+                      'This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.',
                     ),
               style: yazi(18, k: 560, sat: 1.36),
             ),
@@ -412,7 +412,7 @@ class _ProEkraniState extends State<ProEkrani> with WidgetsBindingObserver {
         builder: (context, _) {
           final t = _satis.teklif(_satis.secili);
           final f = t.fiyat;
-          final yok = _satis.magazaYok;
+          final yok = _satis.seciliYok;
           final alt = yok
               ? context.m('Mağazaya ulaşılamadı', 'The store did not answer')
               : f == null

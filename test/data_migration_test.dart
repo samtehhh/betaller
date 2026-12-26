@@ -164,6 +164,44 @@ void main() {
     );
   });
 
+  test('deleting everything also deletes the kept copies', () async {
+    SharedPreferences.setMockInitialValues({
+      'glowup_app_data': jsonEncode({
+        ..._legacyBlob(),
+        'locale': 'de',
+        'useImperial': true,
+        'lastOpenDate': '2026-01-05',
+        'measurePostponedOn': '2026-01-05',
+      }),
+      'glowup_app_data_corrupt': '{"profile":{"name":"Ece"}',
+    });
+    final p = AppProvider();
+    await p.loadData();
+    p.noteAppOpened();
+    expect(p.daysAway, greaterThan(0));
+    expect(p.canPostponeMeasure, isFalse);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('glowup_app_data_backup_v2'), contains('Ece'));
+
+    await p.resetAllData();
+    for (final k in prefs.getKeys()) {
+      expect('${prefs.get(k)}', isNot(contains('Ece')), reason: k);
+      expect('${prefs.get(k)}', isNot(contains('2010-04-02')), reason: k);
+    }
+
+    // The next launch still speaks the same language, in the same units.
+    final next = AppProvider();
+    await next.loadData();
+    expect(next.profile, isNull);
+    expect(next.heightRecords, isEmpty);
+    expect(next.locale?.languageCode, 'de');
+    expect(next.useImperial, isTrue);
+    expect(next.isPremium, p.isPremium);
+    next.noteAppOpened();
+    expect(next.daysAway, 0);
+    expect(next.canPostponeMeasure, isTrue);
+  });
+
   test('photo paths follow the app container to its new location', () async {
     SharedPreferences.setMockInitialValues({
       'glowup_app_data': jsonEncode(_legacyBlob()),

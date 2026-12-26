@@ -76,8 +76,8 @@ String kilitNedeni(BuildContext c, Ozellik o) => switch (o) {
     'Your growth speed is part of Pro.',
   ),
   Ozellik.aralik => c.m(
-    'Her ölçümde daralan aralık Pro\'da.',
-    'The range that narrows with every reading is part of Pro.',
+    'Ay ay daralan aralık Pro\'da.',
+    'The range that narrows month by month is part of Pro.',
   ),
   Ozellik.durus => c.m(
     'Duruş kontrolü Pro\'da.',

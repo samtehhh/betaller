@@ -11,7 +11,7 @@ from PIL import Image
 YEREL = {
     'en-US': 'en_US', 'en-GB': 'en', 'en-CA': 'en', 'en-AU': 'en', 'tr': 'tr', 'de-DE': 'de',
     'fr-FR': 'fr', 'fr-CA': 'fr', 'es-ES': 'es', 'es-MX': 'es', 'it': 'it', 'pt-BR': 'pt',
-    'pt-PT': 'pt', 'nl-NL': 'nl', 'pl': 'pl', 'sv': 'sv', 'ru': 'ru', 'ar-SA': 'ar', 'hi': 'hi',
+    'pt-PT': 'pt_PT', 'nl-NL': 'nl', 'pl': 'pl', 'sv': 'sv', 'ru': 'ru', 'ar-SA': 'ar', 'hi': 'hi',
     'id': 'id', 'ms': 'ms', 'ja': 'ja', 'ko': 'ko', 'zh-Hans': 'zh', 'zh-Hant': 'zh_Hant',
     'th': 'th', 'vi': 'vi',
 }

@@ -110,8 +110,8 @@ Future<void> hesabiSil(BuildContext context, {bool sorular = true}) async {
       ),
     );
   }
-  p.resetAllData();
-  await Depo.i.sifirla();
+  await p.resetAllData();
+  await Depo.i.sifirla(denemeKalsin: p.isPremium);
   await Okunan.i.sil();
   for (final y in foto) {
     try {

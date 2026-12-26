@@ -1711,5 +1711,12 @@
   "With this reading the height you can reach is {0}.": "이번 측정으로 클 수 있는 키는 {0}예요.",
   "{0} readings so far": "지금까지 {0}번",
   "Name§routine": "이름",
-  "Waiting for approval. Pro opens on its own once it comes.": "승인을 기다리는 중이에요. 승인되면 Pro가 저절로 열려요."
+  "Waiting for approval. Pro opens on its own once it comes.": "승인을 기다리는 중이에요. 승인되면 Pro가 저절로 열려요.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "매일 프로그램은 Pro 기능이에요. 동작은 일주일에 며칠, 어디서 운동하는지에 맞춰 골랐어요.",
+  "A range that narrows month by month": "달마다 좁혀지는 예측 범위",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro는 매일 할 일을 알려 주고, 키를 잰 달이 늘수록 예측을 좁혀 줘요.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "이 결과는 언제든 볼 수 있어요. Pro는 매일 할 일을 알려 주고, 키를 잰 달이 늘수록 범위를 좁혀 줘요.",
+  "The range that narrows month by month is part of Pro.": "달마다 좁혀지는 예측 범위는 Pro 기능이에요.",
+  "{0} {1}§height, time": "{1} {0}",
+  "Every month you measure sharpens this estimate.": "키를 잰 달이 늘수록 이 예측이 정확해져요."
 }

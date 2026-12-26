@@ -265,6 +265,8 @@ String haftaGunuKisa(BuildContext context, int gun) {
 /// Yedi sütunun altına sığan tek işaret: "P" / "M", "一", "จ".
 String haftaGunuHarf(BuildContext context, int gun) {
   final dil = Localizations.localeOf(context).languageCode;
+  // Vietnamcada günler sayıyla ayrılır: "Thứ 2" ... "Thứ 7", "Chủ nhật".
+  if (dil == 'vi') return gun == 7 ? 'CN' : 'T${gun + 1}';
   if (const {'zh', 'th', 'hi', 'ar'}.contains(dil)) {
     return DateFormat(
       'ccccc',

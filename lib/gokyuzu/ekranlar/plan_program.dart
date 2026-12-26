@@ -302,8 +302,8 @@ class _BugunkuAdim extends StatelessWidget {
                             'Tick every move and you can complete the day.',
                           )
                         : context.m(
-                            'Günlük program Pro\'da. Buradaki her hareket senin yaşına göre seçildi.',
-                            'The daily program is part of Pro. Every move here was picked for your age.',
+                            'Günlük program Pro\'da. Hareketler haftada kaç gün ve nerede çalıştığına göre seçildi.',
+                            'The daily program is part of Pro. The moves were picked by how often and where you train.',
                           ),
                     style: ince(15),
                   ),

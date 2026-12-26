@@ -337,17 +337,20 @@ class _GokSahneState extends State<GokSahne>
     final indi = g.sabah - o;
     final c = context;
     final dk = g.saat(gd);
+    final boy = widget.birim.isEmpty
+        ? widget.yaz(yuvarla)
+        : '${widget.yaz(yuvarla)}\u00A0${widget.birim}';
     _ust.value = gd > 1436
         ? c.m(
             'Yarın sabah yeniden ${widget.yaz(g.sabah)}',
             'Back to {0} tomorrow',
             [widget.yaz(g.sabah)],
           )
-        : c.m(
-            '${saatteYaz(c, dk)} ${widget.yaz(yuvarla)}${widget.birim.isEmpty ? '' : ' ${widget.birim}'}',
-            '{0} {1} {2}',
-            [widget.yaz(yuvarla), widget.birim, saatteYaz(c, dk)],
-          );
+        // Sayı ile birim tek değer: sağdan sola yazıda ikisi ayrılmaz.
+        : c.m('${saatteYaz(c, dk)} $boy', '{0} {1}§height, time', [
+            boy,
+            saatteYaz(c, dk),
+          ]);
     final gece = (g.yatis - g.kalkis) % 1440;
     _yan.value = gd <= _simdi
         ? indi < .05

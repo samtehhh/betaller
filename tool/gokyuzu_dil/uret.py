@@ -62,7 +62,7 @@ def al(dil, *dosyalar):
     for d in dosyalar:
         for i, t in oku(d).items():
             m[n[int(i)]] = t
-    json.dump(m, open(f'{K}{dil}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(m, open(f'{K}{dil}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     denetle(dil)
 
 

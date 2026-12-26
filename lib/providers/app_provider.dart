@@ -2419,7 +2419,7 @@ class AppProvider extends ChangeNotifier {
 
   // ── Reset ────────────────────────────────────────────────────────
 
-  void resetAllData() async {
+  Future<void> resetAllData() async {
     _profile = null;
     _heightRecords = [];
     _completedRoutineIds = [];
@@ -2464,11 +2464,26 @@ class AppProvider extends ChangeNotifier {
     _sleepLog = {};
     _waterLog = {};
     _scoreHistory = {};
+    // A new start is not a return after days away, and it has not used up
+    // its one postponed reading.
+    _lastOpenDate = '';
+    _daysAway = 0;
+    _measurePostponedOn = '';
     _rawBlob = {};
     final prefs = await SharedPreferences.getInstance();
     await prefs.remove('glowup_app_data');
+    // The copies kept for a migration or an unreadable save hold the same
+    // name, birth date and heights, so they go too.
+    for (final key in prefs.getKeys().toList()) {
+      if (key == 'glowup_app_data_corrupt' ||
+          key.startsWith('glowup_app_data_backup_v')) {
+        await prefs.remove(key);
+      }
+    }
 
     _initRoutines();
+    // Language, units and Pro stay, also when the app closes right after.
+    await _saveData();
     notifyListeners();
   }
 

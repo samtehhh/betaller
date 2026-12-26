@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "BeTaller använder kameran för att ta dina framstegs- och hållningsbilder.";
 NSPhotoLibraryUsageDescription = "BeTaller öppnar ditt bildbibliotek så att du kan välja en framstegs- eller hållningsbild.";
-NSPhotoLibraryAddUsageDescription = "BeTaller öppnar ditt bildbibliotek så att du kan välja en framstegs- eller hållningsbild.";
+NSPhotoLibraryAddUsageDescription = "BeTaller sparar resultatkortet och rapporterna du delar i ditt bildbibliotek.";

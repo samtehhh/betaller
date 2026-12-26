@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "BeTaller ใช้กล้องเพื่อถ่ายรูปความคืบหน้าและรูปท่าทางของคุณ";
 NSPhotoLibraryUsageDescription = "BeTaller เปิดคลังรูปภาพเพื่อให้คุณเลือกรูปความคืบหน้าหรือรูปท่าทาง";
-NSPhotoLibraryAddUsageDescription = "BeTaller เปิดคลังรูปภาพเพื่อให้คุณเลือกรูปความคืบหน้าหรือรูปท่าทาง";
+NSPhotoLibraryAddUsageDescription = "BeTaller บันทึกการ์ดผลลัพธ์และรายงานที่คุณแชร์ลงในคลังรูปภาพ";

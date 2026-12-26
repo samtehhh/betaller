@@ -22,7 +22,7 @@ YAZI = {
     'ko': ('yazi/Korece.ttf', 900, 100, 1.1, -.04, .86),
     'zh': ('yazi/Cince.ttf', 900, 100, 1.1, 0, .88),
     'zh_Hant': ('yazi/CinceG.ttf', 900, 100, 1.1, 0, .88),
-    'vi': (None, 800, 76, 1.06, -.018, .94),
+    'vi': (None, 800, 76, 1.16, -.018, .94),
 }
 LATIN = (None, 800, 76, .95, -.018, 1)
 EN = {'iphone': (1320, 2868), 'ipad': (2064, 2752)}
@@ -33,7 +33,8 @@ class Kur:
         s.dil, s.c = dil, cihaz
         s.W, s.H = EN[cihaz]
         s.pad = cihaz == 'ipad'
-        s.ham = f'{ham}/{dil}/{cihaz}'
+        # Portekiz: başlık kendi Portekizcesi, uygulama ekranı ortak 'pt'.
+        s.ham = f'{ham}/{dict(pt_PT="pt").get(dil, dil)}/{cihaz}'
         s.yer = json.load(open(s.ham + '/yer.json', encoding='utf-8'))
         s.CW, s.CH = (3096, 4128) if s.pad else (1320, 2868)
         s.ker = 44 if s.pad else 18
@@ -160,7 +161,8 @@ h1{{font-family:Bas,Archivo;font-weight:{ag};font-stretch:{en}%;line-height:{sat
         ust = 150
         if n == 1:
             if P:
-                return (s.gok(25913476, '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', 300, -400, 1800)
+                # Hilal burada başlığa değiyordu; gövde tabletin arkasında biter.
+                return (s.gok('25913476-aysiz', '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', 250, -400, 1800)
                         + s.h1(1, sol, 330, 950, 1000, cap) + s.tel('boyum', 212, 1360, 1640))
             return (s.gok(25913476, '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', -110, -12, 1560)
                     + s.h1(1, sol, 740, 700, 680, cap) + s.tel('boyum', 210, 1480, 1130))

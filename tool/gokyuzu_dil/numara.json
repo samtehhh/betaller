@@ -1711,5 +1711,12 @@
 "Your first reading is {0}. Measure again and Pro works out how much you grow in a year.",
 "Your first reading is {0}. Measure once a month and Pro works out how much you grow in a year, starting {1}.",
 "Name§routine",
-"Waiting for approval. Pro opens on its own once it comes."
+"Waiting for approval. Pro opens on its own once it comes.",
+"Pro tells you what to do each day and narrows your prediction with each month you measure.",
+"This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.",
+"A range that narrows month by month",
+"The daily program is part of Pro. The moves were picked by how often and where you train.",
+"The range that narrows month by month is part of Pro.",
+"{0} {1}§height, time",
+"Every month you measure sharpens this estimate."
 ]

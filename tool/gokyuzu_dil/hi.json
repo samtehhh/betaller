@@ -1520,5 +1520,12 @@
   "With this reading the height you can reach is {0}.": "इस माप से तुम {0} तक पहुँच सकते हो।",
   "{0} readings so far": "अब तक {0} माप",
   "Name§routine": "नाम",
-  "Waiting for approval. Pro opens on its own once it comes.": "मंज़ूरी का इंतज़ार है। मिलते ही Pro अपने आप खुल जाएगा।"
+  "Waiting for approval. Pro opens on its own once it comes.": "मंज़ूरी का इंतज़ार है। मिलते ही Pro अपने आप खुल जाएगा।",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "रोज़ का प्रोग्राम Pro का हिस्सा है। एक्सरसाइज़ इस हिसाब से चुनी गई हैं कि तुम हफ़्ते में कितने दिन और कहाँ ट्रेनिंग करते हो।",
+  "A range that narrows month by month": "हर महीने छोटा होता दायरा",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "Pro बताता है कि रोज़ क्या करना है और हर महीने के माप से अनुमान को सटीक करता है।",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "यह नतीजा तुम्हारा है और खुला रहेगा। Pro बताता है कि रोज़ क्या करना है और हर महीने के माप से दायरा छोटा करता है।",
+  "The range that narrows month by month is part of Pro.": "हर महीने छोटा होता दायरा Pro का हिस्सा है।",
+  "{0} {1}§height, time": "{1} {0}",
+  "Every month you measure sharpens this estimate.": "हर महीने का माप इस अनुमान को और सटीक करता है।"
 }

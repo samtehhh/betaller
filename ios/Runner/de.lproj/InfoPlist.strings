@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "BeTaller nutzt die Kamera für deine Fortschritts- und Haltungsfotos.";
 NSPhotoLibraryUsageDescription = "BeTaller öffnet deine Mediathek, damit du ein Fortschritts- oder Haltungsfoto auswählen kannst.";
-NSPhotoLibraryAddUsageDescription = "BeTaller öffnet deine Mediathek, damit du ein Fortschritts- oder Haltungsfoto auswählen kannst.";
+NSPhotoLibraryAddUsageDescription = "BeTaller speichert die Ergebniskarte und die Berichte, die du teilst, in deiner Mediathek.";

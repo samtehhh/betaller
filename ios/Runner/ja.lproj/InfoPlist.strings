@@ -1,4 +1,4 @@
 CFBundleDisplayName = "BeTaller";
 NSCameraUsageDescription = "BeTallerは、成長の記録写真と姿勢の写真を撮るためにカメラを使います。";
 NSPhotoLibraryUsageDescription = "BeTallerは、成長の記録写真や姿勢の写真を選べるように写真ライブラリを開きます。";
-NSPhotoLibraryAddUsageDescription = "BeTallerは、成長の記録写真や姿勢の写真を選べるように写真ライブラリを開きます。";
+NSPhotoLibraryAddUsageDescription = "BeTallerは、共有した結果カードとレポートを写真ライブラリに保存します。";

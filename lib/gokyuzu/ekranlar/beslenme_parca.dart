@@ -126,7 +126,7 @@ class ProteinCetveli extends StatelessWidget {
     // Malaycada "Makan" (yemek) düşer, "Tengah Hari", "Malam" kalır.
     String kisa(String s) => switch (l.localeName) {
       'tr' => s.split(' ').first,
-      'ms' when s.startsWith('Makan ') => s.substring(6),
+      'ms' when s.startsWith('Makan ') => s[6].toUpperCase() + s.substring(7),
       _ => s,
     };
     return Dolan(
@@ -202,11 +202,20 @@ class _ProteinBoya extends CustomPainter {
     }
     final p = Paint();
     const cy = ust + yuk + 6;
+    final hx = math.min(x(hedef.toDouble()), s.width - 2);
+    final hedefYazi = '$hedef\u00A0${birimL('g')}';
+    final hedefStil = yazi(12.5, k: 700, sat: 1);
+    final hedefEn = (TextPainter(
+      text: TextSpan(text: hedefYazi, style: hedefStil),
+      textDirection: TextDirection.ltr,
+    )..layout()).width;
     for (var g = 0; g <= uc; g += 5) {
       final uzun = g % 20 == 0;
       p.color = Renk.kemik.withValues(alpha: uzun ? .6 : .26);
       c.drawRect(Rect.fromLTWH(x(g.toDouble()), cy, 1.5, uzun ? 11 : 6), p);
-      if (uzun && (g - hedef).abs() * s.width / uc > 34) {
+      // Hedefin yazısı çizgisinin soluna uzanır; ara sayı ona değmez.
+      final gx = x(g.toDouble());
+      if (uzun && (gx + 14 < hx + 2 - hedefEn || gx - 14 > hx + 2)) {
         yaziCiz(
           c,
           '$g',
@@ -217,16 +226,9 @@ class _ProteinBoya extends CustomPainter {
       }
     }
     // Hedef çizgisi blokların üstünden geçer.
-    final hx = math.min(x(hedef.toDouble()), s.width - 2);
     p.color = Renk.kemik;
     c.drawRect(Rect.fromLTWH(hx, ust - 4, 2, yuk + 21), p);
-    yaziCiz(
-      c,
-      '$hedef\u00A0${birimL('g')}',
-      yazi(12.5, k: 700, sat: 1),
-      Offset(hx + 2, cy + 15),
-      yasla: 1,
-    );
+    yaziCiz(c, hedefYazi, hedefStil, Offset(hx + 2, cy + 15), yasla: 1);
   }
 
   @override

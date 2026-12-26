@@ -96,6 +96,9 @@ Future<void> _hikaye(AppProvider p, String dil, Locale yer, bool fit) async {
   (j['profile'] as Map)['currentHeight'] = 167.9;
   if (_kiz) (j['profile'] as Map)['gender'] = 'female';
   (j['customRoutines'] as List).first['title'] = is_;
+  // Bugünün fotoğrafı da bu sabahın boyunu yazar.
+  (j['progressPhotos'] as List).cast<Map<String, dynamic>>().last['height'] =
+      167.9;
   if (fit) j['volumeUnitPref'] = 'oz';
   await prefs.setString('glowup_app_data', jsonEncode(j));
   await p.loadData();
@@ -222,6 +225,11 @@ void main() {
       Navigator.of(n).popUntil((r) => r.isFirst);
       await c.bekle(kez: 2);
 
+      // Kare "uyanınca ölç" der: ekran da sabahı gösterir.
+      final saat = Kabuk.saat;
+      final b0 = DateTime.now();
+      Kabuk.saat = () => DateTime(b0.year, b0.month, b0.day, 7, 10);
+      addTearDown(() => Kabuk.saat = saat);
       olcAc(n);
       await c.bekle(kez: 10);
       await cek('olc');
@@ -245,6 +253,7 @@ void main() {
         },
       };
       Navigator.of(n).popUntil((r) => r.isFirst);
+      Kabuk.saat = saat;
 
       await t.runAsync(
         () => File(

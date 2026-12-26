@@ -1520,5 +1520,12 @@
   "With this reading the height you can reach is {0}.": "Com esta medição, a altura que você pode alcançar é {0}.",
   "{0} readings so far": "{0|one=# medição até agora|other=# medições até agora}",
   "Name§routine": "Nome",
-  "Waiting for approval. Pro opens on its own once it comes.": "Aguardando aprovação. Quando chegar, o Pro abre sozinho."
+  "Waiting for approval. Pro opens on its own once it comes.": "Aguardando aprovação. Quando chegar, o Pro abre sozinho.",
+  "The daily program is part of Pro. The moves were picked by how often and where you train.": "O programa diário faz parte do Pro. Os exercícios foram escolhidos de acordo com quantos dias e onde você treina.",
+  "A range that narrows month by month": "Uma faixa que estreita mês a mês",
+  "Pro tells you what to do each day and narrows your prediction with each month you measure.": "O Pro diz o que fazer a cada dia e deixa sua estimativa mais precisa a cada mês que você mede.",
+  "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Este resultado é seu e continua sempre disponível. O Pro diz o que fazer a cada dia e estreita a faixa a cada mês que você mede.",
+  "The range that narrows month by month is part of Pro.": "A faixa que estreita mês a mês faz parte do Pro.",
+  "{0} {1}§height, time": "{0} {1}",
+  "Every month you measure sharpens this estimate.": "Cada mês que você mede deixa esta estimativa mais precisa."
 }
