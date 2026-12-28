@@ -61,7 +61,7 @@ class PlanListe extends StatelessWidget {
 
     void isaret(String k) {
       final vardi = p.nutritionCheckDone(k);
-      if (!vardi && !kapidanGec(context, Ozellik.beslenme)) return;
+      if (!vardi && !kapidanGec(context, Ozellik.bugunOgun)) return;
       vardi ? Haptics.select() : Haptics.success();
       p.toggleNutritionCheck(k);
     }
@@ -91,6 +91,11 @@ class PlanListe extends StatelessWidget {
                   acik: p.nutritionCheckDone(k),
                   cizgi: i > 0,
                   isaret: () => isaret(k),
+                  son:
+                      p.nutritionCheckDone(k) ||
+                          acikMi(context, Ozellik.bugunOgun)
+                      ? null
+                      : const Simge(Cizim.kilit, boy: 18, renk: Renk.sonuk),
                 ),
             ],
           ),
@@ -281,7 +286,7 @@ class PlanHaftaMenusu extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 8),
-              for (final x in m.meals)
+              for (final (i, x) in m.meals.indexed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 5),
                   child: Row(
@@ -294,18 +299,21 @@ class PlanHaftaMenusu extends StatelessWidget {
                           style: yazi(15.5, k: 620, sat: 1.3),
                         ),
                       ),
-                      Expanded(
-                        child: Text(
-                          context.sayi(
-                            x.items
-                                .map((i) => foodLabel(l, i.food.id))
-                                .join(virgul(context)),
+                      if (i > 0 && !acikMi(context, Ozellik.bugunOgun))
+                        const Simge(Cizim.kilit, boy: 16, renk: Renk.sonuk)
+                      else
+                        Expanded(
+                          child: Text(
+                            context.sayi(
+                              x.items
+                                  .map((i) => foodLabel(l, i.food.id))
+                                  .join(virgul(context)),
+                            ),
+                            maxLines: 3,
+                            overflow: TextOverflow.ellipsis,
+                            style: ince(15),
                           ),
-                          maxLines: 3,
-                          overflow: TextOverflow.ellipsis,
-                          style: ince(15),
                         ),
-                      ),
                     ],
                   ),
                 ),

@@ -6,6 +6,7 @@ import '../models/routine.dart';
 import '../providers/app_provider.dart';
 import '../services/analytics.dart';
 import '../utils/daily_targets.dart';
+import '../utils/move_catalog.dart';
 import 'ekranlar/antrenman.dart';
 import 'ekranlar/ayar.dart';
 import 'ekranlar/basarim.dart';
@@ -28,6 +29,7 @@ import 'ekranlar/saglik.dart';
 import 'ekranlar/skor.dart';
 import 'ekranlar/tarif.dart';
 import 'ilk_gun_veri.dart' show DeneyAdimi;
+import 'kilit.dart';
 import 'parcalar.dart';
 
 // Bütün ekranların kapısı. Ekranlar birbirini doğrudan kurmaz, buradan açar.
@@ -69,33 +71,23 @@ Future<void> olcAc(
   ),
 );
 
-/// [hakHarca] false ise oturum ücretsiz haftalık antrenmandan sayılmaz.
 Future<void> antrenmanAc(
   BuildContext context, {
   required List<MoveDose> hareketler,
   required String baslik,
   Set<String> biten = const {},
+  bool kapili = false,
   required ValueChanged<String> bitince,
-  bool hakHarca = true,
-}) {
-  // ignore: invalid_use_of_visible_for_testing_member
-  final ekran = GlobalKey<AntrenmanEkraniState>();
-  return sahneAc(
-    context,
-    AntrenmanEkrani(
-      key: ekran,
-      hareketler: hareketler,
-      baslik: baslik,
-      biten: biten,
-      bitince: (id) {
-        bitince(id);
-        // Hak, oturumda biten hareket varsa harcanır.
-        // ignore: invalid_use_of_visible_for_testing_member
-        if (!hakHarca) ekran.currentState?.motor.buOturum.clear();
-      },
-    ),
-  );
-}
+}) => sahneAc(
+  context,
+  AntrenmanEkrani(
+    hareketler: hareketler,
+    baslik: baslik,
+    biten: biten,
+    kapili: kapili,
+    bitince: bitince,
+  ),
+);
 
 Route<bool>? _pro;
 
@@ -142,8 +134,12 @@ Future<void> raporAc(BuildContext c) => sayfaAc(c, const RaporEkrani());
 
 // ── Plan ───────────────────────────────────────────────────────────────
 
-Future<void> hareketAc(BuildContext c, Routine r, {MoveDose? doz}) =>
-    sayfaAc(c, HareketEkrani(hareket: r, doz: doz));
+/// Hareketin videosu ve set sayacı antrenmanla aynı kapıdan geçer.
+Future<void> hareketAc(BuildContext c, Routine r, {MoveDose? doz}) async {
+  if (moveGroupOf(r.id) != null && !kapidanGec(c, Ozellik.antrenman)) return;
+  await sayfaAc(c, HareketEkrani(hareket: r, doz: doz));
+}
+
 Future<void> kitaplikAc(BuildContext c) => sayfaAc(c, const KitaplikEkrani());
 Future<void> rutinKurAc(BuildContext c) => sayfaAc(c, const RutinKurEkrani());
 

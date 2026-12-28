@@ -11,7 +11,9 @@ import '../../services/uyanik.dart';
 import '../../utils/daily_targets.dart';
 import '../../utils/exercise_guides.dart';
 import '../../utils/localized_data.dart';
+import '../../utils/move_catalog.dart';
 import '../eylem.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../tema.dart';
 import 'hareket_alet.dart';
@@ -79,6 +81,17 @@ class _HareketEkraniState extends State<HareketEkrani>
   void didChangeAppLifecycleState(AppLifecycleState a) {
     if (a == AppLifecycleState.paused || a == AppLifecycleState.hidden) {
       _s?.durdur();
+    }
+    // Ücretsiz gün arkadayken bittiyse sayfa da kapanır.
+    if (a == AppLifecycleState.resumed &&
+        moveGroupOf(widget.hareket.id) != null &&
+        !acikMi(context, Ozellik.antrenman, dinle: false)) {
+      final yol = ModalRoute.of(context);
+      if (yol != null && !yol.isFirst) {
+        Navigator.of(context)
+          ..popUntil((r) => r == yol)
+          ..pop();
+      }
     }
   }
 

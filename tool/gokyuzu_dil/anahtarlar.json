@@ -365,15 +365,6 @@
   ],
   "deger": "[kalanAliskanlik]"
  },
- "That was this week's free workout": {
-  "tr": [
-   "Bu haftanın ücretsiz antrenmanı buydu"
-  ],
-  "yer": [
-   "ekranlar/antrenman_bitis.dart"
-  ],
-  "deger": ""
- },
  "min": {
   "tr": [
    "dk"
@@ -2260,6 +2251,15 @@
   ],
   "deger": ""
  },
+ "g of protein, your daily goal": {
+  "tr": [
+   "g protein, günlük hedefin"
+  ],
+  "yer": [
+   "ekranlar/beslenme_ogun.dart"
+  ],
+  "deger": ""
+ },
  "g of protein eaten, goal {0} g": {
   "tr": [
    "g protein yedin, hedef ${hedef} g"
@@ -2277,6 +2277,16 @@
    "ekranlar/beslenme_ogun.dart",
    "ekranlar/tarif.dart",
    "ekranlar/tarif_ayrinti.dart"
+  ],
+  "deger": ""
+ },
+ "The other days of the week are part of Pro": {
+  "tr": [
+   "Haftanın öteki günleri Pro'da"
+  ],
+  "yer": [
+   "ekranlar/beslenme_ogun.dart",
+   "ekranlar/plan_hafta_menu.dart"
   ],
   "deger": ""
  },
@@ -4353,6 +4363,7 @@
   ],
   "yer": [
    "ekranlar/bugun_alt_gorev.dart",
+   "ekranlar/plan_program.dart",
    "ekranlar/plan_seviye.dart",
    "ekranlar/rapor.dart"
   ],
@@ -6379,12 +6390,15 @@
  },
  "{0} moves": {
   "tr": [
-   "${ids.length} hareket"
+   "${ids.length} hareket",
+   "${toplam} hareket",
+   "${kLibraryMoves.length} hareket"
   ],
   "yer": [
-   "ekranlar/kitaplik.dart"
+   "ekranlar/kitaplik.dart",
+   "ekranlar/plan_bugun_alt.dart"
   ],
-  "deger": "[ ids.length, ]"
+  "deger": "[ kLibraryMoves.length, ]"
  },
  "Moves": {
   "tr": [
@@ -8091,9 +8105,9 @@
   ],
   "deger": ""
  },
- "1 workout a week": {
+ "Workouts and meals on day one": {
   "tr": [
-   "Haftada 1 antrenman"
+   "İlk gün antrenman ve öğünler"
   ],
   "yer": [
    "ekranlar/paywall_parca.dart"
@@ -8308,6 +8322,15 @@
   ],
   "deger": ""
  },
+ "{0} g to go.": {
+  "tr": [
+   "${kalan} g kaldı."
+  ],
+  "yer": [
+   "ekranlar/plan_beslenme.dart"
+  ],
+  "deger": "[kalan]"
+ },
  "{0} g to go. {1} at {2} brings {3} g.": {
   "tr": [
    "${kalan} g kaldı. ${saatGosterMetin(siradaki.time)} ${mealSlotLabel(l, siradaki.slot).toLowerCase()} ${siradaki.protein.round()} g getiriyor."
@@ -8353,12 +8376,14 @@
   ],
   "deger": ""
  },
- "Ticking off your meals is part of Pro": {
+ "Every meal with its amounts is in Pro": {
   "tr": [
-   "Yediklerini işaretlemek Pro'da"
+   "Bütün öğünler ve gramları Pro'da"
   ],
   "yer": [
-   "ekranlar/plan_beslenme.dart"
+   "ekranlar/plan_beslenme.dart",
+   "ekranlar/plan_hafta_menu.dart",
+   "ekranlar/yapraklar_ogun.dart"
   ],
   "deger": ""
  },
@@ -8554,18 +8579,9 @@
   ],
   "deger": ""
  },
- "One workout a week is free. This week's is still yours.": {
+ "How to do each move and the set timer are part of Pro": {
   "tr": [
-   "Haftada bir antrenman ücretsiz. Bu haftanınki duruyor."
-  ],
-  "yer": [
-   "ekranlar/plan_bugun.dart"
-  ],
-  "deger": ""
- },
- "This week's free workout is done": {
-  "tr": [
-   "Bu haftanın ücretsiz antrenmanı bitti"
+   "Nasıl yapıldığı ve set sayacı Pro'da"
   ],
   "yer": [
    "ekranlar/plan_bugun.dart"
@@ -8864,15 +8880,6 @@
    "ekranlar/plan_hafta_menu.dart"
   ],
   "deger": "[ m.protein.round(), binlik(context, m.calcium), binlik(context, m.kcal), ]"
- },
- "The other days of the week are part of Pro": {
-  "tr": [
-   "Haftanın öteki günleri Pro'da"
-  ],
-  "yer": [
-   "ekranlar/plan_hafta_menu.dart"
-  ],
-  "deger": ""
  },
  " each side": {
   "tr": [
@@ -9669,6 +9676,24 @@
   ],
   "deger": ""
  },
+ "Both done": {
+  "tr": [
+   "İkisi de tamam"
+  ],
+  "yer": [
+   "ekranlar/rapor.dart"
+  ],
+  "deger": ""
+ },
+ "{0} of 2 done": {
+  "tr": [
+   "2 hedeften ${n} tamam"
+  ],
+  "yer": [
+   "ekranlar/rapor.dart"
+  ],
+  "deger": "[n]"
+ },
  "All three done": {
   "tr": [
    "Üçü de tamam"
@@ -9831,6 +9856,15 @@
    "ekranlar/rapor.dart"
   ],
   "deger": "[haftaGunu(context, zayif + 1)]"
+ },
+ "You met this week's goals.": {
+  "tr": [
+   "Bu haftanın hedefleri tamam."
+  ],
+  "yer": [
+   "ekranlar/rapor.dart"
+  ],
+  "deger": ""
  },
  "All three goals met and every day is full.": {
   "tr": [
@@ -11299,15 +11333,6 @@
   ],
   "deger": "[ mealSlotLabel(l, m.meals[ilk].slot), saatGosterMetin(m.meals[ilk].time), ]"
  },
- "Every meal with its amounts is in Pro": {
-  "tr": [
-   "Bütün öğünler ve gramları Pro'da"
-  ],
-  "yer": [
-   "ekranlar/yapraklar_ogun.dart"
-  ],
-  "deger": ""
- },
  "Open the meal plan": {
   "tr": [
    "Yemek planını aç"
@@ -11740,9 +11765,27 @@
   ],
   "deger": "[h]"
  },
- "This week's free workout is done. Pro has a new one every day.": {
+ "Your free day ends today {0}. After that, workouts and meals are part of Pro.": {
   "tr": [
-   "Bu haftanın ücretsiz antrenmanı bitti. Pro'da her gün yenisi var."
+   "Ücretsiz günün bugün ${s} bitiyor. Sonrasında antrenmanlar ve öğünler Pro'da."
+  ],
+  "yer": [
+   "kilit.dart"
+  ],
+  "deger": "[s]"
+ },
+ "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": {
+  "tr": [
+   "Ücretsiz günün yarın ${s} bitiyor. Sonrasında antrenmanlar ve öğünler Pro'da."
+  ],
+  "yer": [
+   "kilit.dart"
+  ],
+  "deger": "[s]"
+ },
+ "Workouts are part of Pro. There is a new one every day.": {
+  "tr": [
+   "Antrenmanlar Pro'da. Her gün yenisi var."
   ],
   "yer": [
    "kilit.dart"
@@ -11900,7 +11943,7 @@
   "yer": [
    "sahne.dart"
   ],
-  "deger": "[boy, saatteYaz(c, dk)]"
+  "deger": "[ boy, saatteYaz(c, dk), ]"
  },
  "Your tallest moment of the day": {
   "tr": [
@@ -12220,6 +12263,24 @@
  "Water, meals and sleep": {
   "tr": [
    "Su, öğün ve uyku"
+  ],
+  "yer": [
+   "ek"
+  ],
+  "deger": ""
+ },
+ "Water and sleep": {
+  "tr": [
+   "Su ve uyku"
+  ],
+  "yer": [
+   "ek"
+  ],
+  "deger": ""
+ },
+ "Log both here. Hit the target and the habit ticks itself.": {
+  "tr": [
+   "İkisini de buradan yazarsın. Hedefine varınca o iş kendiliğinden tiklenir."
   ],
   "yer": [
    "ek"

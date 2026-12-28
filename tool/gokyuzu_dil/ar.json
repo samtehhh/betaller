@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "هذه النتيجة لك وتبقى مفتوحة. يخبرك Pro بما تفعله كل يوم ويضيّق النطاق مع كل شهر تقيس فيه.",
   "The range that narrows month by month is part of Pro.": "النطاق الذي يضيق شهرًا بعد شهر جزء من Pro.",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "كل شهر تقيس فيه يجعل هذا التوقع أدق."
+  "Every month you measure sharpens this estimate.": "كل شهر تقيس فيه يجعل هذا التوقع أدق.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "ينتهي يومك المجاني اليوم {0}. بعد ذلك تصبح التمارين والوجبات جزءًا من Pro.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "ينتهي يومك المجاني غدًا {0}. بعد ذلك تصبح التمارين والوجبات جزءًا من Pro.",
+  "Workouts are part of Pro. There is a new one every day.": "التمارين جزء من Pro. هناك تمرين جديد كل يوم.",
+  "How to do each move and the set timer are part of Pro": "طريقة أداء كل حركة ومؤقت المجموعات جزء من Pro",
+  "Workouts and meals on day one": "التمارين والوجبات في اليوم الأول",
+  "g of protein, your daily goal": "g من البروتين، هدفك اليومي",
+  "{0} g to go.": "بقي {0} g.",
+  "Both done": "انتهى الاثنان",
+  "{0} of 2 done": "انتهى {0} من 2",
+  "You met this week's goals.": "حققت أهداف هذا الأسبوع.",
+  "Water and sleep": "الماء والنوم",
+  "Log both here. Hit the target and the habit ticks itself.": "سجّل الاثنين هنا. عندما تبلغ هدفك تُنجز العادة تلقائيًا."
 }

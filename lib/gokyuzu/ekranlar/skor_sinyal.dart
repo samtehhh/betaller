@@ -8,6 +8,7 @@ import '../../providers/app_provider.dart';
 import '../../utils/betaller_score.dart';
 import '../../utils/num_format.dart';
 import '../eylem.dart';
+import '../kilit.dart';
 import '../tema.dart';
 import '../yollar.dart';
 import 'yapraklar.dart';
@@ -48,10 +49,19 @@ String _su(AppProvider p, num litre, {bool hedef = false}) {
 }
 
 /// Puanın neye dayandığı, tek cümle.
-String sinyalNeden(AppLocalizations l, FactorResult r, AppProvider p) {
+String sinyalNeden(
+  BuildContext context,
+  AppLocalizations l,
+  FactorResult r,
+  AppProvider p,
+) {
   final f = r.facts;
   int i(String k) => (f[k] ?? 0).toInt();
-  if (!r.counted) return l.anBGrowthAdult;
+  if (!r.counted) {
+    return r.factor == ScoreFactor.training
+        ? kilitNedeni(context, Ozellik.antrenman)
+        : l.anBGrowthAdult;
+  }
   final var_ = r.hasData;
   return switch (r.factor) {
     ScoreFactor.training =>
@@ -188,7 +198,7 @@ List<ScoreFactor> puanIcinGereken(BetallerScore s) {
     ScoreFactor.posture,
   ]) {
     if (veri >= sayilan * kMinScoreCoverage) break;
-    if (s.factor(f).hasData) continue;
+    if (!s.factor(f).counted || s.factor(f).hasData) continue;
     o.add(f);
     veri += s.factor(f).weight;
   }

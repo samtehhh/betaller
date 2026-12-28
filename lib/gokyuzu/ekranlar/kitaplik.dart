@@ -7,6 +7,7 @@ import '../../providers/app_provider.dart';
 import '../../utils/daily_targets.dart';
 import '../../utils/move_catalog.dart';
 import '../eylem.dart';
+import '../kilit.dart';
 import '../olcek.dart';
 import '../parcalar.dart';
 import '../tema.dart';
@@ -164,11 +165,13 @@ class _KitaplikEkraniState extends State<KitaplikEkrani> {
       children: [
         AltSayfa(
           ad: context.m('Hareketler', 'Moves'),
-          alt: context.m(
-            '$toplam hareket, hepsinin yapılışı içinde',
-            '{0} moves, each with its how-to',
-            [toplam],
-          ),
+          alt: !acikMi(context, Ozellik.antrenman)
+              ? context.m('$toplam hareket', '{0} moves', [toplam])
+              : context.m(
+                  '$toplam hareket, hepsinin yapılışı içinde',
+                  '{0} moves, each with its how-to',
+                  [toplam],
+                ),
           gorsel: 'assets/gokyuzu/ufuk-saha.webp',
           kaydir: _k,
           ufukAlti: _AramaAlani(

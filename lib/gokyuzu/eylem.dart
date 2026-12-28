@@ -14,6 +14,7 @@ import '../services/notification_service.dart';
 import '../utils/daily_targets.dart';
 import '../utils/haptics.dart';
 import '../utils/meal_plan.dart';
+import '../utils/move_catalog.dart';
 import 'depo.dart';
 import 'ekranlar/bildirim.dart' show bildirimIzniVarMi;
 import 'kilit.dart';
@@ -68,7 +69,7 @@ void olcumSil(BuildContext context, String gun, {int? dakika}) {
 
 /// Bugünün listesinde [id] varsa ve bitmemişse tikler.
 void bagliTik(AppProvider p, String id) {
-  final r = p.todayRoutines.where((x) => x.id == id).firstOrNull;
+  final r = p.todayPlanRoutines.where((x) => x.id == id).firstOrNull;
   if (r != null && !r.completed) p.toggleRoutine(id);
 }
 
@@ -99,15 +100,17 @@ bool uykuYaz(BuildContext context, double saat) {
   return true;
 }
 
-/// Hareket ya da alışkanlık tiki. Kaldırmak her zaman serbest.
+/// Hareket ya da alışkanlık tiki. Hareketinki antrenmanla aynı kapıdan geçer;
+/// kaldırmak her zaman serbest.
 /// (Titreşimi veri katmanı verir.)
 bool isaretle(BuildContext context, String id) {
   final p = context.read<AppProvider>();
   final r = p.allRoutines.where((x) => x.id == id).firstOrNull;
   if (r == null) return false;
-  if (!r.completed && !kapidanGec(context, Ozellik.hareketIsareti)) {
-    return false;
-  }
+  final kapi = moveGroupOf(id) == null
+      ? Ozellik.aliskanlikIsareti
+      : Ozellik.antrenman;
+  if (!r.completed && !kapidanGec(context, kapi)) return false;
   p.toggleRoutine(id);
   return true;
 }
@@ -123,7 +126,7 @@ class BugunAntrenman {
 
   factory BugunAntrenman.oku(AppProvider p) {
     final doz = {for (final m in p.todayMoves) m.routineId: m};
-    final l = p.todayRoutines.where((r) => doz.containsKey(r.id)).toList();
+    final l = p.todayPlanRoutines.where((r) => doz.containsKey(r.id)).toList();
     return BugunAntrenman(
       p.todayPlanDay,
       [for (final r in l) doz[r.id]!],
@@ -170,6 +173,7 @@ void antrenmanBaslat(BuildContext context) {
     baslik: planKindLabel(AppLocalizations.of(context)!, a.gun.kind),
     // Bitmiş antrenman "tekrar yap" ile baştan oynar.
     biten: a.bitti ? const {} : a.biten,
+    kapili: true,
     bitince: (id) => bagliTik(p, id),
   );
 }
@@ -255,7 +259,7 @@ double yenenProtein(AppProvider p, DayMenu m) {
 bool ogunIsaretle(BuildContext context, int i) {
   final p = context.read<AppProvider>();
   final vardi = ogunYendi(p, i);
-  if (!vardi && !kapidanGec(context, Ozellik.beslenme)) return false;
+  if (!vardi && !kapidanGec(context, Ozellik.bugunOgun)) return false;
   vardi ? Haptics.select() : Haptics.success();
   final m = bugunMenu(context, p);
   p.toggleNutritionCheck('meal$i');

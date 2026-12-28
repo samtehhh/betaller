@@ -1527,5 +1527,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Dieses Ergebnis gehört dir und bleibt immer sichtbar. Pro sagt dir, was du jeden Tag tun kannst, und macht den Bereich mit jedem Monat, den du misst, enger.",
   "The range that narrows month by month is part of Pro.": "Den Bereich, der Monat für Monat enger wird, gibt es mit Pro.",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "Jeder Monat, den du misst, macht diese Prognose genauer."
+  "Every month you measure sharpens this estimate.": "Jeder Monat, den du misst, macht diese Prognose genauer.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "Dein Gratis-Tag endet heute {0}. Danach gibt es Training und Mahlzeiten mit Pro.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "Dein Gratis-Tag endet morgen {0}. Danach gibt es Training und Mahlzeiten mit Pro.",
+  "Workouts are part of Pro. There is a new one every day.": "Training gibt es mit Pro. Jeden Tag ein neues.",
+  "How to do each move and the set timer are part of Pro": "Die Anleitung zu jeder Übung und den Satz-Timer gibt es mit Pro",
+  "Workouts and meals on day one": "Training und Mahlzeiten am ersten Tag",
+  "g of protein, your daily goal": "g Protein, dein Tagesziel",
+  "{0} g to go.": "Noch {0} g.",
+  "Both done": "Beide geschafft",
+  "{0} of 2 done": "{0} von 2 geschafft",
+  "You met this week's goals.": "Du hast die Ziele dieser Woche geschafft.",
+  "Water and sleep": "Wasser und Schlaf",
+  "Log both here. Hit the target and the habit ticks itself.": "Trag hier beides ein. Erreichst du das Ziel, hakt sich die Gewohnheit selbst ab."
 }

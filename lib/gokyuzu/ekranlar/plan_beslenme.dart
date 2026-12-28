@@ -93,6 +93,9 @@ class _Protein extends StatelessWidget {
             'Bugünün proteini tamam',
             'You have all of today\'s protein',
           )
+        : !acikMi(context, Ozellik.bugunOgun) &&
+              (siradaki != m.meals.first || dakikaOku(siradaki.time) < dk)
+        ? context.m('$kalan\u00A0g kaldı.', '{0}\u00A0g to go.', [kalan])
         : dakikaOku(siradaki.time) >= dk
         ? context.m(
             '$kalan\u00A0g kaldı. ${saatGosterMetin(siradaki.time)} ${mealSlotLabel(l, siradaki.slot).toLowerCase()} ${siradaki.protein.round()}\u00A0g getiriyor.',
@@ -253,6 +256,9 @@ class _OgunlerState extends State<_Ogunler> {
         if (!ogunYendi(p, i)) i,
     ].firstOrNull;
     final acik = _elle ? _acik : ilkBos;
+    // Ücretsiz gün bitince yalnız ilk öğünün içi görünür.
+    final bugunAcik = acikMi(context, Ozellik.bugunOgun);
+    final gunYazi = ucretsizGunYazi(context);
     // "Şimdi" çizgisi sıradaki öğünün üstünde.
     var simdi = m.meals.indexWhere((x) => dakikaOku(x.time) > dk);
     if (simdi < 0) simdi = m.meals.length;
@@ -272,6 +278,8 @@ class _OgunlerState extends State<_Ogunler> {
             ogun: m.meals[i],
             yendi: ogunYendi(p, i),
             acik: acik == i,
+            kilitli: !bugunAcik && i > 0,
+            tikKilitli: !bugunAcik,
             ilk: i == 0 && simdi != 0,
             son: i == m.meals.length - 1 && simdi != m.meals.length,
             bosluk: i == m.meals.length - 1
@@ -280,10 +288,12 @@ class _OgunlerState extends State<_Ogunler> {
                               dakikaOku(m.meals[i].time)) /
                           60)
                       .clamp(0.0, 8.0),
-            ac: () => setState(() {
-              _elle = true;
-              _acik = acik == i ? null : i;
-            }),
+            ac: () => !bugunAcik && i > 0
+                ? kapidanGec(context, Ozellik.bugunOgun)
+                : setState(() {
+                    _elle = true;
+                    _acik = acik == i ? null : i;
+                  }),
             isaret: () {
               final once = ogunYendi(p, i);
               if (ogunIsaretle(context, i) && !once) {
@@ -293,15 +303,20 @@ class _OgunlerState extends State<_Ogunler> {
           ),
         ],
         if (simdi == m.meals.length) _Simdi(saatGoster(dk)),
-        if (!acikMi(context, Ozellik.beslenme))
+        if (gunYazi != null)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(Olcu.kenar, 14, Olcu.kenar, 0),
+            child: Text(context.sayi(gunYazi), style: ince(15)),
+          )
+        else if (!bugunAcik)
           Padding(
             padding: const EdgeInsets.fromLTRB(Olcu.kenar, 8, Olcu.kenar, 0),
             child: ProSatiri(
               context.m(
-                'Yediklerini işaretlemek Pro\'da',
-                'Ticking off your meals is part of Pro',
+                'Bütün öğünler ve gramları Pro\'da',
+                'Every meal with its amounts is in Pro',
               ),
-              dokun: () => kapidanGec(context, Ozellik.beslenme),
+              dokun: () => kapidanGec(context, Ozellik.bugunOgun),
             ),
           ),
       ],
@@ -356,7 +371,7 @@ class _Simdi extends StatelessWidget {
 
 class _Ogun extends StatelessWidget {
   final Meal ogun;
-  final bool yendi, acik, ilk, son;
+  final bool yendi, acik, kilitli, tikKilitli, ilk, son;
 
   /// Sonraki öğüne kalan saat; aşağıdaki çentikler bu kadardır.
   final double bosluk;
@@ -365,6 +380,8 @@ class _Ogun extends StatelessWidget {
     required this.ogun,
     required this.yendi,
     required this.acik,
+    required this.kilitli,
+    required this.tikKilitli,
     required this.ilk,
     required this.son,
     required this.bosluk,
@@ -434,16 +451,17 @@ class _Ogun extends StatelessWidget {
                           TextSpan(
                             text: ad,
                             children: [
-                              TextSpan(
-                                text:
-                                    '  ${context.m('${ogun.protein.round()}\u00A0g protein', '{0}\u00A0g protein', [ogun.protein.round()])}',
-                                style: yazi(
-                                  14.5,
-                                  k: 560,
-                                  sat: 1.2,
-                                  renk: Renk.ikinci,
+                              if (!kilitli)
+                                TextSpan(
+                                  text:
+                                      '  ${context.m('${ogun.protein.round()}\u00A0g protein', '{0}\u00A0g protein', [ogun.protein.round()])}',
+                                  style: yazi(
+                                    14.5,
+                                    k: 560,
+                                    sat: 1.2,
+                                    renk: Renk.ikinci,
+                                  ),
                                 ),
-                              ),
                             ],
                           ),
                           style: yazi(
@@ -453,20 +471,21 @@ class _Ogun extends StatelessWidget {
                             renk: yendi ? Renk.ikinci : Renk.kemik,
                           ),
                         ),
-                        const SizedBox(height: 4),
-                        AnimatedSize(
-                          duration: Hareket.orta,
-                          curve: Hareket.agir,
-                          alignment: AlignmentDirectional.topStart,
-                          child: acik
-                              ? _Yiyecekler(ogun)
-                              : Text(
-                                  context.sayi(yiyecekler(context, ogun)),
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: ince(15),
-                                ),
-                        ),
+                        if (!kilitli) const SizedBox(height: 4),
+                        if (!kilitli)
+                          AnimatedSize(
+                            duration: Hareket.orta,
+                            curve: Hareket.agir,
+                            alignment: AlignmentDirectional.topStart,
+                            child: acik
+                                ? _Yiyecekler(ogun)
+                                : Text(
+                                    context.sayi(yiyecekler(context, ogun)),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: ince(15),
+                                  ),
+                          ),
                       ],
                     ),
                   ),
@@ -482,7 +501,11 @@ class _Ogun extends StatelessWidget {
                 child: SizedBox(
                   width: 44 + Olcu.kenar,
                   height: 48,
-                  child: Center(child: Tik(acik: yendi)),
+                  child: Center(
+                    child: tikKilitli && !yendi
+                        ? const Simge(Cizim.kilit, boy: 18, renk: Renk.sonuk)
+                        : Tik(acik: yendi),
+                  ),
                 ),
               ),
             ],

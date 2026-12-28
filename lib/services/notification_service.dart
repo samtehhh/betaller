@@ -120,9 +120,12 @@ class NotificationService {
     final now = tz.TZDateTime.now(tz.local);
     for (var i = 0; i < _winBackDays.length; i++) {
       final days = _winBackDays[i];
-      final copy = _winBackCopy(days, c, l);
       final day = now.add(Duration(days: days));
       final at = tz.TZDateTime(tz.local, day.year, day.month, day.day, 19);
+      final measure = days == 1 && !_movesOpenAt(at);
+      final copy = measure
+          ? (l.nWb1Title, l.nWb10Body)
+          : _winBackCopy(days, c, l);
       _plugin.zonedSchedule(
         id: 6100 + i,
         title: copy.$1,
@@ -130,7 +133,7 @@ class NotificationService {
         scheduledDate: at,
         notificationDetails: _notifDetails('winback', copy.$1, copy.$2),
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-        payload: days == 5 || days >= 10 ? 'tab:2' : 'tab:1',
+        payload: measure || days == 5 || days >= 10 ? 'tab:2' : 'tab:1',
       );
     }
   }
@@ -210,6 +213,13 @@ class NotificationService {
   /// to the entitlement. Everyone still gets the reminders themselves: a
   /// free user's simply say what to do without the personal figures.
   static bool personalNumbers = false;
+
+  /// End of the free day: a notice that goes out later must not send someone
+  /// without Pro to a workout they cannot open.
+  static DateTime? movesOpenUntil;
+
+  static bool _movesOpenAt(DateTime at) =>
+      personalNumbers || movesOpenUntil == null || at.isBefore(movesOpenUntil!);
 
   /// Schedules exactly what the user asked for and nothing else.
   ///
@@ -376,17 +386,24 @@ class NotificationService {
     final start = DateTime.tryParse(prefs.getString(_firstWeekKey) ?? '');
     if (start == null) return;
     final now = tz.TZDateTime.now(tz.local);
+    // From the end of the free day alone: Pro bought in between must not
+    // move the series back and send the same notice twice.
+    final movesClosed =
+        movesOpenUntil != null &&
+        !tz.TZDateTime(
+          tz.local,
+          start.year,
+          start.month,
+          start.day + 1,
+          11,
+        ).isBefore(movesOpenUntil!);
     for (var day = 1; day <= 7; day++) {
       final date = start.add(Duration(days: day));
-      final at = tz.TZDateTime(
-        tz.local,
-        date.year,
-        date.month,
-        date.day,
-        11,
-      );
+      final at = tz.TZDateTime(tz.local, date.year, date.month, date.day, 11);
       if (!at.isAfter(now)) continue;
-      final copy = firstWeekCopy(day, l);
+      final shown = firstWeekShown(day, movesClosed: movesClosed);
+      if (shown == null) continue;
+      final copy = firstWeekCopy(shown, l);
       _plugin.zonedSchedule(
         id: 7100 + day,
         title: copy.$1,
@@ -396,10 +413,21 @@ class NotificationService {
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
         // The plan for the training days, Progress (measuring, posture,
         // photos, the report) for the rest.
-        payload: day <= 2 || day == 6 ? 'tab:1' : 'tab:2',
+        payload: shown <= 2 || shown == 6 ? 'tab:1' : 'tab:2',
       );
     }
   }
+
+  /// Which day's copy goes out on [day]. Day one is about the new workout;
+  /// when that is already closed, the streak takes its place, the reading
+  /// comes a day earlier and day three stays quiet.
+  @visibleForTesting
+  static int? firstWeekShown(int day, {required bool movesClosed}) =>
+      !movesClosed || day > 3
+      ? day
+      : day == 3
+      ? null
+      : day + 1;
 
   /// Title and body for day [day] (1-7) of the first week.
   @visibleForTesting

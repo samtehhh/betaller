@@ -5,6 +5,7 @@ import '../../l10n/app_localizations.dart';
 import '../../providers/app_provider.dart';
 import '../../utils/daily_targets.dart';
 import '../../widgets/discipline_widgets.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../tema.dart';
 import 'plan_parca.dart';
@@ -270,10 +271,11 @@ class _Pano extends StatelessWidget {
               child: Text.rich(
                 TextSpan(
                   children: [
-                    TextSpan(
-                      text: context.sayi('${dozYaz(context, d)}  '),
-                      style: yazi(16, k: 720, g: 88, sat: 1.25),
-                    ),
+                    if (acikMi(context, Ozellik.antrenman))
+                      TextSpan(
+                        text: context.sayi('${dozYaz(context, d)}  '),
+                        style: yazi(16, k: 720, g: 88, sat: 1.25),
+                      ),
                     TextSpan(text: hareketAdi(context, id)),
                   ],
                 ),

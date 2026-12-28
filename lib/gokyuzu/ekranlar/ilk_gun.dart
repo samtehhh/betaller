@@ -63,6 +63,15 @@ void ilkGunBaslat(AppProvider p) {
 bool ilkHareketYapildi(AppProvider p) =>
     Depo.i.ilkGun['hareket'] == true || BugunAntrenman.oku(p).biten.isNotEmpty;
 
+/// İlk hareket hediyesi bir kezdir: ücretsiz gün bittikten sonra başlayan
+/// kartta (her şeyi silip yeniden başlayanda) yoktur.
+bool ilkHareketHediye(AppProvider p) {
+  if (!p.movesLocked || ilkHareketYapildi(p)) return true;
+  final bas = DateTime.tryParse('${Depo.i.ilkGun['gun']}');
+  final son = p.freeDayEnd;
+  return bas == null || son == null || !bas.isAfter(son);
+}
+
 /// Yeni gelenin ilk işi birkaç dakikada biter: sıradaki ilk kısa hareket,
 /// hepsi uzunsa en kısası.
 MoveDose? ilkHareket(AppProvider p) {
@@ -203,7 +212,6 @@ class _IlkGunKartiState extends State<IlkGunKarti> {
       hareketler: [m],
       baslik: _hareketAdi(context, m.routineId),
       bitince: (id) => bagliTik(p, id),
-      hakHarca: false,
     );
   }
 
@@ -266,7 +274,8 @@ class _IlkGunKartiState extends State<IlkGunKarti> {
 
   Widget _duraklar(BuildContext context, AppProvider p, IlkGun d) {
     final aksamda = d.adim == DeneyAdimi.aksam;
-    final hareket = !ilkHareketYapildi(p) && aksamda && !d.simdi;
+    final hediye = ilkHareketHediye(p);
+    final hareket = hediye && !ilkHareketYapildi(p) && aksamda && !d.simdi;
     final u = p.units;
 
     Widget olc(DeneyAdimi a) => AnaDugme(
@@ -292,7 +301,7 @@ class _IlkGunKartiState extends State<IlkGunKarti> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _hareketSatiri(context, p, hareket),
+        if (hediye) _hareketSatiri(context, p, hareket),
         _Durak(
           ad: context.m('Boyunu ölç', 'Measure yourself'),
           bitti: !aksamda,
@@ -360,7 +369,8 @@ class _IlkGunKartiState extends State<IlkGunKarti> {
           style: ince(15.5),
         ),
       ),
-      if (!ilkHareketYapildi(p)) _hareketSatiri(context, p, true),
+      if (!ilkHareketYapildi(p) && ilkHareketHediye(p))
+        _hareketSatiri(context, p, true),
     ],
   );
 }

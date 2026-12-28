@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../models/routine.dart';
 import '../../utils/daily_targets.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../tema.dart';
 import '../yollar.dart';
@@ -154,7 +155,8 @@ class HareketKarosu extends StatelessWidget {
                         satir: 3,
                       ),
                     ),
-                    if (b.doz != null) ...[
+                    if (b.doz != null &&
+                        acikMi(context, Ozellik.antrenman)) ...[
                       const SizedBox(height: 4),
                       Text(
                         context.sayi(dozKisa(context, b.doz!)),
@@ -184,6 +186,12 @@ class HareketKarosu extends StatelessWidget {
                       ),
                     ),
                   ),
+                ),
+              if (!bitti && !acikMi(context, Ozellik.antrenman))
+                const PositionedDirectional(
+                  end: 8,
+                  top: 8,
+                  child: KilitRozeti(),
                 ),
               if (bitti)
                 const PositionedDirectional(

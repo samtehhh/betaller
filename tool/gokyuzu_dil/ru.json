@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Этот результат твой и останется открытым. Pro говорит, что делать каждый день, и сужает диапазон с каждым месяцем замеров.",
   "The range that narrows month by month is part of Pro.": "Диапазон, который сужается с каждым месяцем, входит в Pro.",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "Каждый месяц замеров уточняет этот прогноз."
+  "Every month you measure sharpens this estimate.": "Каждый месяц замеров уточняет этот прогноз.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "Бесплатный день закончится сегодня {0}. Дальше тренировки и питание входят в Pro.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "Бесплатный день закончится завтра {0}. Дальше тренировки и питание входят в Pro.",
+  "Workouts are part of Pro. There is a new one every day.": "Тренировки входят в Pro. Каждый день новая.",
+  "How to do each move and the set timer are part of Pro": "Техника упражнений и таймер подходов входят в Pro",
+  "Workouts and meals on day one": "Тренировка и питание в первый день",
+  "g of protein, your daily goal": "г белка, твоя цель на день",
+  "{0} g to go.": "Осталось {0} г.",
+  "Both done": "Обе выполнены",
+  "{0} of 2 done": "Выполнено {0} из 2",
+  "You met this week's goals.": "Цели этой недели выполнены.",
+  "Water and sleep": "Вода и сон",
+  "Log both here. Hit the target and the habit ticks itself.": "Записывай и то и другое здесь. Дойдёшь до цели, и привычка отметится сама."
 }

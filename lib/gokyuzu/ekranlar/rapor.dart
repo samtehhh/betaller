@@ -401,6 +401,10 @@ class _Boy extends StatelessWidget {
   }
 }
 
+/// Kapalı antrenman haftanın hedefi olmaz; yapılmışsa yine sayılır.
+bool _antrenmanSayilir(BuildContext context, Hafta h) =>
+    !context.watch<AppProvider>().movesLocked || h.antrenman >= kWeeklyWorkouts;
+
 class _Hedefler extends StatelessWidget {
   final Hafta hafta;
   const _Hedefler({required this.hafta});
@@ -408,9 +412,10 @@ class _Hedefler extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final h = hafta;
+    final antrenman = _antrenmanSayilir(context, h);
     final n = [
       h.tamGun >= kWeeklyPerfectDays,
-      h.antrenman >= kWeeklyWorkouts,
+      if (antrenman) h.antrenman >= kWeeklyWorkouts,
       h.olcum >= kWeeklyMeasurements,
     ].where((x) => x).length;
     return Column(
@@ -418,7 +423,11 @@ class _Hedefler extends StatelessWidget {
       children: [
         BolumBasi(
           context.m('Haftanın hedefleri', 'Goals for the week'),
-          alt: n == 3
+          alt: !antrenman
+              ? n == 2
+                    ? context.m('İkisi de tamam', 'Both done')
+                    : context.m('2 hedeften $n tamam', '{0} of 2 done', [n])
+              : n == 3
               ? context.m('Üçü de tamam', 'All three done')
               : context.m('3 hedeften $n tamam', '{0} of 3 done', [n]),
         ),
@@ -439,18 +448,19 @@ class _Hedefler extends StatelessWidget {
                 yapilan: h.tamGun,
                 hedef: kWeeklyPerfectDays,
               ),
-              HedefSatiri(
-                ad: context.m('Antrenman günü', 'Workout days'),
-                sonuc: h.antrenman > kWeeklyWorkouts
-                    ? context.m(
-                        '${h.antrenman} gün, hedef $kWeeklyWorkouts',
-                        '{0} days, goal {1}',
-                        [h.antrenman, kWeeklyWorkouts],
-                      )
-                    : '${h.antrenman} / $kWeeklyWorkouts',
-                yapilan: h.antrenman,
-                hedef: kWeeklyWorkouts,
-              ),
+              if (antrenman)
+                HedefSatiri(
+                  ad: context.m('Antrenman günü', 'Workout days'),
+                  sonuc: h.antrenman > kWeeklyWorkouts
+                      ? context.m(
+                          '${h.antrenman} gün, hedef $kWeeklyWorkouts',
+                          '{0} days, goal {1}',
+                          [h.antrenman, kWeeklyWorkouts],
+                        )
+                      : '${h.antrenman} / $kWeeklyWorkouts',
+                  yapilan: h.antrenman,
+                  hedef: kWeeklyWorkouts,
+                ),
               HedefSatiri(
                 ad: context.m('Boy ölçümü', 'Height reading'),
                 sonuc: h.olcum > kWeeklyMeasurements
@@ -479,9 +489,10 @@ class _Odak extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final h = hafta;
+    final antrenman = _antrenmanSayilir(context, h);
     final sira = [
       (h.tamGun / kWeeklyPerfectDays, 0),
-      (h.antrenman / kWeeklyWorkouts, 1),
+      if (antrenman) (h.antrenman / kWeeklyWorkouts, 1),
       (h.olcum / kWeeklyMeasurements, 2),
     ]..sort((a, b) => a.$1.compareTo(b.$1));
     final is_ = sira.first.$1 < 1 ? sira.first.$2 : 3;
@@ -531,7 +542,12 @@ class _Odak extends StatelessWidget {
                 'Fill {0} too',
                 [haftaGunu(context, zayif + 1)],
               ),
-        zayif == null
+        !antrenman
+            ? context.m(
+                'Bu haftanın hedefleri tamam.',
+                'You met this week\'s goals.',
+              )
+            : zayif == null
             ? context.m(
                 'Üç hedef de tamam, bütün günler dolu.',
                 'All three goals met and every day is full.',

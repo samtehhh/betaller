@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "這個結果是你的，會一直開放。Pro 會告訴你每天做什麼，每多測一個月，範圍就更小。",
   "The range that narrows month by month is part of Pro.": "逐月縮小的範圍是 Pro 功能。",
   "{0} {1}§height, time": "{1} {0}",
-  "Every month you measure sharpens this estimate.": "每多測一個月，這個預測就更準。"
+  "Every month you measure sharpens this estimate.": "每多測一個月，這個預測就更準。",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "你的免費日今天 {0} 結束。之後訓練和餐點是 Pro 功能。",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "你的免費日明天 {0} 結束。之後訓練和餐點是 Pro 功能。",
+  "Workouts are part of Pro. There is a new one every day.": "訓練是 Pro 功能，每天都有新的。",
+  "How to do each move and the set timer are part of Pro": "動作教學和每組計時是 Pro 功能",
+  "Workouts and meals on day one": "第一天的訓練和餐點",
+  "g of protein, your daily goal": "克蛋白質，你的每日目標",
+  "{0} g to go.": "還差 {0} 克。",
+  "Both done": "兩項都完成",
+  "{0} of 2 done": "已完成 {0}/2",
+  "You met this week's goals.": "本週目標已達成。",
+  "Water and sleep": "喝水和睡眠",
+  "Log both here. Hit the target and the habit ticks itself.": "兩項都在這裡記錄。達到目標，習慣會自動打勾。"
 }

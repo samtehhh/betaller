@@ -1718,5 +1718,17 @@
 "The daily program is part of Pro. The moves were picked by how often and where you train.",
 "The range that narrows month by month is part of Pro.",
 "{0} {1}§height, time",
-"Every month you measure sharpens this estimate."
+"Every month you measure sharpens this estimate.",
+"Workouts and meals on day one",
+"How to do each move and the set timer are part of Pro",
+"Your free day ends today {0}. After that, workouts and meals are part of Pro.",
+"Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.",
+"Workouts are part of Pro. There is a new one every day.",
+"g of protein, your daily goal",
+"{0} g to go.",
+"Both done",
+"{0} of 2 done",
+"You met this week's goals.",
+"Water and sleep",
+"Log both here. Hit the target and the habit ticks itself."
 ]

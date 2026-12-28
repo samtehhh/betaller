@@ -1,4 +1,3 @@
-import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:boyuzatma_app/l10n/app_localizations.dart';
@@ -27,6 +26,15 @@ void main() {
       }
     },
   );
+
+  test('a closed workout is not announced, and the streak is not lost', () {
+    List<int?> week(bool closed) => [
+      for (var day = 1; day <= 7; day++)
+        NotificationService.firstWeekShown(day, movesClosed: closed),
+    ];
+    expect(week(false), [1, 2, 3, 4, 5, 6, 7]);
+    expect(week(true), [2, 3, null, 4, 5, 6, 7]);
+  });
 
   test('the first week is counted from the first call only', () async {
     SharedPreferences.setMockInitialValues({});

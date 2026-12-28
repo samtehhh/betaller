@@ -222,13 +222,15 @@ class PlanHedefler extends StatelessWidget {
                 () => seriAc(context),
                 false,
               ),
-              satir(
-                l.goalWorkouts,
-                p.workoutsInWeek(),
-                kWeeklyWorkouts,
-                () => antrenmanBaslat(context),
-                true,
-              ),
+              // Kapalı antrenman hedef olarak istenmez.
+              if (!p.movesLocked || p.workoutsInWeek() >= kWeeklyWorkouts)
+                satir(
+                  l.goalWorkouts,
+                  p.workoutsInWeek(),
+                  kWeeklyWorkouts,
+                  () => antrenmanBaslat(context),
+                  true,
+                ),
               satir(
                 l.goalMeasurement,
                 p.measurementsInWeek(),
@@ -416,11 +418,15 @@ class PlanKitaplik extends StatelessWidget {
       children: [
         BolumBasi(
           context.m('Kitaplık', 'Library'),
-          alt: context.m(
-            '${kLibraryMoves.length} hareket, nasıl yapıldığıyla',
-            '{0} moves and how to do them',
-            [kLibraryMoves.length],
-          ),
+          alt: !acikMi(context, Ozellik.antrenman)
+              ? context.m('${kLibraryMoves.length} hareket', '{0} moves', [
+                  kLibraryMoves.length,
+                ])
+              : context.m(
+                  '${kLibraryMoves.length} hareket, nasıl yapıldığıyla',
+                  '{0} moves and how to do them',
+                  [kLibraryMoves.length],
+                ),
           eylem: context.m('Hepsi', 'All'),
           dokun: () => kitaplikAc(context),
         ),
@@ -449,12 +455,22 @@ class PlanKitaplik extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      HareketKare(
-                        id,
-                        en: en,
-                        boy: 164,
-                        kose: 14,
-                        hiza: const Alignment(0, -.2),
+                      Stack(
+                        children: [
+                          HareketKare(
+                            id,
+                            en: en,
+                            boy: 164,
+                            kose: 14,
+                            hiza: const Alignment(0, -.2),
+                          ),
+                          if (!acikMi(context, Ozellik.antrenman))
+                            const PositionedDirectional(
+                              end: 8,
+                              top: 8,
+                              child: KilitRozeti(),
+                            ),
+                        ],
                       ),
                       const SizedBox(height: 8),
                       Text(

@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "この結果はいつでも見られます。Proは毎日やることを教え、測った月が増えるほど範囲を絞り込みます。",
   "The range that narrows month by month is part of Pro.": "月ごとに狭まる予測の範囲はProの機能です。",
   "{0} {1}§height, time": "{1}{0}",
-  "Every month you measure sharpens this estimate.": "測った月が増えるほど、この予測は正確になります。"
+  "Every month you measure sharpens this estimate.": "測った月が増えるほど、この予測は正確になります。",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "無料の1日は今日の{0}終わります。その後、トレーニングと食事はProの機能です。",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "無料の1日は明日の{0}終わります。その後、トレーニングと食事はProの機能です。",
+  "Workouts are part of Pro. There is a new one every day.": "トレーニングはProの機能です。毎日新しいメニューがあります。",
+  "How to do each move and the set timer are part of Pro": "動きのやり方とセットタイマーはProの機能です",
+  "Workouts and meals on day one": "初日のトレーニングと食事",
+  "g of protein, your daily goal": "gのたんぱく質が1日の目標",
+  "{0} g to go.": "あと{0} g。",
+  "Both done": "2つとも達成",
+  "{0} of 2 done": "2項目中{0}項目達成",
+  "You met this week's goals.": "今週の目標を達成しました。",
+  "Water and sleep": "水分と睡眠",
+  "Log both here. Hit the target and the habit ticks itself.": "2つともここで記録します。目標に届くと、習慣に自動でチェックがつきます。"
 }

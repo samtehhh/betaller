@@ -1527,5 +1527,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "यह नतीजा तुम्हारा है और खुला रहेगा। Pro बताता है कि रोज़ क्या करना है और हर महीने के माप से दायरा छोटा करता है।",
   "The range that narrows month by month is part of Pro.": "हर महीने छोटा होता दायरा Pro का हिस्सा है।",
   "{0} {1}§height, time": "{1} {0}",
-  "Every month you measure sharpens this estimate.": "हर महीने का माप इस अनुमान को और सटीक करता है।"
+  "Every month you measure sharpens this estimate.": "हर महीने का माप इस अनुमान को और सटीक करता है।",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "आपका मुफ़्त दिन आज {0} खत्म होगा। उसके बाद वर्कआउट और मील Pro का हिस्सा हैं।",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "आपका मुफ़्त दिन कल {0} खत्म होगा। उसके बाद वर्कआउट और मील Pro का हिस्सा हैं।",
+  "Workouts are part of Pro. There is a new one every day.": "वर्कआउट Pro का हिस्सा हैं। हर दिन नया मिलता है।",
+  "How to do each move and the set timer are part of Pro": "हर मूव करने का तरीका और सेट टाइमर Pro का हिस्सा हैं",
+  "Workouts and meals on day one": "पहले दिन वर्कआउट और मील",
+  "g of protein, your daily goal": "g प्रोटीन, तुम्हारा रोज़ का लक्ष्य",
+  "{0} g to go.": "{0} g बाकी।",
+  "Both done": "दोनों पूरे",
+  "{0} of 2 done": "2 में से {0} पूरे",
+  "You met this week's goals.": "इस हफ़्ते के लक्ष्य पूरे हो गए।",
+  "Water and sleep": "पानी और नींद",
+  "Log both here. Hit the target and the habit ticks itself.": "दोनों यहाँ दर्ज करो। लक्ष्य पूरा होते ही आदत अपने आप टिक हो जाती है।"
 }

@@ -371,7 +371,10 @@ class Karsilastirma extends StatelessWidget {
       context.m('Yaşıtların arasındaki yerin', 'Your place among your age'),
       context.m('Tahminin', 'Your prediction'),
       context.m('Su ve uyku kaydın', 'Water and sleep log'),
-      context.m('Haftada 1 antrenman', '1 workout a week'),
+      context.m(
+        'İlk gün antrenman ve öğünler',
+        'Workouts and meals on day one',
+      ),
     ];
     return Padding(
       padding: const EdgeInsets.fromLTRB(Olcu.kenar, 34, Olcu.kenar, 0),

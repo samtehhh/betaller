@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Kết quả này là của bạn và luôn mở. Pro cho bạn biết mỗi ngày cần làm gì và thu hẹp khoảng sau mỗi tháng bạn đo.",
   "The range that narrows month by month is part of Pro.": "Khoảng hẹp dần theo từng tháng có trong Pro.",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "Mỗi tháng bạn đo giúp dự đoán này sát hơn."
+  "Every month you measure sharpens this estimate.": "Mỗi tháng bạn đo giúp dự đoán này sát hơn.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "Ngày miễn phí của bạn kết thúc hôm nay {0}. Sau đó, bài tập và bữa ăn có trong Pro.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "Ngày miễn phí của bạn kết thúc ngày mai {0}. Sau đó, bài tập và bữa ăn có trong Pro.",
+  "Workouts are part of Pro. There is a new one every day.": "Bài tập có trong Pro. Mỗi ngày có một buổi mới.",
+  "How to do each move and the set timer are part of Pro": "Cách tập từng động tác và đồng hồ hiệp có trong Pro",
+  "Workouts and meals on day one": "Bài tập và bữa ăn trong ngày đầu",
+  "g of protein, your daily goal": "g protein, mục tiêu mỗi ngày",
+  "{0} g to go.": "Còn {0} g.",
+  "Both done": "Xong cả hai",
+  "{0} of 2 done": "Xong {0}/2",
+  "You met this week's goals.": "Bạn đã đạt mục tiêu tuần này.",
+  "Water and sleep": "Nước và giấc ngủ",
+  "Log both here. Hit the target and the habit ticks itself.": "Ghi cả hai ở đây. Đạt mục tiêu là thói quen tự được đánh dấu."
 }

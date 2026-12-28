@@ -27,7 +27,7 @@ class OgunYapragi extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context)!;
     final p = context.watch<AppProvider>();
-    final acik = acikMi(context, Ozellik.beslenme);
+    final acik = acikMi(context, Ozellik.bugunOgun);
     final m = bugunMenu(context, p);
     final h = hedefOku(p);
     final yenen = [
@@ -111,7 +111,7 @@ class OgunYapragi extends StatelessWidget {
         ),
         const SizedBox(height: 14),
         for (var i = 0; i < m.meals.length; i++)
-          _Ogun(m.meals[i], i, acik: acik || i == (ilk ?? 0)),
+          _Ogun(m.meals[i], i, acik: acik || i == 0),
         if (!acik)
           Satir(
             ad: context.m(
@@ -120,7 +120,7 @@ class OgunYapragi extends StatelessWidget {
             ),
             cizgi: true,
             ok: true,
-            dokun: () => kapidanGec(context, Ozellik.beslenme),
+            dokun: () => kapidanGec(context, Ozellik.bugunOgun),
           )
         else ...[
           const SizedBox(height: 18),
@@ -214,11 +214,7 @@ class _Ogun extends StatelessWidget {
     final yendi = ogunYendi(p, i);
     final icinde = [
       for (final x in o.items)
-        acik
-            ? context.sayi(
-                '${foodLabel(l, x.food.id)} ${amountLabel(l, x).replaceAll(' ', '\u00A0')}',
-              )
-            : foodLabel(l, x.food.id),
+        '${foodLabel(l, x.food.id)} ${amountLabel(l, x).replaceAll(' ', '\u00A0')}',
     ].join(virgul(context));
     return Basilir(
       dokun: () => ogunIsaretle(context, i),
@@ -264,18 +260,28 @@ class _Ogun extends StatelessWidget {
                       renk: yendi ? Renk.sonuk : Renk.kemik,
                     ),
                   ),
-                  const SizedBox(height: 3),
-                  Text(
-                    context.sayi(icinde),
-                    maxLines: 3,
-                    overflow: TextOverflow.ellipsis,
-                    style: ince(14, yendi ? Renk.sonuk : Renk.ikinci),
-                  ),
+                  if (acik) ...[
+                    const SizedBox(height: 3),
+                    Text(
+                      context.sayi(icinde),
+                      maxLines: 3,
+                      overflow: TextOverflow.ellipsis,
+                      style: ince(14, yendi ? Renk.sonuk : Renk.ikinci),
+                    ),
+                  ],
                 ],
               ),
             ),
             const SizedBox(width: 14),
-            Tik(acik: yendi, boy: 28),
+            if (acikMi(context, Ozellik.bugunOgun) || yendi)
+              Tik(acik: yendi, boy: 28)
+            else
+              const SizedBox(
+                width: 28,
+                child: Center(
+                  child: Simge(Cizim.kilit, boy: 18, renk: Renk.sonuk),
+                ),
+              ),
           ],
         ),
       ),

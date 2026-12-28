@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../../providers/app_provider.dart';
 import '../eylem.dart';
 import '../gun.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../sahne.dart';
 import '../tema.dart';
@@ -17,14 +18,12 @@ class AntrenmanBitis extends StatefulWidget {
   final String baslik;
   final AntrenmanMotoru motor;
   final int seriBas;
-  final bool hakHarcandi;
   final VoidCallback kapat;
   const AntrenmanBitis({
     super.key,
     required this.baslik,
     required this.motor,
     required this.seriBas,
-    required this.hakHarcandi,
     required this.kapat,
   });
 
@@ -86,11 +85,7 @@ class _AntrenmanBitisState extends State<AntrenmanBitis>
               : '{0} habits left to finish your day',
           [kalanAliskanlik],
         ),
-      if (widget.hakHarcandi)
-        context.m(
-          'Bu haftanın ücretsiz antrenmanı buydu',
-          'That was this week\'s free workout',
-        ),
+      ?ucretsizGunYazi(context),
     ];
 
     final kareEn =

@@ -3,10 +3,8 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../utils/daily_plan.dart';
-
 /// Yeni arayüzün eklediği, ana veri katmanında yeri olmayan küçük bilgiler:
-/// ölçümün saati, kardeşler, ücretsiz haftalık antrenman.
+/// ölçümün saati, kardeşler, ilk günün deneyi, süren deneme.
 class Depo extends ChangeNotifier {
   Depo._();
   static final Depo i = Depo._();
@@ -17,9 +15,6 @@ class Depo extends ChangeNotifier {
 
   /// {'ad', 'boy', 'yas'}
   List<Map<String, dynamic>> _kardes = [];
-
-  /// Ücretsiz antrenmanın harcandığı hafta (pazartesi).
-  String _hafta = '';
 
   /// İlk günün deneyi: 'gun' başladığı gün, 'aksam' ve 'sabah' cm, 'bitti'.
   Map<String, dynamic> _ilkGun = {};
@@ -49,7 +44,6 @@ class Depo extends ChangeNotifier {
         for (final e in (j['kardes'] as List? ?? const []))
           Map<String, dynamic>.from(e as Map),
       ];
-      _hafta = j['hafta'] as String? ?? '';
       _ilkGun = Map<String, dynamic>.from(j['ilkGun'] as Map? ?? const {});
       _denemeHaberi = j['denemeHaberi'] as bool? ?? true;
       _deneme = Map<String, dynamic>.from(j['deneme'] as Map? ?? const {});
@@ -67,7 +61,6 @@ class Depo extends ChangeNotifier {
       jsonEncode({
         'saat': _saat,
         'kardes': _kardes,
-        'hafta': _hafta,
         'ilkGun': _ilkGun,
         'denemeHaberi': _denemeHaberi,
         'deneme': _deneme,
@@ -88,12 +81,6 @@ class Depo extends ChangeNotifier {
   List<Map<String, dynamic>> get kardesler => List.unmodifiable(_kardes);
   void kardeslerYaz(List<Map<String, dynamic>> l) {
     _kardes = [for (final k in l) Map<String, dynamic>.from(k)];
-    _yaz();
-  }
-
-  bool get haftalikAntrenmanDurur => _hafta != weekKey();
-  void haftalikAntrenmaniHarca() {
-    _hafta = weekKey();
     _yaz();
   }
 
@@ -126,7 +113,6 @@ class Depo extends ChangeNotifier {
     _kardes = [
       for (final k in kardes) {...k},
     ];
-    _hafta = '';
     _ilkGun = {};
     if (!denemeKalsin) {
       _denemeHaberi = true;

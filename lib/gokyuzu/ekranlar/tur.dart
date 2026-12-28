@@ -30,7 +30,8 @@ class _Durak {
   const _Durak(this.yer, this.sekmeNo, this.ad, this.soz);
 }
 
-final _duraklar = [
+/// [kilitli]: antrenmanlar ve öğünler kapalıysa tur onları göstermez.
+List<_Durak> _durakListesi(bool kilitli) => [
   _Durak(
     TurYeri.rakam,
     0,
@@ -49,24 +50,36 @@ final _duraklar = [
       'Once a week, right after you get up. Same time each week keeps the change real.',
     ),
   ),
-  _Durak(
-    TurYeri.antrenman,
-    0,
-    ('Bugünün antrenmanı', 'Today\'s workout'),
-    (
-      'Başla\'ya bas, hareketleri sırayla gösterip süreyi tutar.',
-      'Press start. It walks you through each move and keeps the time.',
+  if (!kilitli)
+    _Durak(
+      TurYeri.antrenman,
+      0,
+      ('Bugünün antrenmanı', 'Today\'s workout'),
+      (
+        'Başla\'ya bas, hareketleri sırayla gösterip süreyi tutar.',
+        'Press start. It walks you through each move and keeps the time.',
+      ),
     ),
-  ),
-  _Durak(
-    TurYeri.uclu,
-    0,
-    ('Su, öğün ve uyku', 'Water, meals and sleep'),
-    (
-      'Üçünü de buradan yazarsın. Hedefine varınca o iş kendiliğinden tiklenir.',
-      'Log all three here. Hit the target and the habit ticks itself.',
+  if (kilitli)
+    _Durak(
+      TurYeri.uclu,
+      0,
+      ('Su ve uyku', 'Water and sleep'),
+      (
+        'İkisini de buradan yazarsın. Hedefine varınca o iş kendiliğinden tiklenir.',
+        'Log both here. Hit the target and the habit ticks itself.',
+      ),
+    )
+  else
+    _Durak(
+      TurYeri.uclu,
+      0,
+      ('Su, öğün ve uyku', 'Water, meals and sleep'),
+      (
+        'Üçünü de buradan yazarsın. Hedefine varınca o iş kendiliğinden tiklenir.',
+        'Log all three here. Hit the target and the habit ticks itself.',
+      ),
     ),
-  ),
   _Durak(
     TurYeri.boyumGrafik,
     1,
@@ -116,11 +129,14 @@ class _TurKatmaniState extends State<TurKatmani> with TickerProviderStateMixin {
   bool _mesgul = true;
   bool _bitti = false;
   late final bool _yenilik;
+  late final List<_Durak> _duraklar;
 
   @override
   void initState() {
     super.initState();
-    _yenilik = context.read<AppProvider>().shouldShowWhatsNewTour;
+    final p = context.read<AppProvider>();
+    _yenilik = p.shouldShowWhatsNewTour;
+    _duraklar = _durakListesi(p.movesLocked);
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
       if (_yenilik) {
@@ -293,6 +309,7 @@ class _TurKatmaniState extends State<TurKatmani> with TickerProviderStateMixin {
                       'Your height, readings and settings are all still here. Let me show you where things moved.',
                     ),
                     adim: 0,
+                    toplam: _duraklar.length,
                     ileri: context.m('Göster', 'Show me'),
                     ileriBas: _ileri,
                     gec: _bitir,
@@ -311,6 +328,7 @@ class _TurKatmaniState extends State<TurKatmani> with TickerProviderStateMixin {
                     ad: context.m(_duraklar[_i].ad.$1, _duraklar[_i].ad.$2),
                     soz: context.m(_duraklar[_i].soz.$1, _duraklar[_i].soz.$2),
                     adim: _i + 1,
+                    toplam: _duraklar.length,
                     ileri: _i == _duraklar.length - 1
                         ? context.m('Tamam', 'Done')
                         : context.m('İleri', 'Next'),
@@ -328,7 +346,7 @@ class _TurKatmaniState extends State<TurKatmani> with TickerProviderStateMixin {
 
 class _SozKarti extends StatelessWidget {
   final String ad, soz, ileri;
-  final int adim;
+  final int adim, toplam;
   final VoidCallback ileriBas;
   final VoidCallback? gec;
   const _SozKarti({
@@ -337,6 +355,7 @@ class _SozKarti extends StatelessWidget {
     required this.soz,
     required this.ileri,
     required this.adim,
+    required this.toplam,
     required this.ileriBas,
     required this.gec,
   });
@@ -367,10 +386,10 @@ class _SozKarti extends StatelessWidget {
                 children: [
                   if (adim > 0)
                     Semantics(
-                      label: '$adim / ${_duraklar.length}',
+                      label: '$adim / $toplam',
                       child: CustomPaint(
                         size: const Size(76, 26),
-                        painter: _Adim(adim, _duraklar.length),
+                        painter: _Adim(adim, toplam),
                       ),
                     ),
                   // Uzun dilde iki düğme birlikte küçülür.

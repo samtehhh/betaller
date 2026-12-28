@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import '../models/height_record.dart';
 import 'calculations.dart';
 import 'daily_plan.dart';
+import 'move_catalog.dart';
 import 'daily_targets.dart';
 import 'height_reference.dart';
 
@@ -96,6 +97,13 @@ class ScoreInputs {
   final WeeklyPlan weeklyPlan;
   final int streak;
 
+  /// Moves are closed to this user, so a day is full with its habits.
+  final bool movesLocked;
+
+  /// yyyy-MM-dd days on which they were closed. A move nobody could open is
+  /// not a missed one, also after Pro was bought.
+  final Set<String> lockedDays;
+
   /// yyyy-MM-dd -> hours slept / litres drunk.
   final Map<String, double> sleepLog;
   final Map<String, double> waterLog;
@@ -120,6 +128,8 @@ class ScoreInputs {
     required this.nutritionIds,
     required this.weeklyPlan,
     required this.streak,
+    this.movesLocked = false,
+    this.lockedDays = const {},
     required this.sleepLog,
     required this.waterLog,
     required this.sleepTarget,
@@ -259,6 +269,7 @@ class BetallerScore {
     // counts on both sides: "7 of 6 planned days" read like a bug.
     for (final d in _pastDays(i)) {
       final t = trained(d);
+      if (!t && (i.movesLocked || i.lockedDays.contains(key(d)))) continue;
       if (!rest(d) || t) planned++;
       if (t) done++;
     }
@@ -268,7 +279,7 @@ class BetallerScore {
       planned++;
     }
     if (planned == 0 && done == 0) {
-      return const FactorResult(ScoreFactor.training, null);
+      return FactorResult(ScoreFactor.training, null, counted: !i.movesLocked);
     }
     final ratio = planned == 0 ? 1.0 : math.min(1.0, done / planned);
     return FactorResult(
@@ -282,9 +293,15 @@ class BetallerScore {
   /// at least half the plan done.
   static FactorResult _consistency(ScoreInputs i) {
     double ratio(DateTime d) {
-      final plan = dailyPlanIds(d);
-      if (plan.isEmpty) return 0;
       final done = _doneOn(i, d);
+      final locked = d == _day(i.now)
+          ? i.movesLocked
+          : i.lockedDays.contains(key(d));
+      final plan = [
+        for (final id in dailyPlanIds(d))
+          if (!locked || moveGroupOf(id) == null || done.contains(id)) id,
+      ];
+      if (plan.isEmpty) return 0;
       return plan.where(done.contains).length / plan.length;
     }
 

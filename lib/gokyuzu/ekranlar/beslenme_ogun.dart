@@ -63,10 +63,12 @@ class _BeslenmeOgunState extends State<BeslenmeOgun> {
     final l = AppLocalizations.of(context)!;
     final p = context.watch<AppProvider>();
     final acik = acikMi(context, Ozellik.beslenme);
+    final bugunAcik = acikMi(context, Ozellik.bugunOgun);
     final bugunSira = _bugun.weekday - 1;
     final i = acik ? _i : bugunSira;
     final gun = _gunu(i);
     final bugunMu = i == bugunSira;
+    final ogunAcik = acik || (bugunMu && bugunAcik);
     final m = menuGunu(context, p, gun);
     final hedef = hedefOku(p).proteinG;
     final yenen = {
@@ -120,14 +122,23 @@ class _BeslenmeOgunState extends State<BeslenmeOgun> {
                 children: [
                   Text(
                     context.sayi(
-                      bugunMu && acik ? '$yenenG' : '${m.protein.round()}',
+                      !ogunAcik
+                          ? '$hedef'
+                          : bugunMu
+                          ? '$yenenG'
+                          : '${m.protein.round()}',
                     ),
                     style: dar(72, sat: 1.02),
                   ),
                   const SizedBox(width: 8),
                   Flexible(
                     child: Text(
-                      bugunMu && acik
+                      !ogunAcik
+                          ? context.m(
+                              'g protein, günlük hedefin',
+                              'g of protein, your daily goal',
+                            )
+                          : bugunMu
                           ? context.m(
                               'g protein yedin, hedef $hedef\u00A0g',
                               'g of protein eaten, goal {0}\u00A0g',
@@ -139,13 +150,15 @@ class _BeslenmeOgunState extends State<BeslenmeOgun> {
                   ),
                 ],
               ),
-              const SizedBox(height: 14),
-              ProteinCetveli(
-                key: ValueKey(i),
-                menu: m,
-                hedef: hedef,
-                yenen: bugunMu && acik ? yenen : null,
-              ),
+              if (ogunAcik) ...[
+                const SizedBox(height: 14),
+                ProteinCetveli(
+                  key: ValueKey(i),
+                  menu: m,
+                  hedef: hedef,
+                  yenen: bugunMu ? yenen : null,
+                ),
+              ],
             ],
           ),
         ),
@@ -159,7 +172,8 @@ class _BeslenmeOgunState extends State<BeslenmeOgun> {
                   ogun: m.meals[k],
                   ad: mealSlotLabel(l, m.meals[k].slot),
                   cizgi: k > 0,
-                  acik: acik || k == 0,
+                  acik: ogunAcik || k == 0,
+                  tikAcik: ogunAcik,
                   yendi: bugunMu ? yenen.contains(k) : null,
                   isaretle: bugunMu ? () => ogunIsaretle(context, k) : null,
                 ),
@@ -170,7 +184,12 @@ class _BeslenmeOgunState extends State<BeslenmeOgun> {
           Padding(
             padding: const EdgeInsets.fromLTRB(Olcu.kenar, 16, Olcu.kenar, 0),
             child: AnaDugme(
-              context.m('Bütün öğünleri aç', 'Unlock every meal'),
+              ogunAcik
+                  ? context.m(
+                      'Haftanın öteki günleri Pro\'da',
+                      'The other days of the week are part of Pro',
+                    )
+                  : context.m('Bütün öğünleri aç', 'Unlock every meal'),
               dokun: () => kapidanGec(context, Ozellik.beslenme),
             ),
           )
@@ -274,7 +293,7 @@ class _Gun extends StatelessWidget {
 class _Ogun extends StatelessWidget {
   final Meal ogun;
   final String ad;
-  final bool cizgi, acik;
+  final bool cizgi, acik, tikAcik;
 
   /// Bugün değilse null: işaret çıkmaz.
   final bool? yendi;
@@ -284,6 +303,7 @@ class _Ogun extends StatelessWidget {
     required this.ad,
     required this.cizgi,
     required this.acik,
+    required this.tikAcik,
     required this.yendi,
     required this.isaretle,
   });
@@ -337,22 +357,23 @@ class _Ogun extends StatelessWidget {
                           style: yazi(17, k: 680, sat: 1.25),
                         ),
                       ),
-                      Row(
-                        textDirection: TextDirection.ltr,
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.baseline,
-                        textBaseline: TextBaseline.alphabetic,
-                        children: [
-                          Text(
-                            '${ogun.protein.round()}',
-                            style: dar(23, renk: Renk.toprak),
-                          ),
-                          Text(
-                            context.sayi('\u00A0${birimL('g')}'),
-                            style: yazi(13.5, k: 600, renk: Renk.toprak),
-                          ),
-                        ],
-                      ),
+                      if (acik)
+                        Row(
+                          textDirection: TextDirection.ltr,
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.baseline,
+                          textBaseline: TextBaseline.alphabetic,
+                          children: [
+                            Text(
+                              '${ogun.protein.round()}',
+                              style: dar(23, renk: Renk.toprak),
+                            ),
+                            Text(
+                              context.sayi('\u00A0${birimL('g')}'),
+                              style: yazi(13.5, k: 600, renk: Renk.toprak),
+                            ),
+                          ],
+                        ),
                     ],
                   ),
                   if (acik)
@@ -385,7 +406,7 @@ class _Ogun extends StatelessWidget {
                 ],
               ),
             ),
-            if (!acik)
+            if (!tikAcik && !bitti)
               const Padding(
                 padding: EdgeInsetsDirectional.only(start: 14, top: 4),
                 child: SizedBox(
@@ -395,7 +416,7 @@ class _Ogun extends StatelessWidget {
                   ),
                 ),
               ),
-            if (yendi != null && acik) ...[
+            if (yendi != null && (tikAcik || bitti)) ...[
               const SizedBox(width: 6),
               Transform.translate(
                 offset: const Offset(8, -9),

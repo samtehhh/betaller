@@ -241,7 +241,9 @@ class _IlkBolge extends StatelessWidget {
                   child: HareketKaresi(
                     id: id,
                     ad: moveTitle(l, id),
-                    alt: _doz(l, id),
+                    alt: acikMi(context, Ozellik.antrenman)
+                        ? _doz(l, id)
+                        : null,
                     dokun: () => _hareketeGit(context, id),
                   ),
                 ),
@@ -318,7 +320,7 @@ class _Digerleri extends StatelessWidget {
                   ),
                 ),
                 ad: moveTitle(l, id),
-                alt: _doz(l, id),
+                alt: acikMi(context, Ozellik.antrenman) ? _doz(l, id) : null,
                 ok: true,
                 enAz: 76,
                 dokun: () => _hareketeGit(context, id),

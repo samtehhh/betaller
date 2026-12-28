@@ -51,6 +51,7 @@ class _HaftaMenuEkraniState extends State<HaftaMenuEkrani> {
     final l = AppLocalizations.of(context)!;
     final p = context.watch<AppProvider>();
     final acik = acikMi(context, Ozellik.beslenme);
+    final bugunAcik = acikMi(context, Ozellik.bugunOgun);
     final m = gunMenusu(context, p, _tarih);
     final t = hedefOku(p);
     return AltSayfa(
@@ -119,19 +120,21 @@ class _HaftaMenuEkraniState extends State<HaftaMenuEkrani> {
                     gunAyHafta(context, _tarih).ilkBuyuk(context),
                     style: baslik(24),
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    context.m(
-                      'Toplam ${m.protein.round()}\u00A0g protein, ${binlik(context, m.calcium)}\u00A0mg kalsiyum, ${binlik(context, m.kcal)}\u00A0kcal',
-                      '{0}\u00A0g protein, {1}\u00A0mg calcium, {2}\u00A0kcal in total',
-                      [
-                        m.protein.round(),
-                        binlik(context, m.calcium),
-                        binlik(context, m.kcal),
-                      ],
+                  if (acik || bugunAcik) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      context.m(
+                        'Toplam ${m.protein.round()}\u00A0g protein, ${binlik(context, m.calcium)}\u00A0mg kalsiyum, ${binlik(context, m.kcal)}\u00A0kcal',
+                        '{0}\u00A0g protein, {1}\u00A0mg calcium, {2}\u00A0kcal in total',
+                        [
+                          m.protein.round(),
+                          binlik(context, m.calcium),
+                          binlik(context, m.kcal),
+                        ],
+                      ),
+                      style: ince(15.5),
                     ),
-                    style: ince(15.5),
-                  ),
+                  ],
                   for (final (i, x) in m.meals.indexed)
                     Container(
                       margin: EdgeInsets.only(top: i == 0 ? 16 : 0),
@@ -163,18 +166,28 @@ class _HaftaMenuEkraniState extends State<HaftaMenuEkrani> {
                                         style: yazi(18, k: 700, sat: 1.25),
                                       ),
                                     ),
-                                    Text(
-                                      context.m(
-                                        '${x.protein.round()}\u00A0g protein',
-                                        '{0}\u00A0g protein',
-                                        [x.protein.round()],
+                                    if (i > 0 && !bugunAcik)
+                                      const Simge(
+                                        Cizim.kilit,
+                                        boy: 18,
+                                        renk: Renk.sonuk,
+                                      )
+                                    else
+                                      Text(
+                                        context.m(
+                                          '${x.protein.round()}\u00A0g protein',
+                                          '{0}\u00A0g protein',
+                                          [x.protein.round()],
+                                        ),
+                                        style: ince(14.5),
                                       ),
-                                      style: ince(14.5),
-                                    ),
                                   ],
                                 ),
                                 const SizedBox(height: 5),
-                                for (final y in x.items)
+                                for (final y
+                                    in i > 0 && !bugunAcik
+                                        ? const <Never>[]
+                                        : x.items)
                                   Padding(
                                     padding: const EdgeInsets.symmetric(
                                       vertical: 3,
@@ -217,10 +230,15 @@ class _HaftaMenuEkraniState extends State<HaftaMenuEkrani> {
                     ),
                   if (!acik)
                     ProSatiri(
-                      context.m(
-                        'Haftanın öteki günleri Pro\'da',
-                        'The other days of the week are part of Pro',
-                      ),
+                      bugunAcik
+                          ? context.m(
+                              'Haftanın öteki günleri Pro\'da',
+                              'The other days of the week are part of Pro',
+                            )
+                          : context.m(
+                              'Bütün öğünler ve gramları Pro\'da',
+                              'Every meal with its amounts is in Pro',
+                            ),
                       dokun: () => kapidanGec(context, Ozellik.beslenme),
                     ),
                 ],

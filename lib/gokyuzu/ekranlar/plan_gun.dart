@@ -4,11 +4,11 @@ import 'package:provider/provider.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/routine.dart';
 import '../../providers/app_provider.dart';
-import '../../utils/daily_plan.dart';
 import '../../utils/daily_targets.dart';
 import '../../utils/localized_data.dart';
 import '../eylem.dart';
 import '../gun.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../tema.dart';
 import '../yollar.dart';
@@ -73,7 +73,7 @@ List<HaftaGunu> haftaOku(AppProvider p) {
         }
         final plan = p.weeklyPlan.weekOf(t)[t.weekday - 1];
         if (z < 0) {
-          final ids = dailyPlanIds(t, p.weeklyWorkout, p.trainPlace);
+          final ids = p.askedOn(t);
           final y = p.routineHistory[gunAnahtari(t)] ?? const <String>[];
           return HaftaGunu(
             t,
@@ -114,6 +114,7 @@ class HareketSatiri extends StatelessWidget {
   Widget build(BuildContext context) {
     final b = biten ?? false;
     final ad = hareketAdi(context, doz.routineId);
+    final acik = acikMi(context, Ozellik.antrenman);
     return Container(
       constraints: const BoxConstraints(minHeight: 70),
       decoration: cizgi
@@ -149,11 +150,13 @@ class HareketSatiri extends StatelessWidget {
                               renk: b ? Renk.ikinci : Renk.kemik,
                             ),
                           ),
-                          const SizedBox(height: 3),
-                          Text(
-                            context.sayi(dozYaz(context, doz)),
-                            style: ince(14.5),
-                          ),
+                          if (acik) ...[
+                            const SizedBox(height: 3),
+                            Text(
+                              context.sayi(dozYaz(context, doz)),
+                              style: ince(14.5),
+                            ),
+                          ],
                         ],
                       ),
                     ),
@@ -182,7 +185,7 @@ class HareketSatiri extends StatelessWidget {
           else if (b)
             const Tik(acik: true, boy: 24)
           else
-            const Simge(Cizim.ileri, boy: 18, renk: Renk.sonuk),
+            Simge(acik ? Cizim.ileri : Cizim.kilit, boy: 18, renk: Renk.sonuk),
         ],
       ),
     );
@@ -259,6 +262,7 @@ Future<void> haftaGunuYapragi(BuildContext context, HaftaGunu g) {
               ? context.m('Devam et', 'Continue')
               : context.m('Başla', 'Start')
         : null,
+    kilitli: !acikMi(context, Ozellik.antrenman, dinle: false),
     basla: () => antrenmanBaslat(context),
   );
 }
@@ -271,6 +275,7 @@ Future<void> gunYapragi(
   required List<MoveDose> hareketler,
   Set<String> biten = const {},
   String? dugme,
+  bool kilitli = false,
   VoidCallback? basla,
 }) => yaprakAc(
   context,
@@ -285,6 +290,9 @@ Future<void> gunYapragi(
         const SizedBox(height: 16),
         AnaDugme(
           dugme,
+          simge: kilitli
+              ? const Simge(Cizim.kilit, boy: 17, renk: Colors.white)
+              : null,
           dokun: () {
             Navigator.pop(c);
             basla?.call();

@@ -22,6 +22,7 @@ import '../utils/calculations.dart';
 import '../utils/constants.dart';
 import '../utils/betaller_score.dart';
 import '../utils/daily_plan.dart';
+import '../utils/move_catalog.dart';
 import '../utils/daily_targets.dart';
 import '../utils/free_tier.dart';
 import '../utils/haptics.dart';
@@ -370,7 +371,8 @@ class AppProvider extends ChangeNotifier {
     );
   }
 
-  List<Map<String, dynamic>> get activeChallenges => _activeChallenges;
+  List<Map<String, dynamic>> get activeChallenges =>
+      _activeChallenges.where(_reachable).toList();
 
   // ── v5 getters ──
   List<Map<String, dynamic>> get progressPhotos => _progressPhotos;
@@ -797,6 +799,8 @@ class AppProvider extends ChangeNotifier {
           trainPlace: trainPlace,
         ),
         streak: _streak,
+        movesLocked: movesLocked,
+        lockedDays: _lockedDays,
         sleepLog: sleepLog,
         waterLog: waterLog,
         sleepTarget: targets.sleepH,
@@ -856,9 +860,17 @@ class AppProvider extends ChangeNotifier {
 
   String get _today => DateTime.now().toIso8601String().substring(0, 10);
 
-  /// The routines the app asks for today: the weekday's training block plus
-  /// the everyday habits. The catalogue holds far more than a day's work.
+  /// Today's list as it counts: once the free day is over, someone without
+  /// Pro is not asked for moves they cannot open.
   List<Routine> get todayRoutines {
+    final asked = _asked(_planIds(), _completedRoutineIds).toSet();
+    return todayPlanRoutines.where((r) => asked.contains(r.id)).toList();
+  }
+
+  /// The whole plan for today, whoever is looking: the weekday's training
+  /// block plus the everyday habits. The catalogue holds far more than a
+  /// day's work.
+  List<Routine> get todayPlanRoutines {
     final ids = _planIds();
     final byId = {for (final r in _routines) r.id: r};
     return [
@@ -1217,6 +1229,18 @@ class AppProvider extends ChangeNotifier {
       );
       _installDate = asStr(json['installDate']);
       _freeTierStart = asStr(json['freeTierStart']);
+      _freeDayStart = asStr(json['freeDayStart']);
+      _movesOpenOn = asStr(json['movesOpenOn']);
+      _lockedDays = {
+        for (final d in (json['lockedDays'] as List? ?? const [])) '$d',
+      };
+      if (_profile != null && _freeDayStart.isEmpty) {
+        // Someone from before 1.8.1: their first day began with the account.
+        // A profile too old to carry its date is long past it.
+        final raw = json['profile'];
+        final made = raw is Map ? asStr(raw['createdAt']) : '';
+        _freeDayStart = DateTime.tryParse(made) == null ? '2020-01-01' : made;
+      }
       if (_profile != null && _freeTierStart.isEmpty) {
         _freeTierStart = _today;
         if (_installDate.isEmpty) {
@@ -1230,6 +1254,7 @@ class AppProvider extends ChangeNotifier {
     _keepPotential();
     _initRoutines();
     _checkDailyReset();
+    _noteMovesLock();
     checkNewAchievements();
     _setDailyQuote();
     _checkAndGenerateChallenges();
@@ -1284,6 +1309,7 @@ class AppProvider extends ChangeNotifier {
     }
     _isPremium = next;
     NotificationService.personalNumbers = next;
+    _noteMovesLock();
     _saveData();
     notifyListeners();
   }
@@ -1393,6 +1419,9 @@ class AppProvider extends ChangeNotifier {
       'freeOutSeen': _freeOutSeen.toList(),
       'installDate': _installDate,
       'freeTierStart': _freeTierStart,
+      'freeDayStart': _freeDayStart,
+      'movesOpenOn': _movesOpenOn,
+      'lockedDays': _lockedDays.toList(),
     };
     // Start from what was stored, so keys this build does not write survive.
     final out = <String, dynamic>{
@@ -1463,6 +1492,10 @@ class AppProvider extends ChangeNotifier {
       // A new install: metering starts today, the first day is free.
       if (_installDate.isEmpty) _installDate = _today;
       if (_freeTierStart.isEmpty) _freeTierStart = _today;
+      if (_freeDayStart.isEmpty) {
+        _freeDayStart = profile.createdAt.toUtc().toIso8601String();
+      }
+      _noteMovesLock();
     }
     _keepPotential();
     _saveData();
@@ -1595,6 +1628,41 @@ class AppProvider extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Counts today as a full day, once.
+  void _creditFullDay() {
+    if (!allRoutinesCompleted || _lastAllCompletedDate == _today) return;
+    if (_lastAllCompletedDate.isNotEmpty) {
+      final lastDate = DateTime.tryParse(_lastAllCompletedDate);
+      if (lastDate != null) {
+        final yesterday = DateTime.now().subtract(const Duration(days: 1));
+        if (lastDate.year == yesterday.year &&
+            lastDate.month == yesterday.month &&
+            lastDate.day == yesterday.day) {
+          _streak++;
+        } else {
+          _streak = 1;
+        }
+      } else {
+        _streak = 1;
+      }
+    } else {
+      _streak = 1;
+    }
+    _lastAllCompletedDate = _today;
+    if (_streak > _bestStreak) _bestStreak = _streak;
+
+    // Award bonus XP for all routines done + streak bonus
+    addXP(xpRewards['all_routines_done']!);
+    addXP(xpRewards['streak_day']! * _streak);
+    updateChallengeProgress('daily_all_routines', 1);
+    updateChallengeProgress('weekly_streak_7', _streak);
+
+    // Send milestone notification + cancel streak risk
+    final l = lookupAppLocalizations(effectiveLocale);
+    NotificationService().sendStreakNotification(_streak, l);
+    NotificationService().cancelStreakRiskNotification();
+  }
+
   void toggleRoutine(String id) {
     final routine = _routines.firstWhere((r) => r.id == id);
     routine.completed = !routine.completed;
@@ -1618,6 +1686,7 @@ class AppProvider extends ChangeNotifier {
 
     _lastRoutineDate = _today;
     _recordHistory();
+    _noteMovesLock(credit: false);
     checkNewAchievements();
 
     // Award XP for completing a routine
@@ -1638,38 +1707,7 @@ class AppProvider extends ChangeNotifier {
       }
     }
 
-    if (allRoutinesCompleted && _lastAllCompletedDate != _today) {
-      if (_lastAllCompletedDate.isNotEmpty) {
-        final lastDate = DateTime.tryParse(_lastAllCompletedDate);
-        if (lastDate != null) {
-          final yesterday = DateTime.now().subtract(const Duration(days: 1));
-          if (lastDate.year == yesterday.year &&
-              lastDate.month == yesterday.month &&
-              lastDate.day == yesterday.day) {
-            _streak++;
-          } else {
-            _streak = 1;
-          }
-        } else {
-          _streak = 1;
-        }
-      } else {
-        _streak = 1;
-      }
-      _lastAllCompletedDate = _today;
-      if (_streak > _bestStreak) _bestStreak = _streak;
-
-      // Award bonus XP for all routines done + streak bonus
-      addXP(xpRewards['all_routines_done']!);
-      addXP(xpRewards['streak_day']! * _streak);
-      updateChallengeProgress('daily_all_routines', 1);
-      updateChallengeProgress('weekly_streak_7', _streak);
-
-      // Send milestone notification + cancel streak risk
-      final l = lookupAppLocalizations(effectiveLocale);
-      NotificationService().sendStreakNotification(_streak, l);
-      NotificationService().cancelStreakRiskNotification();
-    }
+    _creditFullDay();
 
     // Three full days in a row is the first streak worth a rating.
     if (routine.completed &&
@@ -1736,6 +1774,86 @@ class AppProvider extends ChangeNotifier {
 
   /// Whether this user is on the metered free tier.
   bool get isMetered => !_isPremium;
+
+  /// When this person first finished the questions. Their first 24 hours open
+  /// the workouts and the day's meals; a data reset does not start it again.
+  String _freeDayStart = '';
+
+  /// The end of the free day, or null when it is unknown.
+  DateTime? get freeDayEnd => DateTime.tryParse(
+    _freeDayStart,
+  )?.toLocal().add(const Duration(hours: 24));
+
+  /// The first 24 hours. A clock set back before the start opens nothing.
+  bool get inFreeDay {
+    final end = freeDayEnd;
+    if (end == null) return _profile == null;
+    // A closed day after its end is on file: the clock was set back.
+    final last = _dateKey(end);
+    if (_lockedDays.any((d) => d.compareTo(last) > 0)) return false;
+    final now = DateTime.now();
+    return now.isBefore(end) &&
+        !now.isBefore(end.subtract(const Duration(hours: 25)));
+  }
+
+  /// Workouts, move pages and move ticks are closed: no Pro, no free day.
+  bool get movesLocked => !_isPremium && !inFreeDay;
+
+  /// Days on which the moves were closed (yyyy-MM-dd): those days are judged
+  /// by their habits for good, whatever is bought or runs out later.
+  Set<String> _lockedDays = {};
+
+  /// The last day the moves were seen open.
+  String _movesOpenOn = '';
+
+  /// What [_noteMovesLock] saw last.
+  bool? _lockSeen;
+
+  /// Files today, and the unopened days before it, as open or closed. Moves
+  /// that close can leave a day with nothing left to do: it is credited here,
+  /// since no tick will come to do it.
+  void _noteMovesLock({bool credit = true}) {
+    NotificationService.movesOpenUntil = _profile == null ? null : freeDayEnd;
+    final locked = movesLocked;
+    _lockSeen = locked;
+    if (!locked) {
+      _movesOpenOn = _today;
+      if (_lastAllCompletedDate != _today) _lockedDays.remove(_today);
+      return;
+    }
+    final seen = [
+      _movesOpenOn,
+      ..._lockedDays,
+    ].reduce((a, b) => a.compareTo(b) > 0 ? a : b);
+    final now = DateTime.now();
+    for (var back = 0; back < 60; back++) {
+      final day = _dateKey(DateTime(now.year, now.month, now.day - back));
+      if (back > 0 && (seen.isEmpty || day.compareTo(seen) <= 0)) break;
+      _lockedDays.add(day);
+    }
+    if (_lockedDays.length > 60) {
+      final sorted = _lockedDays.toList()..sort();
+      _lockedDays = sorted.skip(sorted.length - 60).toSet();
+    }
+    if (credit && _lastRoutineDate == _today) _creditFullDay();
+  }
+
+  /// Called when the free day may have run out: on its last minute and on
+  /// every return to the app. Redraws only when something opened or closed.
+  void checkFreeDay() {
+    if (_profile == null || _lockSeen == movesLocked) return;
+    _noteMovesLock();
+    _saveData();
+    notifyListeners();
+  }
+
+  /// Test builds only: "start as of today" gives the free day back.
+  void restartFreeDay([DateTime? from]) {
+    _freeDayStart = (from ?? DateTime.now()).toUtc().toIso8601String();
+    _noteMovesLock();
+    _saveData();
+    notifyListeners();
+  }
 
   /// Today is the free first day. Before onboarding there is no start yet,
   /// and the day in progress counts as the first.
@@ -2059,15 +2177,41 @@ class AppProvider extends ChangeNotifier {
     }
   }
 
+  /// The part of [plan] that counts for this user: the habits, and the moves
+  /// only while they are open or already [done]. A day credited while the
+  /// moves were closed stays finished when Pro is bought later that day.
+  List<String> _asked(
+    List<String> plan,
+    Iterable<String> done, [
+    String? date,
+  ]) {
+    final closed = date == null || date == _today
+        ? movesLocked ||
+              (_lastAllCompletedDate == _today && _lockedDays.contains(_today))
+        : _lockedDays.contains(date);
+    if (!closed) return plan;
+    return [
+      for (final id in plan)
+        if (moveGroupOf(id) == null || done.contains(id)) id,
+    ];
+  }
+
+  /// What counted on [date], a day before today.
+  List<String> askedOn(DateTime date) => _asked(
+    _planIds(date),
+    _routineHistory[_dateKey(date)] ?? const [],
+    _dateKey(date),
+  );
+
   /// How much of [date]'s plan was finished, 0-1.
   double dayCompletionRatio(DateTime date) {
     final key =
         '${date.year}-${date.month.toString().padLeft(2, '0')}-${date.day.toString().padLeft(2, '0')}';
-    final plan = _planIds(date);
-    if (plan.isEmpty) return 0;
     final ids = key == _today
         ? _completedRoutineIds
         : (_routineHistory[key] ?? const <String>[]);
+    final plan = _asked(_planIds(date), ids, key);
+    if (plan.isEmpty) return 0;
     return plan.where(ids.contains).length / plan.length;
   }
 
@@ -2078,7 +2222,7 @@ class AppProvider extends ChangeNotifier {
     _routineHistory.forEach((date, ids) {
       final d = DateTime.tryParse(date);
       if (d == null || weekKey(d) != target) return;
-      final plan = _planIds(d);
+      final plan = _asked(_planIds(d), ids, date);
       if (plan.every(ids.contains)) count++;
     });
     return count;
@@ -2165,6 +2309,7 @@ class AppProvider extends ChangeNotifier {
   void setPremium(bool value) {
     _isPremium = value;
     NotificationService.personalNumbers = value;
+    _noteMovesLock();
     _saveData();
     notifyListeners();
   }
@@ -2349,12 +2494,24 @@ class AppProvider extends ChangeNotifier {
     _saveData();
   }
 
+  static const _moveChallenges = {
+    'daily_exercise_3',
+    'daily_stretch',
+    'weekly_exercise_15',
+  };
+
+  /// A challenge made of moves cannot be finished while they are locked.
+  bool _reachable(Map<String, dynamic> c) =>
+      !movesLocked ||
+      c['completed'] == true ||
+      !_moveChallenges.contains(c['id']);
+
   void _checkAndGenerateChallenges() {
     if (_lastChallengeDate == _today && _activeChallenges.isNotEmpty) return;
 
     // Generate new daily challenges (pick 3 random from daily templates)
     final dailyTemplates = challengeTemplates
-        .where((c) => c['type'] == 'daily')
+        .where((c) => c['type'] == 'daily' && _reachable(c))
         .toList();
     final rng = Random();
     final shuffled = List<Map<String, dynamic>>.from(dailyTemplates)
@@ -2363,13 +2520,16 @@ class AppProvider extends ChangeNotifier {
 
     // Keep active weekly challenges that aren't completed, or generate new ones
     final existingWeekly = _activeChallenges
-        .where((c) => c['type'] == 'weekly' && c['completed'] != true)
+        .where(
+          (c) =>
+              c['type'] == 'weekly' && c['completed'] != true && _reachable(c),
+        )
         .toList();
 
     if (existingWeekly.isEmpty) {
       // Pick 2 random weekly challenges
       final weeklyTemplates = challengeTemplates
-          .where((c) => c['type'] == 'weekly')
+          .where((c) => c['type'] == 'weekly' && _reachable(c))
           .toList();
       final shuffledWeekly = List<Map<String, dynamic>>.from(weeklyTemplates)
         ..shuffle(rng);
@@ -2443,6 +2603,8 @@ class AppProvider extends ChangeNotifier {
     _announcedAchievements = {};
     _pendingAchievementNotices = [];
     _routineHistory = {};
+    _lockedDays = {};
+    _movesOpenOn = '';
     _reminders = List<Reminder>.from(kDefaultReminders);
     _journeyProgress = 0;
     // v5 state — without these a reset leaves the old journal, tracker and

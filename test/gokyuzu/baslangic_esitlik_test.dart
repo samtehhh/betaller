@@ -72,8 +72,15 @@ Future<Iz> yurut(WidgetTester t, Kisi k, {required bool yeni}) async {
     for (final a in s.getKeys().toList()..sort()) {
       final v = s.get(a);
       if (a == 'glowup_app_data') {
-        for (final MapEntry(:key, :value)
-            in (jsonDecode(v! as String) as Map<String, dynamic>).entries) {
+        final hepsi = jsonDecode(v! as String) as Map<String, dynamic>;
+        // Ücretsiz gün hesabın açıldığı anda başlar; an her koşuda başkadır.
+        expect(
+          DateTime.parse(hepsi.remove('freeDayStart') as String),
+          DateTime.parse(
+            (hepsi['profile'] as Map<String, dynamic>)['createdAt'] as String,
+          ).toUtc(),
+        );
+        for (final MapEntry(:key, :value) in hepsi.entries) {
           // Kaydın yapıldığı an her koşuda başkadır.
           // Günün görevleri de her kurulumda rastgele seçilir.
           if (key == 'activeChallenges') continue;

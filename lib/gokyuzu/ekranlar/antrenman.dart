@@ -11,7 +11,7 @@ import '../../services/uyanik.dart';
 import '../../utils/daily_targets.dart';
 import '../../utils/exercise_guides.dart';
 import '../../utils/haptics.dart';
-import '../depo.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../tema.dart';
 import 'antrenman_bitis.dart';
@@ -27,12 +27,16 @@ class AntrenmanEkrani extends StatefulWidget {
   final List<MoveDose> hareketler;
   final String baslik;
   final Set<String> biten;
+
+  /// Günün antrenmanı: ücretsiz gün bitince uzun aradan sonra kapanır.
+  final bool kapili;
   final ValueChanged<String> bitince;
   const AntrenmanEkrani({
     super.key,
     required this.hareketler,
     required this.baslik,
     this.biten = const {},
+    this.kapili = false,
     required this.bitince,
   });
 
@@ -47,8 +51,8 @@ class AntrenmanEkraniState extends State<AntrenmanEkrani>
   late final Ticker _t;
   Duration _son = Duration.zero;
   late final int _seriBas;
-  bool _hakHarcandi = false;
   bool _bittiIslendi = false;
+  DateTime? _gitti;
 
   @override
   void initState() {
@@ -103,16 +107,32 @@ class AntrenmanEkraniState extends State<AntrenmanEkrani>
     _t.stop();
     unawaited(Haptics.celebrate());
     final p = context.read<AppProvider>();
-    if (!p.isPremium && motor.buOturum.isNotEmpty) {
-      _hakHarcandi = Depo.i.haftalikAntrenmanDurur;
-      if (_hakHarcandi) Depo.i.haftalikAntrenmaniHarca();
-    }
     if (motor.hepsiBitti) p.noteReviewMoment(ReviewMoment.workout);
   }
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state != AppLifecycleState.resumed) motor.duraklat(true);
+    if (state != AppLifecycleState.resumed) {
+      _gitti ??= DateTime.now();
+      motor.duraklat(true);
+      return;
+    }
+    // Ücretsiz gün sürerken başlayan antrenman biter; bırakılıp sonra
+    // dönülürse kapanır.
+    final ara = DateTime.now().difference(_gitti ?? DateTime.now());
+    _gitti = null;
+    if (!widget.kapili ||
+        motor.evre == Evre.bitti ||
+        ara < const Duration(minutes: 30) ||
+        acikMi(context, Ozellik.antrenman, dinle: false)) {
+      return;
+    }
+    final yol = ModalRoute.of(context);
+    if (yol != null) {
+      Navigator.of(context)
+        ..popUntil((r) => r == yol)
+        ..pop();
+    }
   }
 
   /// Üstte bir yaprak varken sayaç bekler, kapanınca kaldığı yerden sürer.
@@ -171,7 +191,6 @@ class AntrenmanEkraniState extends State<AntrenmanEkrani>
                     baslik: widget.baslik,
                     motor: motor,
                     seriBas: _seriBas,
-                    hakHarcandi: _hakHarcandi,
                     kapat: () => Navigator.of(context).pop(),
                   )
                 : _sahne(context),

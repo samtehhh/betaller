@@ -123,6 +123,7 @@ class _DenemeBolumuState extends State<DenemeBolumu> {
       ),
     );
     p.setPremium(false);
+    p.restartFreeDay();
     p.completeJourneyStep(0);
     if (!n.mounted) return;
     sekme.value = 0;

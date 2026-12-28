@@ -567,6 +567,23 @@ class IkinciDugme extends StatelessWidget {
   }
 }
 
+/// Fotoğrafın köşesindeki kilit; parlak karede de okunur.
+class KilitRozeti extends StatelessWidget {
+  const KilitRozeti({super.key});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    width: 28,
+    height: 28,
+    alignment: Alignment.center,
+    decoration: const BoxDecoration(
+      color: Color(0x99101520),
+      shape: BoxShape.circle,
+    ),
+    child: const Simge(Cizim.kilit, boy: 15),
+  );
+}
+
 /// Sahnenin üstünde duran yuvarlak düğme (kapat, geri, paylaş).
 class YuvarlakDugme extends StatelessWidget {
   final Cizim cizim;

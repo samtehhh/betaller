@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "이 결과는 언제든 볼 수 있어요. Pro는 매일 할 일을 알려 주고, 키를 잰 달이 늘수록 범위를 좁혀 줘요.",
   "The range that narrows month by month is part of Pro.": "달마다 좁혀지는 예측 범위는 Pro 기능이에요.",
   "{0} {1}§height, time": "{1} {0}",
-  "Every month you measure sharpens this estimate.": "키를 잰 달이 늘수록 이 예측이 정확해져요."
+  "Every month you measure sharpens this estimate.": "키를 잰 달이 늘수록 이 예측이 정확해져요.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "무료 하루는 오늘 {0} 끝나요. 그 뒤로 운동과 식단은 Pro 기능이에요.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "무료 하루는 내일 {0} 끝나요. 그 뒤로 운동과 식단은 Pro 기능이에요.",
+  "Workouts are part of Pro. There is a new one every day.": "운동은 Pro 기능이에요. 매일 새 운동이 있어요.",
+  "How to do each move and the set timer are part of Pro": "동작 방법과 세트 타이머는 Pro 기능이에요",
+  "Workouts and meals on day one": "첫날 운동과 식단",
+  "g of protein, your daily goal": "g 단백질, 하루 목표",
+  "{0} g to go.": "{0} g 남았어요.",
+  "Both done": "두 가지 모두 완료",
+  "{0} of 2 done": "2개 중 {0}개 완료",
+  "You met this week's goals.": "이번 주 목표를 이뤘어요.",
+  "Water and sleep": "물과 수면",
+  "Log both here. Hit the target and the habit ticks itself.": "두 가지 모두 여기서 기록해요. 목표를 채우면 습관이 저절로 체크돼요."
 }

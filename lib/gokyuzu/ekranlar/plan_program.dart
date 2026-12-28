@@ -205,7 +205,7 @@ class _BugunkuAdim extends StatelessWidget {
     final p = context.read<AppProvider>();
     final vardi = p.programChecksFor(g.index).contains(id);
     if (!vardi && !kapidanGec(context, Ozellik.program)) return;
-    final es = p.todayRoutines.where((r) => r.id == id).firstOrNull;
+    final es = p.todayPlanRoutines.where((r) => r.id == id).firstOrNull;
     if (es != null && es.completed == vardi) p.toggleRoutine(id);
     // Bugün'ün tiki programı kendisi güncellediyse ikinci kez çevrilmez.
     if (p.programChecksFor(g.index).contains(id) == vardi) {
@@ -348,6 +348,7 @@ class _DozYolu extends StatelessWidget {
       for (var i = 0; i < kProgramLevelCount; i++) moveDose(id, level: i),
     ].whereType<MoveDose>().toList();
     if (d.length < kProgramLevelCount) return const SizedBox.shrink();
+    final acik = acikMi(context, Ozellik.antrenman);
     return Basilir(
       gomul: 1,
       dokun: () => hareketDetay(context, d[simdi]),
@@ -366,10 +367,13 @@ class _DozYolu extends StatelessWidget {
                     style: yazi(17, k: 680, sat: 1.2),
                   ),
                 ),
-                Text(
-                  context.sayi(dozYaz(context, d[simdi])),
-                  style: yazi(16, k: 700, sat: 1.2),
-                ),
+                if (acik)
+                  Text(
+                    context.sayi(dozYaz(context, d[simdi])),
+                    style: yazi(16, k: 700, sat: 1.2),
+                  )
+                else
+                  const Simge(Cizim.kilit, boy: 18, renk: Renk.sonuk),
               ],
             ),
             const SizedBox(height: 10),
@@ -385,8 +389,13 @@ class _DozYolu extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(context.sayi(dozYaz(context, d.first)), style: ince(14)),
-                Text(context.sayi(dozYaz(context, d.last)), style: ince(14)),
+                for (final i in const [0, kProgramLevelCount - 1])
+                  Text(
+                    acik
+                        ? context.sayi(dozYaz(context, d[i]))
+                        : context.m('Seviye ${i + 1}', 'Level {0}', [i + 1]),
+                    style: ince(14),
+                  ),
               ],
             ),
           ],

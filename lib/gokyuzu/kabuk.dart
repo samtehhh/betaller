@@ -54,7 +54,7 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
   DateTime? _olcBasildi;
   DateTime? _gitti;
   String _gun = gunAnahtari(Kabuk.saat());
-  Timer? _geceYarisi;
+  Timer? _geceYarisi, _ucretsizGun;
 
   @override
   void initState() {
@@ -62,6 +62,7 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
     sekme.value = 0;
     WidgetsBinding.instance.addObserver(this);
     _geceYarisiKur();
+    _ucretsizGunKur();
     NotificationService.tappedPayload.addListener(_bildirimden);
     Depo.i.addListener(_ilkGun);
     bildirimAcik.addListener(_ilkGun);
@@ -72,6 +73,7 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _geceYarisi?.cancel();
+    _ucretsizGun?.cancel();
     NotificationService.tappedPayload.removeListener(_bildirimden);
     Depo.i.removeListener(_ilkGun);
     bildirimAcik.removeListener(_ilkGun);
@@ -108,6 +110,8 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
     _gitti = null;
     final p = context.read<AppProvider>();
     _gunuYenile();
+    _ucretsizGunKur();
+    p.checkFreeDay();
     _ilkGun();
     if (_olcumGunuMu(p)) {
       _olcumGunu();
@@ -125,6 +129,18 @@ class _KabukState extends State<Kabuk> with WidgetsBindingObserver {
     if (bugun == _gun) return;
     _gun = bugun;
     unawaited(context.read<AppProvider>().loadData());
+  }
+
+  /// Ücretsiz gün uygulama açıkken biterse ekranlar o anda kapanır.
+  void _ucretsizGunKur() {
+    _ucretsizGun?.cancel();
+    final kalan = context.read<AppProvider>().freeDayEnd?.difference(
+      DateTime.now(),
+    );
+    if (kalan == null || kalan.isNegative) return;
+    _ucretsizGun = Timer(kalan + const Duration(seconds: 1), () {
+      if (mounted) context.read<AppProvider>().checkFreeDay();
+    });
   }
 
   void _geceYarisiKur() {

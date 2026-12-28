@@ -290,7 +290,10 @@ class _EnHizli extends StatelessWidget {
                       style: baslik(22),
                     ),
                     const SizedBox(height: 6),
-                    Text(context.sayi(sinyalNeden(l, r, p)), style: ince()),
+                    Text(
+                      context.sayi(sinyalNeden(context, l, r, p)),
+                      style: ince(),
+                    ),
                   ],
                 ),
               ),
@@ -527,7 +530,7 @@ class _Sinyal extends StatelessWidget {
             ),
             if (acik) ...[
               const SizedBox(height: 10),
-              Text(context.sayi(sinyalNeden(l, r, p)), style: ince()),
+              Text(context.sayi(sinyalNeden(context, l, r, p)), style: ince()),
               if (is_ != null && (puan ?? 0) < 100)
                 Align(
                   alignment: AlignmentDirectional.centerStart,

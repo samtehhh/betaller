@@ -8,7 +8,6 @@ import '../../providers/app_provider.dart';
 import '../../utils/daily_targets.dart';
 import '../../utils/localized_data.dart';
 import '../../utils/saat.dart';
-import '../depo.dart';
 import '../eylem.dart';
 import '../gun.dart';
 import '../kilit.dart';
@@ -58,6 +57,7 @@ class _AntrenmanState extends State<_Antrenman> {
     final secili = ids.contains(_secili) ? _secili! : siradaki ?? ids.first;
     final kapanir = p.isPremium && p.canCompleteProgramDay(p.currentProgramDay);
     final kapandi = p.isPremium && p.programDayDoneToday;
+    final acik = acikMi(context, Ozellik.antrenman);
 
     final alt = kapandi && p.currentProgramDay >= kProgramDays
         ? context.m(
@@ -127,6 +127,13 @@ class _AntrenmanState extends State<_Antrenman> {
                         yuk: 52,
                         punto: 17,
                         genis: false,
+                        simge: acik
+                            ? null
+                            : const Simge(
+                                Cizim.kilit,
+                                boy: 17,
+                                renk: Colors.white,
+                              ),
                         dokun: () => antrenmanBaslat(context),
                       )
                     else if (kapanir)
@@ -140,6 +147,13 @@ class _AntrenmanState extends State<_Antrenman> {
                     else
                       IkinciDugme(
                         context.m('Tekrar yap', 'Do it again'),
+                        simge: acikMi(context, Ozellik.antrenman)
+                            ? null
+                            : const Simge(
+                                Cizim.kilit,
+                                boy: 17,
+                                renk: Colors.white,
+                              ),
                         yuk: 48,
                         punto: 15,
                         kose: Olcu.dugmeKose,
@@ -166,35 +180,26 @@ class _AntrenmanState extends State<_Antrenman> {
                     cizgi: i > 0,
                   ),
                 if (!p.isPremium)
-                  ListenableBuilder(
-                    listenable: Depo.i,
-                    builder: (context, _) => Container(
-                      margin: const EdgeInsets.only(top: 4),
-                      decoration: const BoxDecoration(
-                        border: Border(
-                          top: BorderSide(color: Color(0x12FFECD6)),
-                        ),
-                      ),
-                      child: Depo.i.haftalikAntrenmanDurur
-                          ? Padding(
-                              padding: const EdgeInsets.symmetric(vertical: 14),
-                              child: Text(
-                                context.m(
-                                  'Haftada bir antrenman ücretsiz. Bu haftanınki duruyor.',
-                                  'One workout a week is free. This week\'s is still yours.',
-                                ),
-                                style: ince(15),
-                              ),
-                            )
-                          : ProSatiri(
-                              context.m(
-                                'Bu haftanın ücretsiz antrenmanı bitti',
-                                'This week\'s free workout is done',
-                              ),
-                              dokun: () =>
-                                  kapidanGec(context, Ozellik.antrenman),
-                            ),
+                  Container(
+                    margin: const EdgeInsets.only(top: 4),
+                    decoration: const BoxDecoration(
+                      border: Border(top: BorderSide(color: Color(0x12FFECD6))),
                     ),
+                    child: acik
+                        ? Padding(
+                            padding: const EdgeInsets.symmetric(vertical: 14),
+                            child: Text(
+                              context.sayi(ucretsizGunYazi(context) ?? ''),
+                              style: ince(15),
+                            ),
+                          )
+                        : ProSatiri(
+                            context.m(
+                              'Nasıl yapıldığı ve set sayacı Pro\'da',
+                              'How to do each move and the set timer are part of Pro',
+                            ),
+                            dokun: () => kapidanGec(context, Ozellik.antrenman),
+                          ),
                   ),
               ],
             ),
@@ -326,12 +331,14 @@ class _Kareler extends StatelessWidget {
                         yazi(17, k: 760, g: 88, sat: 1.12),
                         satir: 3,
                       ),
-                      const SizedBox(height: 3),
-                      SiganYazi(
-                        dozYaz(context, m),
-                        yazi(14.5, k: 560, sat: 1.2),
-                        satir: 3,
-                      ),
+                      if (acikMi(context, Ozellik.antrenman)) ...[
+                        const SizedBox(height: 3),
+                        SiganYazi(
+                          dozYaz(context, m),
+                          yazi(14.5, k: 560, sat: 1.2),
+                          satir: 3,
+                        ),
+                      ],
                     ],
                   ),
                 ),
@@ -367,6 +374,7 @@ class _Is extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ad = hareketAdi(context, doz.routineId);
+    final acik = acikMi(context, Ozellik.antrenman);
     return Container(
       decoration: cizgi
           ? const BoxDecoration(
@@ -417,16 +425,22 @@ class _Is extends StatelessWidget {
                               renk: biten ? Renk.ikinci : Renk.kemik,
                             ),
                           ),
-                          const SizedBox(height: 2),
-                          Text(
-                            context.sayi(dozYaz(context, doz)),
-                            style: ince(14.5),
-                          ),
+                          if (acik) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              context.sayi(dozYaz(context, doz)),
+                              style: ince(14.5),
+                            ),
+                          ],
                         ],
                       ),
                     ),
                     const SizedBox(width: 6),
-                    const Simge(Cizim.ileri, boy: 17, renk: Renk.sonuk),
+                    Simge(
+                      acik ? Cizim.ileri : Cizim.kilit,
+                      boy: 17,
+                      renk: Renk.sonuk,
+                    ),
                   ],
                 ),
               ),

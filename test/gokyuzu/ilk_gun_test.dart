@@ -674,9 +674,7 @@ void main() {
       await d.bitir();
     });
 
-    testWidgets('ilk hareket yolculuğu kapatır, ücretsiz hakkı harcamaz', (
-      t,
-    ) async {
+    testWidgets('ilk hareket yolculuğu kapatır, ücretsiz gün sürer', (t) async {
       Kabuk.saat = () => _bugun(12);
       final c = await Cekim.kur(
         t,
@@ -689,7 +687,7 @@ void main() {
         Navigator.of(t.element(find.byType(ProEkrani))).pop();
         await c.bekle();
       }
-      expect(Depo.i.haftalikAntrenmanDurur, isTrue);
+      expect(c.p.inFreeDay, isTrue);
       await _karta(c);
       await c.bas(find.text('Şimdi yap'));
       final m = t
@@ -703,9 +701,9 @@ void main() {
       }
       await c.bekle();
       expect(c.p.journeyComplete, isTrue);
-      expect(Depo.i.haftalikAntrenmanDurur, isTrue);
+      expect(c.p.inFreeDay, isTrue);
       await c.cek('hareket-bitti');
-      expect(find.textContaining('ücretsiz antrenmanı buydu'), findsNothing);
+      expect(find.textContaining('Ücretsiz günün'), findsOneWidget);
       expect(find.textContaining('hareketin hepsi'), findsNothing);
       expect(find.textContaining('1 hareket, '), findsOneWidget);
       await c.bas(find.text('Tamam'));

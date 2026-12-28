@@ -13,6 +13,7 @@ import '../../utils/saat.dart';
 import '../depo.dart';
 import '../eylem.dart';
 import '../gun.dart';
+import '../kilit.dart';
 import '../parcalar.dart';
 import '../sahne.dart';
 import '../tema.dart';
@@ -337,6 +338,13 @@ class AntrenmanKarti extends StatelessWidget {
                   else if (a.bitti)
                     IkinciDugme(
                       context.m('Bitti, tekrar yap', 'Done, do it again'),
+                      simge: acikMi(context, Ozellik.antrenman)
+                          ? null
+                          : const Simge(
+                              Cizim.kilit,
+                              boy: 17,
+                              renk: Colors.white,
+                            ),
                       yuk: 48,
                       punto: 15,
                       kose: Olcu.dugmeKose,
@@ -350,6 +358,13 @@ class AntrenmanKarti extends StatelessWidget {
                       yuk: 48,
                       punto: 17,
                       genis: false,
+                      simge: acikMi(context, Ozellik.antrenman)
+                          ? null
+                          : const Simge(
+                              Cizim.kilit,
+                              boy: 17,
+                              renk: Colors.white,
+                            ),
                       dokun: () => antrenmanBaslat(context),
                     ),
                 ],

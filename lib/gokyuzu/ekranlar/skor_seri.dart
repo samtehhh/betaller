@@ -333,7 +333,7 @@ class _Kalan extends StatelessWidget {
               const SizedBox(height: 10),
             ] else ...[
               const SizedBox(height: 14),
-              if (a.hareketler.isNotEmpty && !a.bitti) ...[
+              if (a.hareketler.isNotEmpty && !a.bitti && !p.movesLocked) ...[
                 AnaDugme(
                   a.basladi
                       ? context.m(

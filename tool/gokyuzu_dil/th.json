@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "ผลนี้เป็นของคุณและเปิดดูได้ตลอด Pro บอกว่าแต่ละวันต้องทำอะไร และทำให้ช่วงแคบลงทุกเดือนที่คุณวัด",
   "The range that narrows month by month is part of Pro.": "ช่วงคาดการณ์ที่แคบลงทุกเดือนเป็นส่วนของ Pro",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "ทุกเดือนที่คุณวัดทำให้ค่าคาดการณ์นี้แม่นยำขึ้น"
+  "Every month you measure sharpens this estimate.": "ทุกเดือนที่คุณวัดทำให้ค่าคาดการณ์นี้แม่นยำขึ้น",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "วันฟรีของคุณจะหมดวันนี้{0} หลังจากนั้นการฝึกและมื้ออาหารเป็นส่วนของ Pro",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "วันฟรีของคุณจะหมดพรุ่งนี้{0} หลังจากนั้นการฝึกและมื้ออาหารเป็นส่วนของ Pro",
+  "Workouts are part of Pro. There is a new one every day.": "การฝึกเป็นส่วนของ Pro มีใหม่ทุกวัน",
+  "How to do each move and the set timer are part of Pro": "วิธีทำแต่ละท่าและตัวจับเวลาเซ็ตเป็นส่วนของ Pro",
+  "Workouts and meals on day one": "การฝึกและมื้ออาหารในวันแรก",
+  "g of protein, your daily goal": "กรัมโปรตีน เป้าหมายต่อวันของคุณ",
+  "{0} g to go.": "เหลืออีก {0} กรัม",
+  "Both done": "ครบทั้งสองข้อแล้ว",
+  "{0} of 2 done": "เสร็จ {0} จาก 2",
+  "You met this week's goals.": "ถึงเป้าหมายของสัปดาห์นี้แล้ว",
+  "Water and sleep": "น้ำและการนอน",
+  "Log both here. Hit the target and the habit ticks itself.": "บันทึกทั้งสองอย่างที่นี่ พอถึงเป้าหมาย นิสัยข้อนั้นจะติ๊กเอง"
 }

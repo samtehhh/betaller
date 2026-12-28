@@ -1,4 +1,3 @@
-import 'package:boyuzatma_app/gokyuzu/depo.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/antrenman.dart';
 import 'package:boyuzatma_app/gokyuzu/ekranlar/antrenman_motor.dart';
 import 'package:boyuzatma_app/gokyuzu/eylem.dart';
@@ -182,7 +181,7 @@ void main() {
       await c.bitir();
     });
 
-    testWidgets('ücretsiz hak', (t) async {
+    testWidgets('ücretsiz gün', (t) async {
       final c = await Cekim.kur(
         t,
         pro: false,
@@ -190,7 +189,9 @@ void main() {
         dil: const Locale('en'),
       );
       final ctx = t.element(find.byType(Scaffold).first);
-      expect(Depo.i.haftalikAntrenmanDurur, true);
+      c.p.restartFreeDay();
+      await c.bekle(kez: 1);
+      expect(c.p.movesLocked, false);
       antrenmanBaslat(ctx);
       await c.bekle(kez: 3);
       final m = motorOku(t);
@@ -203,8 +204,10 @@ void main() {
       }
       await c.bekle();
       await c.cek('ant-a06-bitis');
-      expect(Depo.i.haftalikAntrenmanDurur, false);
+      expect(find.textContaining('Your free day ends'), findsOneWidget);
       await c.bas(find.text('Done'));
+      // ertesi gün
+      c.p.restartFreeDay(DateTime.now().subtract(const Duration(hours: 25)));
       antrenmanBaslat(ctx);
       await c.bekle(kez: 3);
       expect(find.byType(AntrenmanEkrani), findsNothing);

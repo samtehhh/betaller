@@ -1718,5 +1718,17 @@
   "This result is yours and stays open. Pro tells you what to do each day and narrows the range with each month you measure.": "Hasil ini milikmu dan tetap terbuka. Pro memberi tahu apa yang perlu kamu lakukan tiap hari dan mempersempit rentangnya di setiap bulan kamu mengukur.",
   "The range that narrows month by month is part of Pro.": "Rentang yang makin sempit dari bulan ke bulan ada di Pro.",
   "{0} {1}§height, time": "{0} {1}",
-  "Every month you measure sharpens this estimate.": "Setiap bulan kamu mengukur, prediksi ini makin tajam."
+  "Every month you measure sharpens this estimate.": "Setiap bulan kamu mengukur, prediksi ini makin tajam.",
+  "Your free day ends today {0}. After that, workouts and meals are part of Pro.": "Hari gratismu berakhir hari ini {0}. Setelah itu, latihan dan menu makan ada di Pro.",
+  "Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.": "Hari gratismu berakhir besok {0}. Setelah itu, latihan dan menu makan ada di Pro.",
+  "Workouts are part of Pro. There is a new one every day.": "Latihan ada di Pro. Tiap hari ada yang baru.",
+  "How to do each move and the set timer are part of Pro": "Cara melakukan tiap gerakan dan timer set ada di Pro",
+  "Workouts and meals on day one": "Latihan dan menu makan di hari pertama",
+  "g of protein, your daily goal": "g protein, target harianmu",
+  "{0} g to go.": "{0} g lagi.",
+  "Both done": "Keduanya selesai",
+  "{0} of 2 done": "{0} dari 2 selesai",
+  "You met this week's goals.": "Target minggu ini tercapai.",
+  "Water and sleep": "Minum dan tidur",
+  "Log both here. Hit the target and the habit ticks itself.": "Catat keduanya di sini. Begitu target tercapai, kebiasaannya tercentang sendiri."
 }

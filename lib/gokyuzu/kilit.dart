@@ -2,14 +2,15 @@ import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
 
 import '../providers/app_provider.dart';
-import 'depo.dart';
+import 'gun.dart';
 import 'tema.dart';
 import 'yollar.dart';
 
 /// Ücretsiz ile Pro arasındaki sınır, tek yerde.
 ///
 /// Ücretsiz: ölçüm ve çizgiler, yaşıtların arasındaki yer, tahmin, su ve
-/// uyku kaydı, haftada bir antrenman. Gerisi Pro.
+/// uyku kaydı, alışkanlıkların tikleri. Antrenmanlar, hareket sayfaları ve
+/// günün öğünleri ilk 24 saat açık ([AppProvider.inFreeDay]). Gerisi Pro.
 enum Ozellik {
   olcum,
   su,
@@ -17,8 +18,9 @@ enum Ozellik {
   yasit,
   tahmin,
   antrenman,
-  hareketIsareti,
+  aliskanlikIsareti,
   program,
+  bugunOgun,
   beslenme,
   hiz,
   aralik,
@@ -39,15 +41,34 @@ const _ucretsiz = {
   Ozellik.uyku,
   Ozellik.yasit,
   Ozellik.tahmin,
-  Ozellik.hareketIsareti,
+  Ozellik.aliskanlikIsareti,
 };
 
 /// Kapı açık mı. Çizerken kilit göstermek için kullanılır.
 bool acikMi(BuildContext context, Ozellik o, {bool dinle = true}) {
   final p = dinle ? context.watch<AppProvider>() : context.read<AppProvider>();
   if (p.isPremium || _ucretsiz.contains(o)) return true;
-  if (o == Ozellik.antrenman) return Depo.i.haftalikAntrenmanDurur;
+  if (o == Ozellik.antrenman || o == Ozellik.bugunOgun) return p.inFreeDay;
   return false;
+}
+
+/// Ücretsiz gün sürerken ne zaman biteceği; Pro'da ve gün bitince null.
+String? ucretsizGunYazi(BuildContext c) {
+  final p = c.watch<AppProvider>();
+  final son = p.freeDayEnd;
+  if (p.isPremium || son == null || !p.inFreeDay) return null;
+  final s = saatteYaz(c, son.hour * 60 + son.minute);
+  return son.day == DateTime.now().day
+      ? c.m(
+          'Ücretsiz günün bugün $s bitiyor. Sonrasında antrenmanlar ve öğünler Pro\'da.',
+          'Your free day ends today {0}. After that, workouts and meals are part of Pro.',
+          [s],
+        )
+      : c.m(
+          'Ücretsiz günün yarın $s bitiyor. Sonrasında antrenmanlar ve öğünler Pro\'da.',
+          'Your free day ends tomorrow {0}. After that, workouts and meals are part of Pro.',
+          [s],
+        );
 }
 
 /// Eylemden önce: açıksa true, değilse Pro sayfasını nedeniyle açar.
@@ -60,14 +81,14 @@ bool kapidanGec(BuildContext context, Ozellik o) {
 /// Pro sayfasının başında yazan tek cümle.
 String kilitNedeni(BuildContext c, Ozellik o) => switch (o) {
   Ozellik.antrenman => c.m(
-    'Bu haftanın ücretsiz antrenmanı bitti. Pro\'da her gün yenisi var.',
-    'This week\'s free workout is done. Pro has a new one every day.',
+    'Antrenmanlar Pro\'da. Her gün yenisi var.',
+    'Workouts are part of Pro. There is a new one every day.',
   ),
   Ozellik.program => c.m(
     'Günlük program Pro\'da.',
     'The daily program is part of Pro.',
   ),
-  Ozellik.beslenme => c.m(
+  Ozellik.beslenme || Ozellik.bugunOgun => c.m(
     'Yaşına göre yemek planı Pro\'da.',
     'The meal plan for your age is part of Pro.',
   ),
