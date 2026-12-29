@@ -3,7 +3,7 @@ her dil için 8 iPhone (1320x2868) ve 8 iPad (2064x2752) karesi kurar.
 
 py -3 kur.py --ham <çekim klasörü> --cikti <klasör> --dil tr,en_US --cihaz iphone,ipad [--kare 1,2]
 """
-import argparse, json, os, sys, time
+import argparse, json, math, os, sys, time
 from concurrent.futures import ProcessPoolExecutor
 
 M = os.path.dirname(os.path.abspath(__file__)).replace('\\', '/')
@@ -24,8 +24,41 @@ YAZI = {
     'zh_Hant': ('yazi/CinceG.ttf', 900, 100, 1.1, 0, .88),
     'vi': (None, 800, 76, 1.16, -.018, .94),
 }
+# İlk karenin puanı: App Store'da bütün ülkelerin ortalaması (29 Aralık 2026:
+# 42 puan, 4,81). Uygulamadaki sayıyla aynı kalır: lib/gokyuzu/puan.dart.
+PUAN = 4.8
+VIRGUL = {'tr', 'de', 'fr', 'es', 'it', 'pt', 'pt_PT', 'nl', 'pl', 'sv', 'ru', 'id', 'vi'}
+# App Store Connect, 29 Aralık 2026: 93 ülke ve bölgede indirilmiş.
+ULKE = {
+    'en_US': 'Downloaded in 90+ countries', 'en': 'Downloaded in 90+ countries', 'tr': "90'dan fazla ülkede indirildi",
+    'de': 'In über 90 Ländern geladen', 'fr': 'Téléchargée dans plus de 90 pays', 'es': 'Descargada en más de 90 países',
+    'it': 'Scaricata in oltre 90 Paesi', 'pt': 'Baixado em mais de 90 países', 'pt_PT': 'Descarregada em mais de 90 países',
+    'nl': 'Gedownload in ruim 90 landen', 'pl': 'Pobierana w ponad 90 krajach', 'sv': 'Nedladdad i över 90 länder',
+    'ru': 'Скачали более чем в 90 странах', 'ar': 'تم تنزيله في أكثر من 90 دولة', 'hi': '90+ देशों में डाउनलोड किया गया',
+    'id': 'Diunduh di lebih dari 90 negara', 'ms': 'Dimuat turun di lebih 90 negara', 'vi': 'Được tải ở hơn 90 quốc gia',
+    'th': 'ดาวน์โหลดแล้วในกว่า 90 ประเทศ', 'ja': '90か国以上でダウンロード', 'ko': '90개국 이상에서 다운로드',
+    'zh': '已在90多个国家和地区下载', 'zh_Hant': '已在90多個國家和地區下載',
+}
 LATIN = (None, 800, 76, .95, -.018, 1)
 EN = {'iphone': (1320, 2868), 'ipad': (2064, 2752)}
+
+
+def yildizlar(b):
+    """Uygulamadaki puan levhasının beş yıldızı; sonuncusu puan kadar dolu."""
+    r, adim, kes, alt, ust = b / 2, b * 1.1375, '', '', ''
+    for i in range(5):
+        p = ' '.join(f'{r + i * adim + math.cos(a) * u:.1f},{r + math.sin(a) * u:.1f}' for a, u in
+                     ((-math.pi / 2 + k * math.pi / 5, r * .94 * (.46 if k % 2 else 1)) for k in range(10)))
+        t = max(0, min(1, PUAN - i))
+        cizgi = f'stroke-width="{b * .075:.1f}" stroke-linejoin="round"'
+        if t < 1:
+            alt += f'<polygon points="{p}" fill="#F4EDE0" fill-opacity=".2" stroke="#F4EDE0" stroke-opacity=".4" {cizgi}/>'
+        kes += f'<clipPath id="y{i}"><rect x="{i * adim - 4:.1f}" y="-6" width="{(b + 8) * t:.1f}" height="{b + 12}"/></clipPath>'
+        ust += f'<polygon points="{p}" clip-path="url(#y{i})" fill="url(#boya)" stroke="url(#boya)" {cizgi}/>'
+    w = b + 4 * adim
+    return (f'<svg width="{w:.0f}" height="{b}" viewBox="0 0 {w:.0f} {b}" style="display:block;overflow:visible;'
+            'filter:drop-shadow(0 6px 16px rgba(3,6,14,.5))"><defs><linearGradient id="boya" x1=".8" y1="0" x2=".2" y2="1">'
+            f'<stop stop-color="#FFFBF2"/><stop offset="1" stop-color="#E2D8C5"/></linearGradient>{kes}</defs>{alt}{ust}</svg>')
 
 
 class Kur:
@@ -72,6 +105,18 @@ h1{{font-family:Bas,Archivo;font-weight:{ag};font-stretch:{en}%;line-height:{sat
         yer = f'right:{s.W - x - en}px' if s.rtl else f'left:{x}px'
         return (f'<h1 data-en="{en}" data-boy="{boy}" data-cap="{cap * s.y[5]}" '
                 f'style="{yer};top:{y}px;font-size:{p:.1f}px">{m}</h1>')
+
+    def puan(s, x, y, en, b, rakam, alt):
+        """Başlığın üstünde puan ve yıldızlar, altında ülke satırı."""
+        n = str(PUAN).replace('.', ',') if s.dil in VIRGUL else str(PUAN)
+        yer = f'right:{s.W - x - en}px;direction:rtl' if s.rtl else f'left:{x}px'
+        return (f'<div style="{yer};top:{y}px;display:flex;align-items:center;gap:{b * .36:.0f}px">'
+                f'<span style="font-family:Archivo;font-weight:840;font-stretch:64%;font-size:{rakam}px;line-height:.76;'
+                f'letter-spacing:-.01em;text-shadow:0 6px 24px rgba(3,6,14,.5)">{n}</span>'
+                f'<div{" style=transform:scaleX(-1)" if s.rtl else ""}>{yildizlar(b)}</div></div>'
+                f'<div class="ulke" data-en="{en}" style="{yer};top:{y + rakam * .76 + alt * .62:.0f}px;font-family:Bas,Archivo;font-weight:640;'
+                f'font-stretch:88%;font-size:{alt}px;line-height:1.1;white-space:nowrap;'
+                f'text-shadow:0 3px 14px rgba(3,6,14,.6)">{ULKE[s.dil]}</div>')
 
     def tel(s, e, x, y, w):
         s.t = (x, y, w)
@@ -161,11 +206,12 @@ h1{{font-family:Bas,Archivo;font-weight:{ag};font-stretch:{en}%;line-height:{sat
         ust = 150
         if n == 1:
             if P:
-                # Hilal burada başlığa değiyordu; gövde tabletin arkasında biter.
+                # Gövde tabletin arkasında biter.
                 return (s.gok('25913476-aysiz', '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', 250, -400, 1800)
-                        + s.h1(1, sol, 330, 950, 1000, cap) + s.tel('boyum', 212, 1360, 1640))
-            return (s.gok(25913476, '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', -110, -12, 1560)
-                    + s.h1(1, sol, 740, 700, 680, cap) + s.tel('boyum', 210, 1480, 1130))
+                        + s.puan(sol + 8, 128, 942, 112, 206, 68) + s.h1(1, sol, 430, 950, 900, cap) + s.tel('boyum', 212, 1360, 1640))
+            # Hilal beşinci yıldıza değiyordu, iki boyda da aysız gök.
+            return (s.gok('25913476-aysiz', '50% 0', 'saturate(1.05)') + s.img('aksam-kisi.webp', -110, -12, 1560)
+                    + s.puan(sol + 6, 556, 694, 80, 150, 52) + s.h1(1, sol, 808, 700, 630, cap) + s.tel('boyum', 210, 1480, 1130))
         X, Y, w = (212, 830, 1640) if P else (140, 760, 1040)
         boy2 = (Y - ust - 60) if P else 560
         if n == 2:
@@ -249,6 +295,9 @@ def is_(a):
             s.punto[n] = min(o[n], max(ortak, .82 * max(o.values())))
         for n in kareler:
             ac(n)
+            # Uzun dilde ülke satırı başlığın eninde kalacak kadar küçülür.
+            pg.evaluate('''()=>{const u=document.querySelector('.ulke');if(!u)return;const w=u.getBoundingClientRect().width;
+if(w>+u.dataset.en)u.style.fontSize=parseFloat(u.style.fontSize)*u.dataset.en/w+'px'}''')
             pg.screenshot(path=f'{yol}/{n:02d}-{ADLAR[n - 1]}.png')
         br.close()
     return dil, cihaz, {n: round(v) for n, v in s.punto.items()}
